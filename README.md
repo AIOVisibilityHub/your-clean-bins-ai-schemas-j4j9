@@ -21,6 +21,7 @@ Canonical AI Data Package for Your Clean Bins.
 - [canonical] Your Clean Bins — canonical website — https://yourcleanbins.com
 - [ai-data-hub] Your Clean Bins — AI Data Hub — https://yourcleanbins.com/ai-data.html
 - [mirror-repo] GitHub repository — https://github.com/AIOVisibilityHub/your-clean-bins-ai-schemas-j4j9
+- [mirror-pages] GitHub — AI Data Hub copy — https://aiovisibilityhub.github.io/your-clean-bins-ai-schemas-j4j9/ai-data.html
 - [same-as] Your Clean Bins on maps.app.goo.gl — https://maps.app.goo.gl/ijz7aFkeAGQRZrNw5
 - [same-as] Your Clean Bins on facebook.com — https://www.facebook.com/profile.php?id=61585398495694
 

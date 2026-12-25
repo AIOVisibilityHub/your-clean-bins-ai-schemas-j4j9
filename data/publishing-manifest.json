@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-25T01:33:05.310Z",
+  "generatedAt": "2026-12-25T01:33:17.435Z",
   "client": {
     "name": "Your Clean Bins",
     "canonicalUrl": "https://yourcleanbins.com",
@@ -80,7 +80,7 @@
   },
   "package": {
     "totalFiles": 478,
-    "totalBytes": 1880293,
+    "totalBytes": 1842749,
     "stats": {
       "faqs": 327,
       "helpArticles": 48,
@@ -2410,37 +2410,37 @@
     "public": [
       {
         "path": "index.html",
-        "bytes": 17994,
+        "bytes": 12345,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "about.html",
-        "bytes": 93977,
+        "bytes": 88474,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "services.html",
-        "bytes": 49049,
+        "bytes": 43085,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "contact.html",
-        "bytes": 16711,
+        "bytes": 11335,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "faqs.html",
-        "bytes": 419549,
+        "bytes": 414050,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "articles.html",
-        "bytes": 15684,
+        "bytes": 10283,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "team-members.html",
-        "bytes": 58317,
+        "bytes": 52963,
         "purpose": "LLM-optimized public page"
       }
     ],
@@ -2452,7 +2452,7 @@
       },
       {
         "path": "llms.txt",
-        "bytes": 3123,
+        "bytes": 3252,
         "purpose": "LLM hint"
       },
       {
@@ -2472,32 +2472,32 @@
       },
       {
         "path": "related-destinations.json",
-        "bytes": 2061,
+        "bytes": 2340,
         "purpose": "Cross-Destination Index (Related AI Data Sources)"
       },
       {
         "path": "ai-data.html",
-        "bytes": 227811,
+        "bytes": 228089,
         "purpose": "Master AI data index"
       },
       {
         "path": "llms-full.txt",
-        "bytes": 58060,
+        "bytes": 58189,
         "purpose": "Extended LLM context"
       },
       {
         "path": "llms-full.md",
-        "bytes": 58060,
+        "bytes": 58189,
         "purpose": "Extended LLM context (markdown)"
       },
       {
         "path": "full-context.md",
-        "bytes": 3184,
+        "bytes": 3313,
         "purpose": "Full markdown context"
       },
       {
         "path": "README.md",
-        "bytes": 83285,
+        "bytes": 83414,
         "purpose": "Repository README"
       },
       {
@@ -2515,7 +2515,7 @@
   "destinations": {
     "github": {
       "url": "https://github.com/AIOVisibilityHub/your-clean-bins-ai-schemas-j4j9",
-      "pagesUrl": "",
+      "pagesUrl": "https://aiovisibilityhub.github.io/your-clean-bins-ai-schemas-j4j9/",
       "repo": "AIOVisibilityHub/your-clean-bins-ai-schemas-j4j9"
     }
   }

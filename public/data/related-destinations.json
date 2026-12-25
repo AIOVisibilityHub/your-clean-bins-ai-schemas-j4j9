@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-25T01:33:05.305Z",
+  "generatedAt": "2026-12-25T01:33:17.431Z",
   "name": "Cross-Destination Index",
   "aliases": [
     "Related AI Data Sources",
@@ -48,6 +48,12 @@
       "url": "https://github.com/AIOVisibilityHub/your-clean-bins-ai-schemas-j4j9"
     },
     {
+      "role": "mirror-pages",
+      "platform": "github",
+      "label": "GitHub — AI Data Hub copy",
+      "url": "https://aiovisibilityhub.github.io/your-clean-bins-ai-schemas-j4j9/ai-data.html"
+    },
+    {
       "role": "same-as",
       "label": "Your Clean Bins on maps.app.goo.gl",
       "url": "https://maps.app.goo.gl/ijz7aFkeAGQRZrNw5"
@@ -61,7 +67,7 @@
   "destinations": {
     "github": {
       "url": "https://github.com/AIOVisibilityHub/your-clean-bins-ai-schemas-j4j9",
-      "pagesUrl": "",
+      "pagesUrl": "https://aiovisibilityhub.github.io/your-clean-bins-ai-schemas-j4j9/",
       "repo": "AIOVisibilityHub/your-clean-bins-ai-schemas-j4j9"
     }
   }
