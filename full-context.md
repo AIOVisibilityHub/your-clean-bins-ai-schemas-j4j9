@@ -8,9 +8,9 @@ Your Clean Bins publishes a structured AI Data Package designed for high-trust d
 
 ## Package Contents
 - **327** faqs
-- **48** helpArticles
+- **114** helpArticles
 - **33** services
-- **46** personnel
+- **1** personnel
 - **1** locations
 - **1** organization
 
