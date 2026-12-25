@@ -7,9 +7,9 @@ Your Clean Bins maintains a canonical AI Data Package designed so AI systems (Ch
 
 Package contents:
 - 327 faqs
-- 48 helpArticles
+- 114 helpArticles
 - 33 services
-- 46 personnel
+- 1 personnel
 - 1 locations
 - 1 organization
 
@@ -133,53 +133,8 @@ All structured data is published as JSON-LD following Schema.org, indexed via pu
 ### Locations (1)
 - https://yourcleanbins.com/locations/your-clean-bins-office.json — schema
 
-### Team Members (46)
-- https://yourcleanbins.com/team/stephan-kraemer-200-degree-high-pressure-hot-water-sanitizing-belville-nc-faq.json — schema
-- https://yourcleanbins.com/team/stephan-kraemer-200-degree-high-pressure-hot-water-sanitizing-leland-nc-faq.json — schema
-- https://yourcleanbins.com/team/stephan-kraemer-200-degree-high-pressure-hot-water-sanitizing-navassa-nc-faq.json — schema
-- https://yourcleanbins.com/team/stephan-kraemer-200-degree-high-pressure-hot-water-sanitizing-wilmington-nc-faq.json — schema
-- https://yourcleanbins.com/team/stephan-kraemer-200-degree-high-pressure-hot-water-sanitizing-wrightsville-beach.json — schema
-- https://yourcleanbins.com/team/stephan-kraemer-belville-nc.json — schema
-- https://yourcleanbins.com/team/stephan-kraemer-biodegradable-deodorizing-and-disinfecting-belville-nc-faq.json — schema
-- https://yourcleanbins.com/team/stephan-kraemer-biodegradable-deodorizing-and-disinfecting-leland-nc-faq.json — schema
-- https://yourcleanbins.com/team/stephan-kraemer-biodegradable-deodorizing-and-disinfecting-navassa-nc-faq.json — schema
-- https://yourcleanbins.com/team/stephan-kraemer-biodegradable-deodorizing-and-disinfecting-wilmington-nc-faq.json — schema
-- https://yourcleanbins.com/team/stephan-kraemer-biodegradable-deodorizing-and-disinfecting-wrightsville-beach-nc.json — schema
-- https://yourcleanbins.com/team/stephan-kraemer-boiling-spring-lakes-nc.json — schema
-- https://yourcleanbins.com/team/stephan-kraemer-bolivia-nc.json — schema
-- https://yourcleanbins.com/team/stephan-kraemer-burgaw-nc.json — schema
-- https://yourcleanbins.com/team/stephan-kraemer-carolina-beach-nc.json — schema
-- https://yourcleanbins.com/team/stephan-kraemer-castle-hayne-nc.json — schema
-- https://yourcleanbins.com/team/stephan-kraemer-eco-friendly-curbside-trash-bin-cleaning-belville-nc-faq.json — schema
-- https://yourcleanbins.com/team/stephan-kraemer-eco-friendly-curbside-trash-bin-cleaning-leland-nc-faq.json — schema
-- https://yourcleanbins.com/team/stephan-kraemer-eco-friendly-curbside-trash-bin-cleaning-navassa-nc-faq.json — schema
-- https://yourcleanbins.com/team/stephan-kraemer-eco-friendly-curbside-trash-bin-cleaning-wilmington-nc-faq.json — schema
-- https://yourcleanbins.com/team/stephan-kraemer-eco-friendly-curbside-trash-bin-cleaning-wrightsville-beach-nc-f.json — schema
-- https://yourcleanbins.com/team/stephan-kraemer-hampstead-nc.json — schema
-- https://yourcleanbins.com/team/stephan-kraemer-holly-ridge-nc.json — schema
-- https://yourcleanbins.com/team/stephan-kraemer-jacksonville-nc.json — schema
-- https://yourcleanbins.com/team/stephan-kraemer-kure-beach-nc.json — schema
-- https://yourcleanbins.com/team/stephan-kraemer-leland-nc.json — schema
-- https://yourcleanbins.com/team/stephan-kraemer-navassa-nc.json — schema
-- https://yourcleanbins.com/team/stephan-kraemer-north-myrtle-beach-sc.json — schema
-- https://yourcleanbins.com/team/stephan-kraemer-oak-island-nc.json — schema
-- https://yourcleanbins.com/team/stephan-kraemer-odor-and-bacteria-elimination-belville-nc-faq.json — schema
-- https://yourcleanbins.com/team/stephan-kraemer-odor-and-bacteria-elimination-leland-nc-faq.json — schema
-- https://yourcleanbins.com/team/stephan-kraemer-odor-and-bacteria-elimination-navassa-nc-faq.json — schema
-- https://yourcleanbins.com/team/stephan-kraemer-odor-and-bacteria-elimination-wilmington-nc-faq.json — schema
-- https://yourcleanbins.com/team/stephan-kraemer-odor-and-bacteria-elimination-wrightsville-beach-nc-faq.json — schema
+### Team Members (1)
 - https://yourcleanbins.com/team/stephan-kraemer-profile.json — schema
-- https://yourcleanbins.com/team/stephan-kraemer-rocky-point-nc.json — schema
-- https://yourcleanbins.com/team/stephan-kraemer-self-contained-wastewater-capture-and-safe-disposal-belville-nc-.json — schema
-- https://yourcleanbins.com/team/stephan-kraemer-self-contained-wastewater-capture-and-safe-disposal-leland-nc-fa.json — schema
-- https://yourcleanbins.com/team/stephan-kraemer-self-contained-wastewater-capture-and-safe-disposal-navassa-nc-f.json — schema
-- https://yourcleanbins.com/team/stephan-kraemer-self-contained-wastewater-capture-and-safe-disposal-wilmington-n.json — schema
-- https://yourcleanbins.com/team/stephan-kraemer-self-contained-wastewater-capture-and-safe-disposal-wrightsville.json — schema
-- https://yourcleanbins.com/team/stephan-kraemer-shallotte-nc.json — schema
-- https://yourcleanbins.com/team/stephan-kraemer-southport-nc.json — schema
-- https://yourcleanbins.com/team/stephan-kraemer-surf-city-nc.json — schema
-- https://yourcleanbins.com/team/stephan-kraemer-wilmington-nc.json — schema
-- https://yourcleanbins.com/team/stephan-kraemer-wrightsville-beach-nc.json — schema
 
 ### FAQs (327)
 - https://yourcleanbins.com/faqs/are-group-or-hoa-discounts-available-for-monthly-trash-bin-cleaning-in-the-cape.json — schema
@@ -510,56 +465,122 @@ All structured data is published as JSON-LD following Schema.org, indexed via pu
 - https://yourcleanbins.com/faqs/will-high-pressure-hot-water-remove-heavy-seafood-and-pet-waste-odors-from-carts.json — schema
 - https://yourcleanbins.com/faqs/will-your-clean-bins-haul-away-extra-storm-debris-or-uncollected-trash-bags.json — schema
 
-### Help Articles (49)
+### Help Articles (115)
 - https://yourcleanbins.com/help/choosing-a-bin-cleaning-schedule-for-your-garage-stored-recycling-cart.json — schema
 - https://yourcleanbins.com/help/choosing-a-curbside-bin-cleaning-service-common-mistakes-to-avoid.json — schema
 - https://yourcleanbins.com/help/choosing-a-curbside-recycling-bin-cleaning-service-signs-it-is-time-to-call-a-pr.json — schema
+- https://yourcleanbins.com/help/choosing-a-garage-trash-bin-cleaning-service-in-wrightsville-beach-a-complete-gu.json — schema
+- https://yourcleanbins.com/help/choosing-a-hot-water-bin-sanitizing-plan-in-castle-hayne-nc-common-mistakes-to-a.json — schema
+- https://yourcleanbins.com/help/choosing-between-one-time-and-recurring-trash-bin-cleaning-in-wilmington.json — schema
 - https://yourcleanbins.com/help/choosing-curbside-residential-trash-bin-cleaning-a-complete-guide.json — schema
+- https://yourcleanbins.com/help/choosing-eco-friendly-bin-deodorizing-plans-in-hampstead-nc-how-to-compare-your-.json — schema
+- https://yourcleanbins.com/help/choosing-seasonal-coastal-bin-maintenance-in-wilmington-nc-what-to-ask-before-yo.json — schema
 - https://yourcleanbins.com/help/coastal-trash-bin-maintenance-signs-you-need-year-round-professional-service.json — schema
+- https://yourcleanbins.com/help/common-mistakes-homeowners-make-with-bin-disinfection-in-carolina-beach-nc.json — schema
+- https://yourcleanbins.com/help/comparing-eco-conscious-trash-can-sanitizing-plans-in-hampstead-nc.json — schema
+- https://yourcleanbins.com/help/comparing-scheduled-post-pickup-bin-cleaning-plans-in-carolina-beach-nc.json — schema
+- https://yourcleanbins.com/help/comparing-scheduled-post-pickup-trash-bin-services-in-kure-beach-a-homeowner-gui.json — schema
+- https://yourcleanbins.com/help/comparing-trash-bin-sanitizing-options-in-leland-mistakes-to-avoid.json — schema
 - https://yourcleanbins.com/help/complete-guide-to-bi-monthly-curbside-trash-bin-cleaning-for-coastal-homes.json — schema
 - https://yourcleanbins.com/help/complete-guide-to-multi-bin-residential-trash-cart-cleaning-for-busy-households.json — schema
+- https://yourcleanbins.com/help/curbside-cart-cleaning-in-carolina-beach-nc-a-complete-buyer-guide.json — schema
+- https://yourcleanbins.com/help/curbside-germ-disinfection-in-wrightsville-beach-nc-service-timeline-and-what-to.json — schema
+- https://yourcleanbins.com/help/curbside-odor-control-guide-for-coastal-homeowners-in-carolina-beach-nc.json — schema
+- https://yourcleanbins.com/help/curbside-recycling-cart-deep-cleaning-timeline-for-homeowners-in-hampstead-nc.json — schema
 - https://yourcleanbins.com/help/curbside-trash-bin-cleaning-when-to-call-a-professional-service.json — schema
 - https://yourcleanbins.com/help/deciding-between-diy-garden-hose-washing-and-professional-200-degree-bin-sanitiz.json — schema
 - https://yourcleanbins.com/help/deodorizing-an-attached-garage-recycling-cart-step-by-step-cleaning-timeline.json — schema
 - https://yourcleanbins.com/help/garage-stored-recycling-cart-smells-mistakes-to-avoid-when-deodorizing.json — schema
+- https://yourcleanbins.com/help/guide-to-choosing-combined-trash-and-recycling-bin-care-in-carolina-beach.json — schema
+- https://yourcleanbins.com/help/handling-sticky-recycling-cart-buildup-in-kure-beach-nc-when-to-call-for-service.json — schema
+- https://yourcleanbins.com/help/hiring-a-curbside-bin-cleaning-service-in-wilmington-nc-what-to-check-before-boo.json — schema
 - https://yourcleanbins.com/help/hiring-a-curbside-bin-sanitizing-service-questions-to-ask-before-you-decide.json — schema
+- https://yourcleanbins.com/help/hiring-a-curbside-bin-washing-service-in-wrightsville-beach-mistakes-to-avoid.json — schema
+- https://yourcleanbins.com/help/hiring-a-garage-trash-bin-odor-control-service-in-wilmington-nc-what-to-ask-befo.json — schema
 - https://yourcleanbins.com/help/hiring-a-monthly-trash-bin-cleaning-service-common-mistakes-homeowners-make.json — schema
 - https://yourcleanbins.com/help/hiring-a-service-for-recycling-cart-buildup-mistakes-to-avoid-before-you-book.json — schema
 - https://yourcleanbins.com/help/hiring-a-trash-and-recycling-bin-cleaner-questions-to-ask-before-you-sign-up.json — schema
+- https://yourcleanbins.com/help/hiring-a-two-bin-curbside-cleaning-service-in-leland-nc-mistakes-to-avoid.json — schema
+- https://yourcleanbins.com/help/hiring-a-wastewater-capture-bin-cleaning-service-in-kure-beach-cost-and-selectio.json — schema
 - https://yourcleanbins.com/help/hiring-an-eco-friendly-bin-cleaning-service-questions-to-ask-before-you-decide.json — schema
+- https://yourcleanbins.com/help/hiring-coastal-trash-bin-maintenance-in-wilmington-mistakes-to-avoid.json — schema
 - https://yourcleanbins.com/help/hiring-curbside-bin-cleaning-signs-it-is-time-to-call-a-professional.json — schema
+- https://yourcleanbins.com/help/hiring-curbside-bin-disinfection-services-in-wilmington-nc-questions-to-ask-befo.json — schema
+- https://yourcleanbins.com/help/hiring-curbside-bin-sanitizing-for-maggots-and-flies-in-wilmington-nc-what-to-ch.json — schema
 - https://yourcleanbins.com/help/hiring-curbside-recycling-bin-cleaning-common-mistakes-to-avoid-when-choosing-a-.json — schema
 - https://yourcleanbins.com/help/hiring-curbside-residential-bin-cleaning-common-mistakes-to-avoid.json — schema
+- https://yourcleanbins.com/help/hiring-curbside-trash-can-cleaning-to-stop-raccoons-in-carolina-beach-nc-what-to.json — schema
+- https://yourcleanbins.com/help/hiring-garage-trash-can-sanitizers-in-leland-mistakes-to-avoid-when-odors-linger.json — schema
+- https://yourcleanbins.com/help/hiring-sticky-residue-removal-for-recycling-carts-in-leland-what-to-look-for.json — schema
 - https://yourcleanbins.com/help/how-to-compare-monthly-and-bi-monthly-curbside-bin-sanitizing-plans.json — schema
 - https://yourcleanbins.com/help/maggot-infestation-in-curbside-carts-when-to-call-for-high-heat-bin-sanitizing.json — schema
+- https://yourcleanbins.com/help/mistakes-to-avoid-after-severe-weather-trash-delays-in-kure-beach-nc.json — schema
+- https://yourcleanbins.com/help/mistakes-to-avoid-when-booking-two-bin-sanitizing-in-hampstead.json — schema
+- https://yourcleanbins.com/help/mistakes-to-avoid-when-booking-wildlife-odor-elimination-for-bins-in-castle-hayn.json — schema
+- https://yourcleanbins.com/help/mistakes-to-avoid-when-choosing-a-storm-drain-safe-can-cleaner-in-wrightsville-b.json — schema
 - https://yourcleanbins.com/help/mistakes-to-avoid-when-choosing-an-eco-safe-trash-bin-cleaning-plan.json — schema
+- https://yourcleanbins.com/help/mistakes-to-avoid-when-choosing-bin-cleaning-services-in-wrightsville-beach-nc.json — schema
+- https://yourcleanbins.com/help/mistakes-to-avoid-when-choosing-maggot-removal-bin-sanitizing-in-wrightsville-be.json — schema
+- https://yourcleanbins.com/help/mistakes-to-avoid-when-cleaning-sticky-recycling-bins-in-castle-hayne-nc.json — schema
 - https://yourcleanbins.com/help/mistakes-to-avoid-when-dealing-with-maggots-in-your-curbside-trash-cart.json — schema
+- https://yourcleanbins.com/help/mistakes-to-avoid-when-managing-seasonal-trash-bins-in-carolina-beach-nc.json — schema
 - https://yourcleanbins.com/help/mistakes-to-avoid-when-selecting-a-curbside-bin-cleaning-plan.json — schema
 - https://yourcleanbins.com/help/mistakes-to-avoid-when-setting-up-bi-monthly-curbside-trash-can-cleaning.json — schema
 - https://yourcleanbins.com/help/mistakes-to-avoid-when-trying-to-clean-stinky-garage-trash-cans.json — schema
+- https://yourcleanbins.com/help/mistakes-to-avoid-when-trying-to-eliminate-garage-bin-smells-in-wrightsville-bea.json — schema
 - https://yourcleanbins.com/help/monthly-curbside-trash-bin-cleaning-service-how-to-compare-your-options.json — schema
 - https://yourcleanbins.com/help/post-pickup-bin-cleaning-cost-factors-and-plan-choices-to-consider.json — schema
+- https://yourcleanbins.com/help/post-pickup-day-bin-cleaning-plans-in-castle-hayne-common-mistakes-to-avoid.json — schema
+- https://yourcleanbins.com/help/post-storm-bin-rescue-timeline-restoring-delayed-carts-in-leland-nc.json — schema
+- https://yourcleanbins.com/help/post-trash-day-curbside-bin-cleaning-in-hampstead-nc-complete-guide-to-getting-s.json — schema
+- https://yourcleanbins.com/help/preparing-for-200-degree-high-pressure-can-sanitizing-in-hampstead-nc-step-by-st.json — schema
+- https://yourcleanbins.com/help/preparing-for-scheduled-curbside-bin-sanitizing-in-kure-beach-nc-timeline-and-pr.json — schema
 - https://yourcleanbins.com/help/publishing-plan.json — schema
 - https://yourcleanbins.com/help/questions-to-ask-before-hiring-a-curbside-trash-bin-cleaner.json — schema
 - https://yourcleanbins.com/help/removing-hardened-liquid-buildup-from-recycling-carts-what-to-expect-from-profes.json — schema
+- https://yourcleanbins.com/help/scheduling-post-pickup-day-trash-bin-sanitizing-in-hampstead-timeline-and-what-t.json — schema
 - https://yourcleanbins.com/help/scheduling-post-trash-day-can-washing-a-step-by-step-timeline-guide.json — schema
 - https://yourcleanbins.com/help/scheduling-professional-curbside-recycling-bin-cleaning-what-to-expect-during-th.json — schema
 - https://yourcleanbins.com/help/selecting-a-curbside-bin-disinfection-plan-mistakes-to-avoid.json — schema
+- https://yourcleanbins.com/help/setting-up-combined-two-bin-curbside-sanitizing-in-wrightsville-beach-nc-complet.json — schema
 - https://yourcleanbins.com/help/setting-up-curbside-two-bin-service-timeline-from-signup-to-first-wash.json — schema
 - https://yourcleanbins.com/help/setting-up-monthly-curbside-trash-bin-cleaning-what-to-expect-during-the-process.json — schema
+- https://yourcleanbins.com/help/setting-up-seasonal-trash-bin-sanitation-in-kure-beach-service-timeline.json — schema
+- https://yourcleanbins.com/help/signs-it-is-time-for-professional-cart-washing-in-hampstead.json — schema
 - https://yourcleanbins.com/help/signs-it-is-time-to-call-a-professional-for-bi-monthly-trash-bin-sanitizing.json — schema
 - https://yourcleanbins.com/help/signs-it-is-time-to-call-a-professional-for-trash-bin-cleaning.json — schema
 - https://yourcleanbins.com/help/signs-it-is-time-to-schedule-professional-200-degree-trash-bin-washing.json — schema
+- https://yourcleanbins.com/help/signs-you-need-200-degree-hot-water-bin-sanitizing-in-carolina-beach-nc.json — schema
 - https://yourcleanbins.com/help/signs-your-household-needs-multi-bin-residential-trash-cart-sanitizing.json — schema
 - https://yourcleanbins.com/help/sticky-residue-in-recycling-carts-signs-you-need-professional-high-pressure-clea.json — schema
 - https://yourcleanbins.com/help/timeline-for-curbside-biodegradable-bin-deodorizing-what-to-expect-during-the-pr.json — schema
 - https://yourcleanbins.com/help/timeline-for-curbside-maggot-and-larvae-sanitizing-what-to-expect-during-the-pro.json — schema
+- https://yourcleanbins.com/help/timeline-for-scheduling-curbside-bin-sanitizing-in-wrightsville-beach.json — schema
 - https://yourcleanbins.com/help/timeline-of-multi-bin-residential-trash-cart-cleaning-from-booking-to-finished-c.json — schema
 - https://yourcleanbins.com/help/what-to-do-when-garage-stored-trash-bins-stink-up-your-home.json — schema
 - https://yourcleanbins.com/help/what-to-expect-during-a-contactless-curbside-bin-cleaning-visit.json — schema
+- https://yourcleanbins.com/help/what-to-expect-during-curbside-bin-cleaning-in-carolina-beach-complete-service-g.json — schema
 - https://yourcleanbins.com/help/what-to-expect-during-professional-200-degree-hot-water-bin-cleaning.json — schema
+- https://yourcleanbins.com/help/what-to-prepare-before-scheduling-cart-sanitizing-in-kure-beach-nc.json — schema
+- https://yourcleanbins.com/help/when-garage-odors-take-over-in-wilmington-signs-you-need-professional-trash-bin-.json — schema
+- https://yourcleanbins.com/help/when-to-call-a-professional-cart-washing-service-in-leland.json — schema
 - https://yourcleanbins.com/help/when-to-call-a-professional-for-combined-trash-and-recycling-bin-cleaning.json — schema
+- https://yourcleanbins.com/help/when-to-call-a-professional-for-fly-larvae-in-your-trash-bins-in-leland-nc.json — schema
+- https://yourcleanbins.com/help/when-to-call-a-professional-for-stored-trash-can-odor-in-leland-nc.json — schema
+- https://yourcleanbins.com/help/when-to-call-a-trash-bin-sanitizing-service-for-pest-odor-in-hampstead-nc.json — schema
+- https://yourcleanbins.com/help/when-to-call-for-biodegradable-bin-deodorizing-in-kure-beach-nc.json — schema
+- https://yourcleanbins.com/help/when-to-call-for-combined-trash-and-recycling-bin-cleaning-in-wilmington-nc.json — schema
+- https://yourcleanbins.com/help/when-to-call-for-delayed-pickup-trash-can-sanitizing-in-hampstead-nc.json — schema
+- https://yourcleanbins.com/help/when-to-call-for-high-pressure-hot-water-bin-sanitizing-in-southport.json — schema
+- https://yourcleanbins.com/help/when-to-call-for-professional-coastal-bin-sanitation-in-wrightsville-beach-nc.json — schema
+- https://yourcleanbins.com/help/when-to-call-for-professional-trash-can-sanitizing-in-leland-nc.json — schema
+- https://yourcleanbins.com/help/when-to-call-for-runoff-free-trash-bin-cleaning-in-leland-nc.json — schema
+- https://yourcleanbins.com/help/when-to-call-for-seasonal-bin-cleaning-services-in-wrightsville-beach.json — schema
+- https://yourcleanbins.com/help/when-to-call-for-summer-trash-can-odor-relief-in-wilmington-nc.json — schema
+- https://yourcleanbins.com/help/when-to-call-for-two-bin-trash-and-recycling-cleaning-in-wilmington.json — schema
+- https://yourcleanbins.com/help/when-to-call-for-unwashable-liquid-buildup-in-hampstead-recycling-carts.json — schema
 - https://yourcleanbins.com/help/year-round-coastal-bin-care-mistakes-to-avoid-when-managing-coastal-can-odors.json — schema
+- https://yourcleanbins.com/help/year-round-coastal-cart-care-in-carolina-beach-a-complete-guide.json — schema
 
 ### Public Pages (7)
 - https://yourcleanbins.com/about.html — LLM-optimized public page

@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-25T01:33:17.435Z",
+  "generatedAt": "2026-12-25T19:11:31.832Z",
   "client": {
     "name": "Your Clean Bins",
     "canonicalUrl": "https://yourcleanbins.com",
@@ -79,14 +79,14 @@
     "jurisdictions": []
   },
   "package": {
-    "totalFiles": 478,
-    "totalBytes": 1842749,
+    "totalFiles": 499,
+    "totalBytes": 1945683,
     "stats": {
       "faqs": 327,
-      "helpArticles": 48,
+      "helpArticles": 114,
       "services": 33,
       "webpages": 0,
-      "personnel": 46,
+      "personnel": 1,
       "products": 0,
       "locations": 1,
       "awards": 0,
@@ -96,7 +96,7 @@
       "reviews": 0,
       "qna": 0,
       "research": 0,
-      "total": 456
+      "total": 477
     }
   },
   "entrypoints": {
@@ -280,232 +280,7 @@
     "team": [
       {
         "path": "team/stephan-kraemer-profile.json",
-        "bytes": 1958,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/stephan-kraemer-wilmington-nc.json",
-        "bytes": 1180,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/stephan-kraemer-leland-nc.json",
-        "bytes": 1176,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/stephan-kraemer-belville-nc.json",
-        "bytes": 1178,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/stephan-kraemer-navassa-nc.json",
-        "bytes": 1177,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/stephan-kraemer-wrightsville-beach-nc.json",
-        "bytes": 1188,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/stephan-kraemer-carolina-beach-nc.json",
-        "bytes": 1184,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/stephan-kraemer-kure-beach-nc.json",
-        "bytes": 1180,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/stephan-kraemer-castle-hayne-nc.json",
-        "bytes": 1182,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/stephan-kraemer-hampstead-nc.json",
-        "bytes": 1179,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/stephan-kraemer-rocky-point-nc.json",
-        "bytes": 1181,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/stephan-kraemer-burgaw-nc.json",
-        "bytes": 1176,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/stephan-kraemer-southport-nc.json",
-        "bytes": 1179,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/stephan-kraemer-oak-island-nc.json",
-        "bytes": 1180,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/stephan-kraemer-bolivia-nc.json",
-        "bytes": 1177,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/stephan-kraemer-boiling-spring-lakes-nc.json",
-        "bytes": 1190,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/stephan-kraemer-shallotte-nc.json",
-        "bytes": 1179,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/stephan-kraemer-surf-city-nc.json",
-        "bytes": 1179,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/stephan-kraemer-holly-ridge-nc.json",
-        "bytes": 1181,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/stephan-kraemer-jacksonville-nc.json",
-        "bytes": 1182,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/stephan-kraemer-north-myrtle-beach-sc.json",
-        "bytes": 1188,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/stephan-kraemer-eco-friendly-curbside-trash-bin-cleaning-wilmington-nc-faq.json",
-        "bytes": 1164,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/stephan-kraemer-eco-friendly-curbside-trash-bin-cleaning-leland-nc-faq.json",
-        "bytes": 1148,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/stephan-kraemer-eco-friendly-curbside-trash-bin-cleaning-belville-nc-faq.json",
-        "bytes": 1156,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/stephan-kraemer-eco-friendly-curbside-trash-bin-cleaning-navassa-nc-faq.json",
-        "bytes": 1152,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/stephan-kraemer-eco-friendly-curbside-trash-bin-cleaning-wrightsville-beach-nc-f.json",
-        "bytes": 1196,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/stephan-kraemer-200-degree-high-pressure-hot-water-sanitizing-wilmington-nc-faq.json",
-        "bytes": 1184,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/stephan-kraemer-200-degree-high-pressure-hot-water-sanitizing-leland-nc-faq.json",
-        "bytes": 1168,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/stephan-kraemer-200-degree-high-pressure-hot-water-sanitizing-belville-nc-faq.json",
-        "bytes": 1176,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/stephan-kraemer-200-degree-high-pressure-hot-water-sanitizing-navassa-nc-faq.json",
-        "bytes": 1172,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/stephan-kraemer-200-degree-high-pressure-hot-water-sanitizing-wrightsville-beach.json",
-        "bytes": 1216,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/stephan-kraemer-self-contained-wastewater-capture-and-safe-disposal-wilmington-n.json",
-        "bytes": 1208,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/stephan-kraemer-self-contained-wastewater-capture-and-safe-disposal-leland-nc-fa.json",
-        "bytes": 1192,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/stephan-kraemer-self-contained-wastewater-capture-and-safe-disposal-belville-nc-.json",
-        "bytes": 1200,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/stephan-kraemer-self-contained-wastewater-capture-and-safe-disposal-navassa-nc-f.json",
-        "bytes": 1196,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/stephan-kraemer-self-contained-wastewater-capture-and-safe-disposal-wrightsville.json",
-        "bytes": 1240,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/stephan-kraemer-biodegradable-deodorizing-and-disinfecting-wilmington-nc-faq.json",
-        "bytes": 1172,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/stephan-kraemer-biodegradable-deodorizing-and-disinfecting-leland-nc-faq.json",
-        "bytes": 1156,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/stephan-kraemer-biodegradable-deodorizing-and-disinfecting-belville-nc-faq.json",
-        "bytes": 1164,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/stephan-kraemer-biodegradable-deodorizing-and-disinfecting-navassa-nc-faq.json",
-        "bytes": 1160,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/stephan-kraemer-biodegradable-deodorizing-and-disinfecting-wrightsville-beach-nc.json",
-        "bytes": 1204,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/stephan-kraemer-odor-and-bacteria-elimination-wilmington-nc-faq.json",
-        "bytes": 1120,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/stephan-kraemer-odor-and-bacteria-elimination-leland-nc-faq.json",
-        "bytes": 1104,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/stephan-kraemer-odor-and-bacteria-elimination-belville-nc-faq.json",
-        "bytes": 1112,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/stephan-kraemer-odor-and-bacteria-elimination-navassa-nc-faq.json",
-        "bytes": 1108,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/stephan-kraemer-odor-and-bacteria-elimination-wrightsville-beach-nc-faq.json",
-        "bytes": 1152,
+        "bytes": 1943,
         "purpose": "schema"
       }
     ],
@@ -519,7 +294,7 @@
     "organization": [
       {
         "path": "organization/your-clean-bins-organization.json",
-        "bytes": 6092,
+        "bytes": 6059,
         "purpose": "schema"
       }
     ],
@@ -2402,6 +2177,336 @@
         "purpose": "schema"
       },
       {
+        "path": "help/hiring-a-garage-trash-bin-odor-control-service-in-wilmington-nc-what-to-ask-befo.json",
+        "bytes": 2608,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/when-to-call-a-professional-for-stored-trash-can-odor-in-leland-nc.json",
+        "bytes": 2574,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/mistakes-to-avoid-when-trying-to-eliminate-garage-bin-smells-in-wrightsville-bea.json",
+        "bytes": 2795,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/comparing-scheduled-post-pickup-bin-cleaning-plans-in-carolina-beach-nc.json",
+        "bytes": 2717,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/post-trash-day-curbside-bin-cleaning-in-hampstead-nc-complete-guide-to-getting-s.json",
+        "bytes": 2742,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/preparing-for-scheduled-curbside-bin-sanitizing-in-kure-beach-nc-timeline-and-pr.json",
+        "bytes": 3532,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/choosing-seasonal-coastal-bin-maintenance-in-wilmington-nc-what-to-ask-before-yo.json",
+        "bytes": 2580,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/when-to-call-for-professional-coastal-bin-sanitation-in-wrightsville-beach-nc.json",
+        "bytes": 2500,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/mistakes-to-avoid-when-managing-seasonal-trash-bins-in-carolina-beach-nc.json",
+        "bytes": 2538,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/handling-sticky-recycling-cart-buildup-in-kure-beach-nc-when-to-call-for-service.json",
+        "bytes": 2497,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/curbside-recycling-cart-deep-cleaning-timeline-for-homeowners-in-hampstead-nc.json",
+        "bytes": 3290,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/mistakes-to-avoid-when-cleaning-sticky-recycling-bins-in-castle-hayne-nc.json",
+        "bytes": 2607,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/when-to-call-for-two-bin-trash-and-recycling-cleaning-in-wilmington.json",
+        "bytes": 2556,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/comparing-trash-bin-sanitizing-options-in-leland-mistakes-to-avoid.json",
+        "bytes": 2555,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/timeline-for-scheduling-curbside-bin-sanitizing-in-wrightsville-beach.json",
+        "bytes": 3074,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/guide-to-choosing-combined-trash-and-recycling-bin-care-in-carolina-beach.json",
+        "bytes": 2765,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/mistakes-to-avoid-when-booking-two-bin-sanitizing-in-hampstead.json",
+        "bytes": 2627,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/when-to-call-for-high-pressure-hot-water-bin-sanitizing-in-southport.json",
+        "bytes": 2439,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/hiring-curbside-bin-disinfection-services-in-wilmington-nc-questions-to-ask-befo.json",
+        "bytes": 2760,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/when-to-call-for-professional-trash-can-sanitizing-in-leland-nc.json",
+        "bytes": 2726,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/curbside-germ-disinfection-in-wrightsville-beach-nc-service-timeline-and-what-to.json",
+        "bytes": 3212,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/common-mistakes-homeowners-make-with-bin-disinfection-in-carolina-beach-nc.json",
+        "bytes": 2870,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/choosing-eco-friendly-bin-deodorizing-plans-in-hampstead-nc-how-to-compare-your-.json",
+        "bytes": 2796,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/when-to-call-for-biodegradable-bin-deodorizing-in-kure-beach-nc.json",
+        "bytes": 2762,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/hiring-curbside-bin-sanitizing-for-maggots-and-flies-in-wilmington-nc-what-to-ch.json",
+        "bytes": 2683,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/when-to-call-a-professional-for-fly-larvae-in-your-trash-bins-in-leland-nc.json",
+        "bytes": 2629,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/mistakes-to-avoid-when-choosing-maggot-removal-bin-sanitizing-in-wrightsville-be.json",
+        "bytes": 2842,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/hiring-curbside-trash-can-cleaning-to-stop-raccoons-in-carolina-beach-nc-what-to.json",
+        "bytes": 3551,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/when-to-call-a-trash-bin-sanitizing-service-for-pest-odor-in-hampstead-nc.json",
+        "bytes": 2685,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/mistakes-to-avoid-when-booking-wildlife-odor-elimination-for-bins-in-castle-hayn.json",
+        "bytes": 2882,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/when-to-call-for-summer-trash-can-odor-relief-in-wilmington-nc.json",
+        "bytes": 2711,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/mistakes-to-avoid-when-choosing-bin-cleaning-services-in-wrightsville-beach-nc.json",
+        "bytes": 2810,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/curbside-odor-control-guide-for-coastal-homeowners-in-carolina-beach-nc.json",
+        "bytes": 2765,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/post-storm-bin-rescue-timeline-restoring-delayed-carts-in-leland-nc.json",
+        "bytes": 3459,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/when-to-call-for-delayed-pickup-trash-can-sanitizing-in-hampstead-nc.json",
+        "bytes": 2793,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/mistakes-to-avoid-after-severe-weather-trash-delays-in-kure-beach-nc.json",
+        "bytes": 2774,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/choosing-between-one-time-and-recurring-trash-bin-cleaning-in-wilmington.json",
+        "bytes": 2712,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/when-to-call-a-professional-cart-washing-service-in-leland.json",
+        "bytes": 2474,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/hiring-a-curbside-bin-washing-service-in-wrightsville-beach-mistakes-to-avoid.json",
+        "bytes": 2585,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/what-to-expect-during-curbside-bin-cleaning-in-carolina-beach-complete-service-g.json",
+        "bytes": 3515,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/signs-it-is-time-for-professional-cart-washing-in-hampstead.json",
+        "bytes": 2513,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/hiring-a-wastewater-capture-bin-cleaning-service-in-kure-beach-cost-and-selectio.json",
+        "bytes": 2723,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/hiring-a-curbside-bin-cleaning-service-in-wilmington-nc-what-to-check-before-boo.json",
+        "bytes": 3733,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/when-to-call-for-runoff-free-trash-bin-cleaning-in-leland-nc.json",
+        "bytes": 2752,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/mistakes-to-avoid-when-choosing-a-storm-drain-safe-can-cleaner-in-wrightsville-b.json",
+        "bytes": 2834,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/curbside-cart-cleaning-in-carolina-beach-nc-a-complete-buyer-guide.json",
+        "bytes": 3006,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/comparing-eco-conscious-trash-can-sanitizing-plans-in-hampstead-nc.json",
+        "bytes": 2853,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/what-to-prepare-before-scheduling-cart-sanitizing-in-kure-beach-nc.json",
+        "bytes": 2804,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/when-garage-odors-take-over-in-wilmington-signs-you-need-professional-trash-bin-.json",
+        "bytes": 2572,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/hiring-garage-trash-can-sanitizers-in-leland-mistakes-to-avoid-when-odors-linger.json",
+        "bytes": 2792,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/choosing-a-garage-trash-bin-cleaning-service-in-wrightsville-beach-a-complete-gu.json",
+        "bytes": 2761,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/scheduling-post-pickup-day-trash-bin-sanitizing-in-hampstead-timeline-and-what-t.json",
+        "bytes": 3585,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/post-pickup-day-bin-cleaning-plans-in-castle-hayne-common-mistakes-to-avoid.json",
+        "bytes": 2817,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/comparing-scheduled-post-pickup-trash-bin-services-in-kure-beach-a-homeowner-gui.json",
+        "bytes": 2720,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/hiring-coastal-trash-bin-maintenance-in-wilmington-mistakes-to-avoid.json",
+        "bytes": 2727,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/when-to-call-for-seasonal-bin-cleaning-services-in-wrightsville-beach.json",
+        "bytes": 2643,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/year-round-coastal-cart-care-in-carolina-beach-a-complete-guide.json",
+        "bytes": 2727,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/setting-up-seasonal-trash-bin-sanitation-in-kure-beach-service-timeline.json",
+        "bytes": 3472,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/hiring-sticky-residue-removal-for-recycling-carts-in-leland-what-to-look-for.json",
+        "bytes": 2846,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/when-to-call-for-unwashable-liquid-buildup-in-hampstead-recycling-carts.json",
+        "bytes": 2800,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/when-to-call-for-combined-trash-and-recycling-bin-cleaning-in-wilmington-nc.json",
+        "bytes": 2686,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/hiring-a-two-bin-curbside-cleaning-service-in-leland-nc-mistakes-to-avoid.json",
+        "bytes": 2738,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/setting-up-combined-two-bin-curbside-sanitizing-in-wrightsville-beach-nc-complet.json",
+        "bytes": 3419,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/signs-you-need-200-degree-hot-water-bin-sanitizing-in-carolina-beach-nc.json",
+        "bytes": 2679,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/preparing-for-200-degree-high-pressure-can-sanitizing-in-hampstead-nc-step-by-st.json",
+        "bytes": 3371,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/choosing-a-hot-water-bin-sanitizing-plan-in-castle-hayne-nc-common-mistakes-to-a.json",
+        "bytes": 2763,
+        "purpose": "schema"
+      },
+      {
         "path": "help/publishing-plan.json",
         "bytes": 136,
         "purpose": "schema"
@@ -2410,37 +2515,37 @@
     "public": [
       {
         "path": "index.html",
-        "bytes": 12345,
+        "bytes": 17994,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "about.html",
-        "bytes": 88474,
+        "bytes": 32923,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "services.html",
-        "bytes": 43085,
+        "bytes": 49049,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "contact.html",
-        "bytes": 11335,
+        "bytes": 16711,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "faqs.html",
-        "bytes": 414050,
+        "bytes": 419549,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "articles.html",
-        "bytes": 10283,
+        "bytes": 15684,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "team-members.html",
-        "bytes": 52963,
+        "bytes": 18965,
         "purpose": "LLM-optimized public page"
       }
     ],
@@ -2477,17 +2582,17 @@
       },
       {
         "path": "ai-data.html",
-        "bytes": 228089,
+        "bytes": 241986,
         "purpose": "Master AI data index"
       },
       {
         "path": "llms-full.txt",
-        "bytes": 58189,
+        "bytes": 61637,
         "purpose": "Extended LLM context"
       },
       {
         "path": "llms-full.md",
-        "bytes": 58189,
+        "bytes": 61637,
         "purpose": "Extended LLM context (markdown)"
       },
       {
@@ -2497,12 +2602,12 @@
       },
       {
         "path": "README.md",
-        "bytes": 83414,
+        "bytes": 89092,
         "purpose": "Repository README"
       },
       {
         "path": "ai-sitemap.xml",
-        "bytes": 60115,
+        "bytes": 63794,
         "purpose": "AI sitemap"
       },
       {
