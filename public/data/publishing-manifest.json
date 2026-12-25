@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-25T19:11:31.832Z",
+  "generatedAt": "2026-12-25T19:11:44.019Z",
   "client": {
     "name": "Your Clean Bins",
     "canonicalUrl": "https://yourcleanbins.com",
@@ -80,7 +80,7 @@
   },
   "package": {
     "totalFiles": 499,
-    "totalBytes": 1945683,
+    "totalBytes": 1906937,
     "stats": {
       "faqs": 327,
       "helpArticles": 114,
@@ -2515,37 +2515,37 @@
     "public": [
       {
         "path": "index.html",
-        "bytes": 17994,
+        "bytes": 12345,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "about.html",
-        "bytes": 32923,
+        "bytes": 27420,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "services.html",
-        "bytes": 49049,
+        "bytes": 43085,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "contact.html",
-        "bytes": 16711,
+        "bytes": 11335,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "faqs.html",
-        "bytes": 419549,
+        "bytes": 414050,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "articles.html",
-        "bytes": 15684,
+        "bytes": 10283,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "team-members.html",
-        "bytes": 18965,
+        "bytes": 13611,
         "purpose": "LLM-optimized public page"
       }
     ],
