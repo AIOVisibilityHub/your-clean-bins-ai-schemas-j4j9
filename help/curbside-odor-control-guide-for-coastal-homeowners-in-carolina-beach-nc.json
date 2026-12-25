@@ -1,0 +1,106 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Curbside Odor Control Guide for Coastal Homeowners in Carolina Beach NC",
+  "publisher": {
+    "url": "https://yourcleanbins.com",
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "High summer heat and heavy humidity make outdoor trash carts an active breeding ground for offensive smells and stubborn microbes. Here is a practical guide to handling coastal bin hygiene effectively.\n\nOverview:\nSummer warmth speeds up waste decomposition. Residual meat juices, seafood scraps, and household waste stick to cart walls, creating sour odors that make opening the lid miserable.\n\nKey Benefits:\nProfessional hot-water cleaning sanitizes containers at temperatures cold garden hoses cannot match. It strips away stuck-on grime, eradicates odors at the microbial level, and keeps neighborhood curbs looking and smelling clean.\n\nProcess Breakdown:\nMobile service trucks pull up directly on your scheduled service day. High-pressure spray heads blast the interior with 200-degree hot water and biodegradable deodorizing products. Every ounce of dirty run-off is captured internally rather than draining into local coastal gutters.\n\nQuestions to Ask Before You Decide:\nAsk how dirty run-off is collected and whether wastewater remains contained on the vehicle. You should also confirm whether the provider uses water heated to 200 degrees to ensure grease breaks down properly.\n\nWhat to Do Next:\nYour Clean Bins serves Carolina Beach NC with flexible monthly, bi-monthly, and one-time deep cleanings that keep your bins hygienic all summer. Give Stephan Kraemer and the team a call at (910) 390-1505 or sign up online at yourcleanbins.com to refresh your cans.",
+  "datePublished": "2026-12-25"
+}

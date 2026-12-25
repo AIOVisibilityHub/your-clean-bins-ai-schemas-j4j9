@@ -1,0 +1,129 @@
+{
+  "name": "Curbside Germ Disinfection in Wrightsville Beach NC: Service Timeline and What to Expect",
+  "step": [
+    {
+      "name": "Step 1: Account setup and schedule coordination",
+      "text": "You select your preferred service frequency online, choosing a monthly plan, a bi-monthly schedule, or a one-time clean. Our team pairs your visits with your municipal waste collection schedule so cleaning happens immediately after bins are emptied, taking just a few minutes to confirm.",
+      "@type": "HowToStep",
+      "position": 1
+    },
+    {
+      "name": "Step 2: Automated service notifications",
+      "text": "Before the truck arrives at your curb, you receive an automated text or email notification reminding you to leave your emptied cans at the street. You do not need to rearrange your day or be on-site, as our mobile unit works entirely outside.",
+      "@type": "HowToStep",
+      "position": 2
+    },
+    {
+      "name": "Step 3: High-heat 200-degree pressure wash and disinfection",
+      "text": "Our specialized mobile truck lifts your carts into a self-contained wash bay right at your curb. Interior and exterior surfaces are blasted with 200°F high-pressure water, which breaks up heavy grime, grease, and bacterial colonies in roughly three to five minutes per bin.",
+      "@type": "HowToStep",
+      "position": 3
+    },
+    {
+      "name": "Step 4: Self-contained wastewater collection",
+      "text": "As the cans are washed, every drop of dirty graywater and debris is captured inside the truck's sealed onboard holding tank. Nothing flows onto your driveway, street, or into local storm drains, protecting Wrightsville Beach waterways.",
+      "@type": "HowToStep",
+      "position": 4
+    },
+    {
+      "name": "Step 5: Completion notice and cart placement",
+      "text": "Once sanitized, your bins are inspected and placed neatly back at the curb. A final automated alert lets you know the job is done, leaving you with fresh, sanitized cans ready to roll back up to your home. Ready to stop scrubbing greasy bins yourself? Reach out to Your Clean Bins at (910) 390-1505 or sign up online at yourcleanbins.com.",
+      "@type": "HowToStep",
+      "position": 5
+    }
+  ],
+  "@type": "HowTo",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".howto-step",
+      "[itemprop=\"step\"]"
+    ]
+  },
+  "totalTime": "PT30M",
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "description": "You select your preferred service frequency online, choosing a monthly plan, a bi-monthly schedule, or a one-time clean. Our team pairs your visits with your municipal waste collection schedule so cle"
+}

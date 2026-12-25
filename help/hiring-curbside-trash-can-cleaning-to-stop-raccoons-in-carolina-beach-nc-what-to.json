@@ -1,0 +1,129 @@
+{
+  "name": "Hiring Curbside Trash Can Cleaning to Stop Raccoons in Carolina Beach NC: What to Ask",
+  "step": [
+    {
+      "name": "Step 1: Trash Collection Confirmation",
+      "text": "Your service takes place on your scheduled municipal trash pickup day. You leave your garbage and recycling cans out at the curb as usual. Once the local waste collection truck completely empties your carts, they remain at the curb ready for the mobile cleaning unit to arrive.",
+      "@type": "HowToStep",
+      "position": 1
+    },
+    {
+      "name": "Step 2: Automated Notification and Staging",
+      "text": "Your Clean Bins notifies you by text or email that the mobile unit is en route or in your neighborhood. A technician positions your empty carts at the rear of the specialized cleaning truck, inspecting the interiors to ensure no solid bags or heavy debris remain before sanitizing begins.",
+      "@type": "HowToStep",
+      "position": 2
+    },
+    {
+      "name": "Step 3: High-Pressure 200-Degree Hot Water Blasting",
+      "text": "The technician mounts your bins onto hydraulic lifting mechanisms that invert them over self-contained hoppers. High-pressure rotating spray heads blast the interior using 200-degree hot water. This extreme heat cuts through grease, lifts baked-on food proteins, and destroys odor-causing bacteria without using harsh synthetic chemicals.",
+      "@type": "HowToStep",
+      "position": 3
+    },
+    {
+      "name": "Step 4: Biodegradable Deodorizing and Exterior Detailing",
+      "text": "After the interior is fully blasted clean, the technician applies eco-friendly, biodegradable deodorizers to neutralize lingering scent compounds. Exterior touchpoints, including handles, rims, and lids where wildlife often place their paws or noses, are sanitized and washed down.",
+      "@type": "HowToStep",
+      "position": 4
+    },
+    {
+      "name": "Step 5: Safe Wastewater Capture and Curb Return",
+      "text": "Every ounce of contaminated wash water is captured directly within the truck's sealed onboard collection tank so nothing spills onto your Carolina Beach driveway or street. The technician returns your fresh, clean carts right to your curb or designated spot and sends a completion notification. What to Do Next Regular monthly or bi-monthly washings keep pest attractants from accumulating again. To book curbside sanitizing for your property in Carolina Beach NC, contact Your Clean Bins at (910) 390-1505 or visit yourcleanbins.com.",
+      "@type": "HowToStep",
+      "position": 5
+    }
+  ],
+  "@type": "HowTo",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".howto-step",
+      "[itemprop=\"step\"]"
+    ]
+  },
+  "totalTime": "PT30M",
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "description": "Your service takes place on your scheduled municipal trash pickup day. You leave your garbage and recycling cans out at the curb as usual. Once the local waste collection truck completely empties your"
+}

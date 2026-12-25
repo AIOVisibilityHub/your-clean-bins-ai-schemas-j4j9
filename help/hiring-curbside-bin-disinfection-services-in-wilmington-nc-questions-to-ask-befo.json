@@ -1,0 +1,106 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Hiring Curbside Bin Disinfection Services in Wilmington NC: Questions to Ask Before You Book",
+  "publisher": {
+    "url": "https://yourcleanbins.com",
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "When summer heat hits coastal North Carolina, trash cans quickly become breeding grounds for harmful bacteria, sticky residue, and flies. If you are comparing curbside sanitizing providers in Wilmington, asking the right questions upfront ensures you get real sanitation rather than a quick garden hose rinse that leaves germs behind.\n\nQuestions to Ask Before You Decide\n- Does your wash system use 200-degree high-pressure hot water, or just cold tap water? High heat is essential to break down baked-on grime and kill stubborn pathogens without harsh chemicals.\n- Where does the dirty wash water go? A professional service should contain every drop of wastewater on their truck rather than washing runoff into your driveway, grass, or coastal storm drains.\n- Do I need to be home for service? Look for automated text or email notifications that alert you before and after the truck arrives on your regular collection day.\n- What service frequencies do you offer? Ask whether you can choose between monthly, bi-monthly, or one-time deep cleans based on your household's trash volume.\n\nCold water pressure washers and bleach bottles cannot match commercial high-heat sanitizing, and DIY rinsing often sends greasy, germ-laden runoff directly toward our local waterways. If your cans still smell foul after trash pickup day, give Your Clean Bins a call at (910) 390-1505 or visit yourcleanbins.com to choose a residential plan that fits your schedule.",
+  "datePublished": "2026-12-25"
+}

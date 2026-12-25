@@ -1,0 +1,106 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Choosing Seasonal Coastal Bin Maintenance in Wilmington NC: What to Ask Before You Sign",
+  "publisher": {
+    "url": "https://yourcleanbins.com",
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Keeping trash and recycling cans fresh along the coast takes more than an occasional garden hose rinse. High humidity, salty breezes, and warm weather accelerate bacterial growth, turning outdoor carts into major neighborhood odor sources. When you are ready to hire a curbside service, evaluating your options carefully ensures you get real sanitation rather than just wet plastic.\n\nWhat to Ask Before You Decide\n\n- Does the equipment use extreme heat? True sanitization requires high-temperature water rather than cold tap rinses.\n- How is wastewater handled? Washing dirty bins over grass or pavement washes grease and contaminants directly toward coastal storm drains.\n- Are notifications provided? You should know exactly when trucks arrive so carts are out at the curb on schedule.\n- Are service plans flexible? Look for routine monthly or bi-monthly setups along with one-time deep cleanings.\n\nYour Clean Bins uses mobile curbside trucks equipped with 200-degree high-pressure hot water and biodegradable deodorizing products. All wastewater is collected safely on board without running into your yard or street. To set up year-round coastal bin maintenance in Wilmington, NC, reach out to Your Clean Bins at (910) 390-1505 or get started online at yourcleanbins.com.",
+  "datePublished": "2026-12-25"
+}

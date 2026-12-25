@@ -1,0 +1,106 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "When to Call for Two-Bin Trash and Recycling Cleaning in Wilmington",
+  "publisher": {
+    "url": "https://yourcleanbins.com",
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Keeping outdoor trash and recycling carts clean along the coast takes more than an occasional rinse. Residue from household garbage, discarded seafood, and beverage containers clings to cart interiors, creating foul smells and attracting pests. Many homeowners try tackling this chore with a garden hose, only to wash contaminated water across their driveway and into neighborhood drainage systems. \n\nWhen Professional Guidance Helps\n- Odors linger outside your garage or patio even after carts are emptied on collection day.\n- Dried food waste or sticky beverage runoff coats the bottom and sides of both your trash and recycling carts.\n- Pests, insects, or neighborhood animals repeatedly target your bins between regular pickup rounds.\n- You want to avoid washing greasy, contaminated runoff directly onto your driveway, lawn, or storm drains.\n\nChoosing professional two-bin cleaning ensures both carts receive proper care on the same visit. Cold garden hose pressure simply cannot cut through stubborn buildup, whereas self-contained mobile equipment captures dirty runoff on-site. If you are tired of dealing with dirty carts in Wilmington, reach out to Your Clean Bins at (910) 390-1505 or visit yourcleanbins.com to choose a monthly or bi-monthly service schedule.",
+  "datePublished": "2026-12-25"
+}

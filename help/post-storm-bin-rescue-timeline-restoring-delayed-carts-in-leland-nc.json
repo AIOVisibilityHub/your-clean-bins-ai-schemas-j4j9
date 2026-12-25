@@ -1,0 +1,129 @@
+{
+  "name": "Post-Storm Bin Rescue Timeline: Restoring Delayed Carts in Leland NC",
+  "step": [
+    {
+      "name": "Step 1: Collection Day Clearance",
+      "text": "The homeowner ensures the municipal or private waste hauler has fully emptied the delayed cans at the curb. This phase takes place during regular morning collection hours and leaves the bin empty for washing.",
+      "@type": "HowToStep",
+      "position": 1
+    },
+    {
+      "name": "Step 2: Mobile Unit Arrival and Notification",
+      "text": "The service technician arrives at your curb with specialized mobile wash equipment, following automated arrival notices sent by text or email. You do not need to stay home from work or wait outside during this quick check-in step.",
+      "@type": "HowToStep",
+      "position": 2
+    },
+    {
+      "name": "Step 3: High-Pressure 200-Degree Hot Water Blasting",
+      "text": "The technician mounts the open carts over automated interior spray heads that wash away caked-on sludge, storm residue, and mold using 200-degree water. This deep thermal cleaning cycle runs for several minutes to break loose rotten film and neutralize lingering bacteria.",
+      "@type": "HowToStep",
+      "position": 3
+    },
+    {
+      "name": "Step 4: Biodegradable Sanitizing and Odor Elimination",
+      "text": "The operator applies eco-safe, biodegradable deodorizers across interior surfaces, handles, and lid edges to kill remaining odors. This application takes only two to three minutes and ensures no harmful residues remain behind.",
+      "@type": "HowToStep",
+      "position": 4
+    },
+    {
+      "name": "Step 5: Full Wastewater Capture and Inspection",
+      "text": "All foul wash water drains directly into the self-contained hopper on the truck, preventing contaminated run-off from reaching driveways or drainage ditches. The technician completes a quick quality inspection and returns the refreshed cans to your curb within ten to fifteen minutes total. What to Prepare Before You Start: Check that your bins are completely free of loose post-storm debris and placed near the roadway after local collection trucks have made their pass. Your Clean Bins helps Leland NC residents recover from storm-related trash delays with professional, self-contained curbside wash units. Contact Your Clean Bins at (910) 390-1505 or visit yourcleanbins.com to book your post-storm bin rescue.",
+      "@type": "HowToStep",
+      "position": 5
+    }
+  ],
+  "@type": "HowTo",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".howto-step",
+      "[itemprop=\"step\"]"
+    ]
+  },
+  "totalTime": "PT30M",
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "description": "The homeowner ensures the municipal or private waste hauler has fully emptied the delayed cans at the curb. This phase takes place during regular morning collection hours and leaves the bin empty for "
+}

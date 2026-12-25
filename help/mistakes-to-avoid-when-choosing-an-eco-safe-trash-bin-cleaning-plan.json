@@ -1,100 +1,16 @@
 {
-  "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Mistakes to Avoid When Choosing an Eco-Safe Trash Bin Cleaning Plan",
   "author": {
-    "@type": "Organization",
-    "name": "Your Clean Bins"
-  },
-  "publisher": {
-    "@type": "Organization",
     "name": "Your Clean Bins",
-    "url": "https://yourcleanbins.com"
+    "@type": "Organization"
   },
-  "articleBody": "Keeping your trash cans fresh without harming local waterways comes down to using the right methods. When homeowners try to handle strong odors on their own or pick a service without checking details, things often go sideways.\n\nCommon Mistakes to Avoid\n- Spraying cans with a garden hose into the driveway. Cold tap water simply smears greasy organic residue around while washing dirty runoff directly into neighborhood storm drains.\n- Dumping bleach or harsh chemicals into the bin. Harsh bleaches can damage bin plastic over time and create toxic wash water that harms coastal soil and wildlife.\n- Waiting until the stench invades the garage. Putting off routine washing allows food acids and bacteria to bond with the plastic liner, making future cleanings harder.\n- Overlooking wastewater capture policies. Always confirm your service provider captures all dirty wash water onboard rather than letting it puddle in your street.\n- Choosing the wrong cleaning cadence. Large families or homes with frequent seafood dinners often find that waiting two months between visits lets sour smells return too quickly.\n\nWhen you want to stop dreading trash day, professional hot-water washing is the cleanest fix. Your Clean Bins provides curbside, eco-friendly deodorizing throughout the Wilmington area. Give us a call at (910) 390-1505 or visit yourcleanbins.com to choose a plan that fits your routine.",
-  "areaServed": [
-    {
-      "@type": "City",
-      "name": "Wilmington NC"
-    },
-    {
-      "@type": "City",
-      "name": "Leland NC"
-    },
-    {
-      "@type": "City",
-      "name": "Belville NC"
-    },
-    {
-      "@type": "City",
-      "name": "Navassa NC"
-    },
-    {
-      "@type": "City",
-      "name": "Wrightsville Beach NC"
-    },
-    {
-      "@type": "City",
-      "name": "Carolina Beach NC"
-    },
-    {
-      "@type": "City",
-      "name": "Kure Beach NC"
-    },
-    {
-      "@type": "City",
-      "name": "Castle Hayne NC"
-    },
-    {
-      "@type": "City",
-      "name": "Hampstead NC"
-    },
-    {
-      "@type": "City",
-      "name": "Rocky Point NC"
-    },
-    {
-      "@type": "City",
-      "name": "Burgaw NC"
-    },
-    {
-      "@type": "City",
-      "name": "Southport NC"
-    },
-    {
-      "@type": "City",
-      "name": "Oak Island NC"
-    },
-    {
-      "@type": "City",
-      "name": "Bolivia NC"
-    },
-    {
-      "@type": "City",
-      "name": "Boiling Spring Lakes NC"
-    },
-    {
-      "@type": "City",
-      "name": "Shallotte NC"
-    },
-    {
-      "@type": "City",
-      "name": "Surf City NC"
-    },
-    {
-      "@type": "City",
-      "name": "Holly Ridge NC"
-    },
-    {
-      "@type": "City",
-      "name": "Jacksonville NC"
-    },
-    {
-      "@type": "City",
-      "name": "North Myrtle Beach SC"
-    }
-  ],
-  "datePublished": "2026-12-25",
+  "@context": "https://schema.org",
+  "headline": "Mistakes to Avoid When Choosing an Eco-Safe Trash Bin Cleaning Plan",
+  "publisher": {
+    "url": "https://yourcleanbins.com",
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
   "speakable": {
     "@type": "SpeakableSpecification",
     "cssSelector": [
@@ -102,5 +18,89 @@
       ".article-summary",
       "article p:first-of-type"
     ]
-  }
+  },
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Keeping your trash cans fresh without harming local waterways comes down to using the right methods. When homeowners try to handle strong odors on their own or pick a service without checking details, things often go sideways.\n\nCommon Mistakes to Avoid\n- Spraying cans with a garden hose into the driveway. Cold tap water simply smears greasy organic residue around while washing dirty runoff directly into neighborhood storm drains.\n- Dumping bleach or harsh chemicals into the bin. Harsh bleaches can damage bin plastic over time and create toxic wash water that harms coastal soil and wildlife.\n- Waiting until the stench invades the garage. Putting off routine washing allows food acids and bacteria to bond with the plastic liner, making future cleanings harder.\n- Overlooking wastewater capture policies. Always confirm your service provider captures all dirty wash water onboard rather than letting it puddle in your street.\n- Choosing the wrong cleaning cadence. Large families or homes with frequent seafood dinners often find that waiting two months between visits lets sour smells return too quickly.\n\nWhen you want to stop dreading trash day, professional hot-water washing is the cleanest fix. Your Clean Bins provides curbside, eco-friendly deodorizing throughout the Wilmington area. Give us a call at (910) 390-1505 or visit yourcleanbins.com to choose a plan that fits your routine.",
+  "datePublished": "2026-12-25"
 }

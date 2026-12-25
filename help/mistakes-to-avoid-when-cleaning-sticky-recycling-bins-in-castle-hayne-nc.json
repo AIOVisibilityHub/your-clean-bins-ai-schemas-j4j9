@@ -1,0 +1,106 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Mistakes to Avoid When Cleaning Sticky Recycling Bins in Castle Hayne NC",
+  "publisher": {
+    "url": "https://yourcleanbins.com",
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Recycling carts frequently accumulate spilled drinks, leaky takeout containers, and sticky residue. Because recyclables are placed loose in the bin, grime settles directly against the plastic floor. Homeowners tackling this problem often make mistakes that create environmental hazards or leave residue behind.\n\nCommon Mistakes to Avoid\n\n- Using cold garden hose pressure: Cold water spreads sticky sugar syrups around rather than melting them away, leaving a tacky film.\n- Rinsing contaminated runoff into the street: Wash water carrying concentrated food residues and dirt flows straight into local drainage systems.\n- Scrubbing with harsh chemicals: Bleach or ammonia blends can degrade container plastic and leave toxic residues that run off into soil.\n- Letting paper items sit over wet syrup: Placing clean cardboard over moist residue glues packaging to the cart bottom, causing collection issues.\n- Neglecting regular cleaning schedules: Infrequent cleanings allow multiple layers of beverage residue to bake under summer heat.\n\nYour Clean Bins removes tough sticky deposits in Castle Hayne, NC, using specialized curbside units powered by 200-degree high-pressure water and biodegradable deodorizers. All dirty water is captured safely on board. Call (910) 390-1505 or reserve service at yourcleanbins.com.",
+  "datePublished": "2026-12-25"
+}

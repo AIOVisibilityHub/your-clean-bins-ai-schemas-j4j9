@@ -1,123 +1,39 @@
 {
-  "@context": "https://schema.org",
-  "@type": "HowTo",
   "name": "Timeline for Curbside Maggot and Larvae Sanitizing: What to Expect During the Process",
-  "description": "Your municipal waste hauler empties your trash cart as usual. We track your pickup schedule and send a text or email notification so you know our specialized mobile cleaning truck will pull up shortly",
-  "totalTime": "PT30M",
-  "areaServed": [
-    {
-      "@type": "City",
-      "name": "Wilmington NC"
-    },
-    {
-      "@type": "City",
-      "name": "Leland NC"
-    },
-    {
-      "@type": "City",
-      "name": "Belville NC"
-    },
-    {
-      "@type": "City",
-      "name": "Navassa NC"
-    },
-    {
-      "@type": "City",
-      "name": "Wrightsville Beach NC"
-    },
-    {
-      "@type": "City",
-      "name": "Carolina Beach NC"
-    },
-    {
-      "@type": "City",
-      "name": "Kure Beach NC"
-    },
-    {
-      "@type": "City",
-      "name": "Castle Hayne NC"
-    },
-    {
-      "@type": "City",
-      "name": "Hampstead NC"
-    },
-    {
-      "@type": "City",
-      "name": "Rocky Point NC"
-    },
-    {
-      "@type": "City",
-      "name": "Burgaw NC"
-    },
-    {
-      "@type": "City",
-      "name": "Southport NC"
-    },
-    {
-      "@type": "City",
-      "name": "Oak Island NC"
-    },
-    {
-      "@type": "City",
-      "name": "Bolivia NC"
-    },
-    {
-      "@type": "City",
-      "name": "Boiling Spring Lakes NC"
-    },
-    {
-      "@type": "City",
-      "name": "Shallotte NC"
-    },
-    {
-      "@type": "City",
-      "name": "Surf City NC"
-    },
-    {
-      "@type": "City",
-      "name": "Holly Ridge NC"
-    },
-    {
-      "@type": "City",
-      "name": "Jacksonville NC"
-    },
-    {
-      "@type": "City",
-      "name": "North Myrtle Beach SC"
-    }
-  ],
   "step": [
     {
-      "@type": "HowToStep",
-      "position": 1,
       "name": "Step 1: Morning Trash Pickup and Notification",
-      "text": "Your municipal waste hauler empties your trash cart as usual. We track your pickup schedule and send a text or email notification so you know our specialized mobile cleaning truck will pull up shortly after your cart is emptied on collection day."
+      "text": "Your municipal waste hauler empties your trash cart as usual. We track your pickup schedule and send a text or email notification so you know our specialized mobile cleaning truck will pull up shortly after your cart is emptied on collection day.",
+      "@type": "HowToStep",
+      "position": 1
     },
     {
-      "@type": "HowToStep",
-      "position": 2,
       "name": "Step 2: Bin Inspection and Safety Assessment",
-      "text": "Our technician checks the emptied cart at the curb to gauge the extent of the infestation. We locate active fly larvae, egg pockets clustered along the lid edges, and sticky food residues glued to the bottom corners that continue attracting adult flies."
+      "text": "Our technician checks the emptied cart at the curb to gauge the extent of the infestation. We locate active fly larvae, egg pockets clustered along the lid edges, and sticky food residues glued to the bottom corners that continue attracting adult flies.",
+      "@type": "HowToStep",
+      "position": 2
     },
     {
-      "@type": "HowToStep",
-      "position": 3,
       "name": "Step 3: 200-Degree High-Pressure Sanitizing Blast",
-      "text": "The cart is loaded onto our truck’s automated hydraulic lift and raised over the self-contained hopper. Rotating wash heads spray 200-degree water under extreme pressure, immediately eliminating larvae, neutralizing invisible fly eggs, and stripping away baked-on organic sludge without using harsh poisons."
+      "text": "The cart is loaded onto our truck’s automated hydraulic lift and raised over the self-contained hopper. Rotating wash heads spray 200-degree water under extreme pressure, immediately eliminating larvae, neutralizing invisible fly eggs, and stripping away baked-on organic sludge without using harsh poisons.",
+      "@type": "HowToStep",
+      "position": 3
     },
     {
-      "@type": "HowToStep",
-      "position": 4,
       "name": "Step 4: Biodegradable Odor Treatment and Wipe-Down",
-      "text": "Once the high-temperature water cycle finishes stripping away organic waste, we treat the cart surfaces with biodegradable sanitizing and deodorizing products. This eliminates lingering sour scents that signal adult flies to return and lay fresh eggs."
+      "text": "Once the high-temperature water cycle finishes stripping away organic waste, we treat the cart surfaces with biodegradable sanitizing and deodorizing products. This eliminates lingering sour scents that signal adult flies to return and lay fresh eggs.",
+      "@type": "HowToStep",
+      "position": 4
     },
     {
-      "@type": "HowToStep",
-      "position": 5,
       "name": "Step 5: Enclosed Wastewater Disposal and Cart Return",
-      "text": "All dirty water, grease, and larvae are sucked into our onboard storage tank, ensuring zero contaminated waste spills onto your property or into storm drains. We roll your spotless cart back, send a completion text, and leave your cans sanitary. For fast help with stubborn larvae, contact Your Clean Bins at (910) 390-1505 or book your service online at yourcleanbins.com."
+      "text": "All dirty water, grease, and larvae are sucked into our onboard storage tank, ensuring zero contaminated waste spills onto your property or into storm drains. We roll your spotless cart back, send a completion text, and leave your cans sanitary. For fast help with stubborn larvae, contact Your Clean Bins at (910) 390-1505 or book your service online at yourcleanbins.com.",
+      "@type": "HowToStep",
+      "position": 5
     }
   ],
+  "@type": "HowTo",
+  "@context": "https://schema.org",
   "speakable": {
     "@type": "SpeakableSpecification",
     "cssSelector": [
@@ -125,5 +41,89 @@
       ".howto-step",
       "[itemprop=\"step\"]"
     ]
-  }
+  },
+  "totalTime": "PT30M",
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "description": "Your municipal waste hauler empties your trash cart as usual. We track your pickup schedule and send a text or email notification so you know our specialized mobile cleaning truck will pull up shortly"
 }

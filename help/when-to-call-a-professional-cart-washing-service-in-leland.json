@@ -1,0 +1,106 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "When to Call a Professional Cart Washing Service in Leland",
+  "publisher": {
+    "url": "https://yourcleanbins.com",
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Hosing out your own trash and recycling carts seems simple enough until you are left standing in a puddle of foul, greasy water right by your driveway. When standard garden hoses fail to cut through sticky grime, calling in a professional curbside service is usually the smartest move.\n\nWhen Professional Guidance Helps\n- Odors linger even after the bin is empty: Deep-seated bacteria produce strong smells that cold tap water and regular soap simply cannot remove.\n- Heavy buildup coats the cart floor: Accumulated juices and residue bond to plastic surfaces, creating stubborn crusts along the bottom seams.\n- Insects and pests keep hovering: Warm grease and food particles attract flies and pests directly to your cart lid and handles.\n- You want to protect the yard: Spraying bins manually washes harsh grime and dirty runoff across your driveway and into turf areas.\n\nInstead of handling the mess yourself, professional cleaning uses high-pressure hot water to break down stubborn grime thoroughly and safely. The team at Your Clean Bins provides complete exterior and interior washing right at your curb in Leland. Call (910) 390-1505 or head to yourcleanbins.com to get your carts scheduled.",
+  "datePublished": "2026-12-25"
+}

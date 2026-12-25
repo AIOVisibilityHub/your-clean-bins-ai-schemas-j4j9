@@ -1,0 +1,135 @@
+{
+  "name": "What to Expect During Curbside Bin Cleaning in Carolina Beach: Complete Service Guide",
+  "step": [
+    {
+      "name": "Step 1: Trash Collection and Cart Placement",
+      "text": "Before cleaning begins, local municipal haulers empty your garbage or recycling containers on your normal pickup route. You leave your emptied carts right at the curb so the mobile service vehicle can easily reach them.",
+      "@type": "HowToStep",
+      "position": 1
+    },
+    {
+      "name": "Step 2: Automated Lift and Enclosed Placement",
+      "text": "The cleaning technician positions the specialized mobile truck at your curb and mounts your bins onto hydraulic lifting arms. The containers are raised into a self-contained cleaning bay that completely surrounds the bin openings. This setup ensures all spraying happens in an isolated zone.",
+      "@type": "HowToStep",
+      "position": 2
+    },
+    {
+      "name": "Step 3: High-Pressure 200-Degree Hot Water Blasting",
+      "text": "Inside the wash hopper, rotating spray heads blast the interior surfaces with 200-degree high-pressure hot water. The extreme heat dissolves stuck-on grease, loosens baked grime, and neutralizes foul-smelling bacteria without relying on harsh chemicals.",
+      "@type": "HowToStep",
+      "position": 3
+    },
+    {
+      "name": "Step 4: Exterior Wash and Deodorizing",
+      "text": "Technicians manually spray down the outside of the cart, paying close attention to high-contact spots like handles, rims, and wheels. Eco-safe, biodegradable deodorizing products are applied to leave the plastic smelling completely fresh.",
+      "@type": "HowToStep",
+      "position": 4
+    },
+    {
+      "name": "Step 5: Complete Self-Contained Wastewater Collection",
+      "text": "Every drop of dirty wash water falls straight into the mobile unit's onboard holding tank. Nothing drains into your driveway, street, or nearby coastal storm drains, keeping local waterways fully protected from dirty runoff.",
+      "@type": "HowToStep",
+      "position": 5
+    },
+    {
+      "name": "Step 6: Curbside Return and Customer Notification",
+      "text": "Once sanitized and checked, the cleaned carts are placed back neatly at the curb. You receive prompt text or email notifications confirming the service is done, meaning you never need to be home while the work takes place. Ready to refresh your bins in Carolina Beach? Call Your Clean Bins at (910) 390-1505 or visit yourcleanbins.com to book your cleaning.",
+      "@type": "HowToStep",
+      "position": 6
+    }
+  ],
+  "@type": "HowTo",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".howto-step",
+      "[itemprop=\"step\"]"
+    ]
+  },
+  "totalTime": "PT30M",
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "description": "Before cleaning begins, local municipal haulers empty your garbage or recycling containers on your normal pickup route. You leave your emptied carts right at the curb so the mobile service vehicle can"
+}

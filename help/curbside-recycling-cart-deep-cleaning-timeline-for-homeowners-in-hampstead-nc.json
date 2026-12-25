@@ -1,0 +1,135 @@
+{
+  "name": "Curbside Recycling Cart Deep Cleaning Timeline for Homeowners in Hampstead NC",
+  "step": [
+    {
+      "name": "Step 1: Automated notification and curb placement",
+      "text": "Homeowners receive advance text and email reminders before service day. You leave your empty recycling cart out at the curb following your normal municipal or neighborhood collection route, with no need to stay home.",
+      "@type": "HowToStep",
+      "position": 1
+    },
+    {
+      "name": "Step 2: On-site inspection and cart staging",
+      "text": "The technician arrives in a specialized mobile cleaning truck. The team checks the container interior to confirm it is empty of loose recyclables and inspects the level of sticky sugar residue and liquid buildup.",
+      "@type": "HowToStep",
+      "position": 2
+    },
+    {
+      "name": "Step 3: High-heat hydraulic pressure washing",
+      "text": "The cart is lifted into position over the self-contained hopper. Specialized rotating spray heads blast the interior using 200-degree high-pressure water, instantly melting away tacky residues, baked-on sugars, and clinging grime without abrasive chemicals.",
+      "@type": "HowToStep",
+      "position": 3
+    },
+    {
+      "name": "Step 4: Exterior cleaning and deodorization",
+      "text": "Technicians clean the exterior touch points, lid, and wheels using high-pressure spray and biodegradable deodorizing products. This eliminates sticky handholds and leaves the cart sanitary and smelling fresh.",
+      "@type": "HowToStep",
+      "position": 4
+    },
+    {
+      "name": "Step 5: Self-contained wastewater capture and disposal",
+      "text": "All grease, sugar syrup, and dirty wastewater drain directly into the truck's self-contained holding tank rather than washing down your driveway or entering coastal storm drains.",
+      "@type": "HowToStep",
+      "position": 5
+    },
+    {
+      "name": "Step 6: Curbside return and completion alert",
+      "text": "The sanitized, dry cart is rolled back to your curb or designated staging area. You receive a final notification confirming the service is complete and ready for use. To schedule recycling cart deep cleaning in Hampstead, NC, contact Your Clean Bins at (910) 390-1505 or visit yourcleanbins.com.",
+      "@type": "HowToStep",
+      "position": 6
+    }
+  ],
+  "@type": "HowTo",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".howto-step",
+      "[itemprop=\"step\"]"
+    ]
+  },
+  "totalTime": "PT30M",
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "description": "Homeowners receive advance text and email reminders before service day. You leave your empty recycling cart out at the curb following your normal municipal or neighborhood collection route, with no ne"
+}

@@ -1,0 +1,129 @@
+{
+  "name": "Setting Up Seasonal Trash Bin Sanitation in Kure Beach: Service Timeline",
+  "step": [
+    {
+      "name": "Step 1: Selecting your residential schedule",
+      "text": "You begin by choosing between monthly maintenance, bi-monthly visits, or a one-time seasonal reset based on your household waste volume. You provide your local Kure Beach address and municipal pickup day, which takes just a few minutes online.",
+      "@type": "HowToStep",
+      "position": 1
+    },
+    {
+      "name": "Step 2: Automated pre-service notification",
+      "text": "The day before or morning of your scheduled visit, you receive a text and email alert reminding you to leave your emptied cans at the curb. There is no need to stay home, arrange gate codes, or wait around for technicians to arrive.",
+      "@type": "HowToStep",
+      "position": 2
+    },
+    {
+      "name": "Step 3: High-pressure thermal cleaning at the curb",
+      "text": "Once city collection trucks empty your cans, our specialized mobile truck pulls up curbside. The technician places your containers onto mechanical lifters that position them over rotating nozzles. The system blasts all interior surfaces with 200-degree hot water under extreme pressure, cutting loose baked-on coastal grime and sludge in just minutes per bin.",
+      "@type": "HowToStep",
+      "position": 3
+    },
+    {
+      "name": "Step 4: Self-contained wastewater recovery and deodorizing",
+      "text": "While the high-temperature water flushes away contaminants, the entire volume of dirty wash water is captured directly inside the truck's self-contained hopper. None of the bacteria or oily runoff touches your driveway or drains into local coastal waters. The tech then applies biodegradable deodorizers to leave the can fresh.",
+      "@type": "HowToStep",
+      "position": 4
+    },
+    {
+      "name": "Step 5: Completion confirmation and curb placement",
+      "text": "The technician inspects the cart, wipes down exterior touchpoints, and returns your sanitized container neatly to your curb. You receive an immediate completion text and email so you know your cans are clean and ready to roll back to your garage. What to Expect During the Process Your cans stay fresh through every season without messy garden hoses or driveway puddles. Ready to get started with family-owned curbside service in Kure Beach? Call Your Clean Bins at (910) 390-1505.",
+      "@type": "HowToStep",
+      "position": 5
+    }
+  ],
+  "@type": "HowTo",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".howto-step",
+      "[itemprop=\"step\"]"
+    ]
+  },
+  "totalTime": "PT30M",
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "description": "You begin by choosing between monthly maintenance, bi-monthly visits, or a one-time seasonal reset based on your household waste volume. You provide your local Kure Beach address and municipal pickup "
+}

@@ -1,0 +1,106 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Comparing Scheduled Post-Pickup Bin Cleaning Plans in Carolina Beach NC",
+  "publisher": {
+    "url": "https://yourcleanbins.com",
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Coordinating bin sanitizing right after your waste hauler empties your carts keeps your property fresh without storing empty, stinking cans on your driveway. When deciding between recurring service frequencies or a single visit, looking at your household routines helps identify the best value.\n\nHow to Compare Your Options\n- Monthly service (12 cleanings per year): Best suited for larger households, homes with young children in diapers, pet owners, or coastal residences that store bins inside warm garages year-round. It guarantees continuous protection against bacteria and flies.\n- Bi-monthly service (6 cleanings per year): An economical, hassle-free middle ground for smaller households or properties wanting regular maintenance every other month without managing each visit manually.\n- One-time deep clean: Ideal for moving into a new home, staging a property for sale, cleaning up after hosting major seasonal gatherings, or testing out professional results before committing to a yearly schedule.\n- Multi-can coverage: If you generate equal amounts of recycling and landfill waste, bundling both carts keeps odors from migrating between bins.\n\nMatching your schedule to how quickly waste accumulates keeps your property tidy without paying for unnecessary appointments. To set up recurring post-pickup service in Carolina Beach NC, get in touch with Your Clean Bins at (910) 390-1505 or visit yourcleanbins.com today.",
+  "datePublished": "2026-12-25"
+}

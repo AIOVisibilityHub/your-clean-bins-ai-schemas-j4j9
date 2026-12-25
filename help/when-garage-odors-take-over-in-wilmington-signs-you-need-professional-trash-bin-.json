@@ -1,0 +1,106 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "When Garage Odors Take Over in Wilmington: Signs You Need Professional Trash Bin Sanitizing",
+  "publisher": {
+    "url": "https://yourcleanbins.com",
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Storing your garbage cans inside an attached garage keeps neighborhood animals away and satisfies community guidelines, but coastal North Carolina heat can turn those containers into a major odor problem fast. When regular bagging stops keeping smells at bay, basic rinsing with a garden hose rarely solves the underlying issue.\n\nWhen Professional Guidance Helps:\n- Persistent foul odors drift into your kitchen or living areas every time the garage entry door opens.\n- Sticky residue, dark grime, or grease stays caked onto the interior bottom corners despite personal cleaning efforts.\n- Flies, gnats, or maggots reappear inside or around the plastic lid seals between collection cycles.\n- Runoff from garden-hose rinsing pools in your driveway or threatens nearby storm drains with greasy contaminants.\n\nGarden hoses use cold tap water that simply spreads grease and bacteria around without breaking down stuck-on food waste. High-temperature sanitizing at 200 degrees paired with self-contained wastewater recovery lifts stubborn film and stops odors at the source. If your indoor air quality is suffering from garage-stored carts, contact Your Clean Bins in Wilmington at (910) 390-1505 to discuss monthly, bi-monthly, or one-time curbside sanitizing visits.",
+  "datePublished": "2026-12-25"
+}

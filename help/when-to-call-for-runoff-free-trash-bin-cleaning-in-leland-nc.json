@@ -1,0 +1,106 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "When to Call for Runoff-Free Trash Bin Cleaning in Leland NC",
+  "publisher": {
+    "url": "https://yourcleanbins.com",
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Rinsing your trash can with a garden hose in Leland NC often leaves a puddle of foul, greasy water that trickles straight down the driveway toward storm sewers. Because neighborhood grates lead straight to local wetlands and drainage ponds, managing dirty wash water at home quickly turns into an environmental hassle. Knowing when to step back from DIY cleaning and bring in a self-contained mobile unit helps protect your neighborhood and saves you from dealing with filthy runoff.\n\nWhen Professional Guidance Helps\n- Persistent foul odors linger near your garage even after repeated cold-water rinses.\n- Sticky residue, grease, or spoiled food remains baked into the bottom corners of your bins.\n- Slime and dirty puddles begin running down your driveway apron toward the street gutter.\n- Pests, flies, or maggots start swarming around closed lids between weekly collection days.\n- You lack a safe, approved drainage spot on your property to capture soiled wash water.\n\nHosing out carts by hand relies on low-pressure, cold tap water that merely loosens bacteria without killing it, all while sending dirty runoff into public drains. Your Clean Bins brings specialized equipment right to your curb in Leland, using 200-degree high-pressure hot water and biodegradable deodorizers inside a self-contained hopper that captures all wastewater. If your cans need deep sanitizing without the mess, call Your Clean Bins at (910) 390-1505 or visit their website to pick a plan.",
+  "datePublished": "2026-12-25"
+}

@@ -1,0 +1,129 @@
+{
+  "name": "Setting Up Combined Two-Bin Curbside Sanitizing in Wrightsville Beach NC: Complete Guide",
+  "step": [
+    {
+      "name": "Step 1: Selecting your service schedule",
+      "text": "Review how quickly your household fills both refuse and recycling carts throughout the month. Busy households or rental properties often prefer monthly visits, while smaller homes might choose a bi-monthly plan consisting of six visits a year. You complete this initial setup online in just a few minutes, choosing the specific plan that matches your weekly trash volume.",
+      "@type": "HowToStep",
+      "position": 1
+    },
+    {
+      "name": "Step 2: Receiving your schedule notification",
+      "text": "Before your assigned service day arrives, you will receive text and email alerts confirming when our mobile cleaning unit will arrive in your neighborhood. This happens automatically, keeping you informed about the exact timing so you never have to wonder when the truck is pulling up.",
+      "@type": "HowToStep",
+      "position": 2
+    },
+    {
+      "name": "Step 3: Emptying your carts on collection morning",
+      "text": "Leave both of your bins at the curb following your regular municipal waste and recycling haul. Your Clean Bins schedules stops after local trucks empty your carts, ensuring containers are completely clear of bags and debris before the cleaning cycle starts.",
+      "@type": "HowToStep",
+      "position": 3
+    },
+    {
+      "name": "Step 4: Curbside high-pressure washing",
+      "text": "Our specialized mobile equipment lifts your trash and recycling carts and blasts the interiors with 200-degree high-pressure hot water combined with biodegradable deodorizers. This phase takes only a few minutes per stop and strips away grease, bacteria, and built-up gunk without requiring you to be home.",
+      "@type": "HowToStep",
+      "position": 4
+    },
+    {
+      "name": "Step 5: Wastewater containment and cart placement",
+      "text": "All dirty wash water is vacuumed directly into our self-contained onboard hopper so zero runoff reaches your driveway or Wrightsville Beach storm drains. Your clean, sanitized, and deodorized bins are set back neatly at the curb, ready to be rolled into your garage. Ready for fresh, hygienic bins without the mess? Contact Your Clean Bins to set up your curbside service today.",
+      "@type": "HowToStep",
+      "position": 5
+    }
+  ],
+  "@type": "HowTo",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".howto-step",
+      "[itemprop=\"step\"]"
+    ]
+  },
+  "totalTime": "PT30M",
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "description": "Review how quickly your household fills both refuse and recycling carts throughout the month. Busy households or rental properties often prefer monthly visits, while smaller homes might choose a bi-mo"
+}

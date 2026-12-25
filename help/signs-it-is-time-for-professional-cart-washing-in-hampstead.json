@@ -1,0 +1,106 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Signs It Is Time for Professional Cart Washing in Hampstead",
+  "publisher": {
+    "url": "https://yourcleanbins.com",
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Hampstead homeowners often wonder when manual rinsing is no longer enough to keep garbage and recycling bins sanitary. If you notice persistent issues around your storage area, scheduling professional cart washing resolves the underlying causes quickly.\n\nSigns It Is Time for Professional Help\n- Strong smells reach your garage or entryway: If opening your garage door hits you with a wall of sour trash odor, deep sanitizing is overdue.\n- Water runoff stains your driveway: Trying to spray bins yourself leaves dirty, oily streaks across concrete that are tough to remove.\n- Visible residue clings to the bottom: Thick layers of built-up grime resist cold hose pressure and need high-heat washing to break free.\n- You see signs of pests: Flies and maggots thrive when damp residue sits inside warm plastic containers between collection cycles.\n\nWhat to Do Next\nScheduling an appointment takes only a few minutes, and you do not have to wait at home for the truck to arrive. Your Clean Bins brings self-contained mobile equipment directly to your curb in Hampstead, lifting away grime with 200-degree water while capturing all dirty runoff safely. Give us a call at (910) 390-1505 or visit yourcleanbins.com to book your service today.",
+  "datePublished": "2026-12-25"
+}

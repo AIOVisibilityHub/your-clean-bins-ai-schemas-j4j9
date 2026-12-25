@@ -1,0 +1,129 @@
+{
+  "name": "Scheduling Post-Pickup-Day Trash Bin Sanitizing in Hampstead: Timeline and What to Expect",
+  "step": [
+    {
+      "name": "Step 1: Route Alignment and Plan Selection",
+      "text": "You choose between a monthly recurring plan (12 cleanings per year), a bi-monthly plan (6 cleanings yearly), or an initial one-time service based on your household waste volume. Your service visit is matched directly to your Hampstead waste collection day so cleaning happens immediately after the bins are dumped. This setup takes just a few minutes online or over the phone.",
+      "@type": "HowToStep",
+      "position": 1
+    },
+    {
+      "name": "Step 2: Automated Notification and Staging",
+      "text": "You receive automated text and email alerts reminding you that your cleaning crew is scheduled for your upcoming pickup window. You leave your trash and recycling containers out by the curb following your regular garbage truck run. There is no need to stay home or take time off work while the technician performs the work.",
+      "@type": "HowToStep",
+      "position": 2
+    },
+    {
+      "name": "Step 3: High-Temperature Sanitizing and Deodorizing",
+      "text": "The specialized mobile wash unit arrives at your curb while the containers are completely empty. Technicians lift your bins onto the self-contained wash mechanism, where 200-degree high-pressure water cleans away caked-on waste, grease, and bacteria from every corner. Biodegradable deodorizers are applied to neutralize sour smells.",
+      "@type": "HowToStep",
+      "position": 3
+    },
+    {
+      "name": "Step 4: Self-Contained Wastewater Capture",
+      "text": "Throughout the washing cycle, all dirty rinse water is pumped into an internal collection hopper aboard the mobile vehicle. This contained process guarantees zero foul runoff spills across your driveway, yard, or street, keeping community gutters and coastal drain systems clean and protected.",
+      "@type": "HowToStep",
+      "position": 4
+    },
+    {
+      "name": "Step 5: Completion Alert and Return to Storage",
+      "text": "The technician performs a final quality check, lowers the clean, sanitized bins back onto your curbside apron, and sends a completion notification to your phone or email. You simply roll fresh, odor-free carts back to your garage or storage area at your convenience. To align your Hampstead bins with a dependable post-pickup sanitizing routine, reach out to Your Clean Bins at (910) 390-1505 or get started through yourcleanbins.com.",
+      "@type": "HowToStep",
+      "position": 5
+    }
+  ],
+  "@type": "HowTo",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".howto-step",
+      "[itemprop=\"step\"]"
+    ]
+  },
+  "totalTime": "PT30M",
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "description": "You choose between a monthly recurring plan (12 cleanings per year), a bi-monthly plan (6 cleanings yearly), or an initial one-time service based on your household waste volume. Your service visit is "
+}

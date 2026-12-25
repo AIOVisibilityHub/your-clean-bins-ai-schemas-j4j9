@@ -1,123 +1,39 @@
 {
-  "@context": "https://schema.org",
-  "@type": "HowTo",
   "name": "Timeline for Curbside Biodegradable Bin Deodorizing: What to Expect During the Process",
-  "description": "Your local municipal waste truck comes by to empty your garbage and recycling carts as scheduled. Meanwhile, you receive a text or email notification alerting you that our mobile cleaning unit is sche",
-  "totalTime": "PT30M",
-  "areaServed": [
-    {
-      "@type": "City",
-      "name": "Wilmington NC"
-    },
-    {
-      "@type": "City",
-      "name": "Leland NC"
-    },
-    {
-      "@type": "City",
-      "name": "Belville NC"
-    },
-    {
-      "@type": "City",
-      "name": "Navassa NC"
-    },
-    {
-      "@type": "City",
-      "name": "Wrightsville Beach NC"
-    },
-    {
-      "@type": "City",
-      "name": "Carolina Beach NC"
-    },
-    {
-      "@type": "City",
-      "name": "Kure Beach NC"
-    },
-    {
-      "@type": "City",
-      "name": "Castle Hayne NC"
-    },
-    {
-      "@type": "City",
-      "name": "Hampstead NC"
-    },
-    {
-      "@type": "City",
-      "name": "Rocky Point NC"
-    },
-    {
-      "@type": "City",
-      "name": "Burgaw NC"
-    },
-    {
-      "@type": "City",
-      "name": "Southport NC"
-    },
-    {
-      "@type": "City",
-      "name": "Oak Island NC"
-    },
-    {
-      "@type": "City",
-      "name": "Bolivia NC"
-    },
-    {
-      "@type": "City",
-      "name": "Boiling Spring Lakes NC"
-    },
-    {
-      "@type": "City",
-      "name": "Shallotte NC"
-    },
-    {
-      "@type": "City",
-      "name": "Surf City NC"
-    },
-    {
-      "@type": "City",
-      "name": "Holly Ridge NC"
-    },
-    {
-      "@type": "City",
-      "name": "Jacksonville NC"
-    },
-    {
-      "@type": "City",
-      "name": "North Myrtle Beach SC"
-    }
-  ],
   "step": [
     {
-      "@type": "HowToStep",
-      "position": 1,
       "name": "Step 1: Trash Collection and Automated Reminders",
-      "text": "Your local municipal waste truck comes by to empty your garbage and recycling carts as scheduled. Meanwhile, you receive a text or email notification alerting you that our mobile cleaning unit is scheduled to arrive curbside shortly after your bins are emptied."
+      "text": "Your local municipal waste truck comes by to empty your garbage and recycling carts as scheduled. Meanwhile, you receive a text or email notification alerting you that our mobile cleaning unit is scheduled to arrive curbside shortly after your bins are emptied.",
+      "@type": "HowToStep",
+      "position": 1
     },
     {
-      "@type": "HowToStep",
-      "position": 2,
       "name": "Step 2: Curbside Inspection and Setup",
-      "text": "Once the mobile cleaning rig arrives at your curb, our technician examines both the interior and exterior of your bins. We inspect for stuck-on organic waste, stubborn grease, and heavy buildup while ensuring the carts are completely empty and ready to be mounted onto the lifting mechanism."
+      "text": "Once the mobile cleaning rig arrives at your curb, our technician examines both the interior and exterior of your bins. We inspect for stuck-on organic waste, stubborn grease, and heavy buildup while ensuring the carts are completely empty and ready to be mounted onto the lifting mechanism.",
+      "@type": "HowToStep",
+      "position": 2
     },
     {
-      "@type": "HowToStep",
-      "position": 3,
       "name": "Step 3: 200-Degree High-Pressure Wash Cycle",
-      "text": "The bins are lifted inverted over our specialized mobile hopper. Dual rotating wash heads blast the interior with 200-degree high-pressure hot water. The intense heat softens baked-on food remnants, lifts surface film, and kills off odor-causing bacteria without relying on harsh caustic chemicals."
+      "text": "The bins are lifted inverted over our specialized mobile hopper. Dual rotating wash heads blast the interior with 200-degree high-pressure hot water. The intense heat softens baked-on food remnants, lifts surface film, and kills off odor-causing bacteria without relying on harsh caustic chemicals.",
+      "@type": "HowToStep",
+      "position": 3
     },
     {
-      "@type": "HowToStep",
-      "position": 4,
       "name": "Step 4: Biodegradable Deodorizing Treatment",
-      "text": "After the high-heat wash cycle strips away the grease and bacteria, the interior surfaces receive a gentle treatment with eco-friendly, biodegradable deodorizing products. This leaves behind a fresh, neutral scent that discourages pests while remaining safe for families, pets, and neighborhood greenery."
+      "text": "After the high-heat wash cycle strips away the grease and bacteria, the interior surfaces receive a gentle treatment with eco-friendly, biodegradable deodorizing products. This leaves behind a fresh, neutral scent that discourages pests while remaining safe for families, pets, and neighborhood greenery.",
+      "@type": "HowToStep",
+      "position": 4
     },
     {
-      "@type": "HowToStep",
-      "position": 5,
       "name": "Step 5: Full Wastewater Capture and Return",
-      "text": "Every ounce of greasy, dirty runoff is collected inside our self-contained onboard hopper so nothing touches your driveway or runs into municipal storm drains. The fresh, sanitized cans are rolled neatly back near your home, followed by a final completion alert. Ready to refresh your bins? Reach out to Your Clean Bins at (910) 390-1505 or sign up online at yourcleanbins.com."
+      "text": "Every ounce of greasy, dirty runoff is collected inside our self-contained onboard hopper so nothing touches your driveway or runs into municipal storm drains. The fresh, sanitized cans are rolled neatly back near your home, followed by a final completion alert. Ready to refresh your bins? Reach out to Your Clean Bins at (910) 390-1505 or sign up online at yourcleanbins.com.",
+      "@type": "HowToStep",
+      "position": 5
     }
   ],
+  "@type": "HowTo",
+  "@context": "https://schema.org",
   "speakable": {
     "@type": "SpeakableSpecification",
     "cssSelector": [
@@ -125,5 +41,89 @@
       ".howto-step",
       "[itemprop=\"step\"]"
     ]
-  }
+  },
+  "totalTime": "PT30M",
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "description": "Your local municipal waste truck comes by to empty your garbage and recycling carts as scheduled. Meanwhile, you receive a text or email notification alerting you that our mobile cleaning unit is sche"
 }

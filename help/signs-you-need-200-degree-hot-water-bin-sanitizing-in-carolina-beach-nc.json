@@ -1,0 +1,106 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Signs You Need 200-Degree Hot-Water Bin Sanitizing in Carolina Beach NC",
+  "publisher": {
+    "url": "https://yourcleanbins.com",
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Standard garden hose nozzles provide around 40 to 60 pounds of pressure using tap-temperature water, which is rarely enough to dislodge dried muck, grease layers, and bacterial colonies inside dirty trash cans. In coastal areas like Carolina Beach, warm temperatures accelerate decomposition, turning minor residues into intense odors and health hazards. Upgrading to a professional 200-degree high-pressure wash sanitizes surfaces that cold water simply cannot fix.\n\nWhen Professional Guidance Helps\n- Thick grease, melted food scraps, or mystery liquids have hardened on the bottom ridges and refuse to budge with household cleaners.\n- Strong, sour odors hit you immediately whenever the bin lid opens, even when the container is completely empty.\n- Maggots, flies, or gnats repeatedly nest inside the container due to organic film stuck on the interior plastic walls.\n- You want to eliminate harmful bacteria and mold spores without using harsh chemical bleaches that could damage your grass or driveway.\n- Dark mold or mildew stains have developed inside the bin corners due to coastal ocean humidity.\n\nProfessional sanitizing relies on 200°F water to melt grime and neutralize odor-causing agents while keeping driveways spotless. Your Clean Bins provides curbside deep-cleaning throughout Carolina Beach with complete wastewater recovery. Call our team to schedule your first visit.",
+  "datePublished": "2026-12-25"
+}

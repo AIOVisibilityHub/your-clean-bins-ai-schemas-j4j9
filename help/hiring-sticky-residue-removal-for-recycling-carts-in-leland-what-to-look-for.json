@@ -1,0 +1,106 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Hiring Sticky Residue Removal for Recycling Carts in Leland: What to Look For",
+  "publisher": {
+    "url": "https://yourcleanbins.com",
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "It is easy to assume blue recycling carts stay relatively clean since they hold cardboard and plastics. But in Leland, half-rinsed milk jugs, sticky beverage cans, wine bottles, and condiment jars quickly leave a sugary, fermented puddle at the bottom of the container. \n\nCommon Mistakes to Avoid\n\n1. Waiting until sugar syrup cements to the plastic: Sugary syrups attract ants and yellowjackets, baking rock-hard under the coastal Carolina sun until cold hose pressure cannot dislodge them.\n2. Scrubbing inside by hand with toxic chemicals: Reaching inside a deep recycling cart exposes your skin to nasty bacterial slime, and harsh chemical cleaners can contaminate future recyclables.\n3. Hosing sticky sludge onto the lawn or driveway: Wash water carrying fermented sugars and grease creates slick spots, stains driveways, and runs off into street gutters.\n4. Assuming one rinse solves persistent odors: Syrupy residues seep into the porous bottom seams of heavy-duty plastic carts, requiring thermal treatment to fully release.\n5. Neglecting the outside handles and lid edges: Sticky residues inevitably transfer to where your family grabs the can each week.\n\nWhen Professional Guidance Helps\nIf repeated attempts with a hose leave behind cloudy scum, sticky patches, or foul sweet rot, it is time to bring in professional equipment. Your Clean Bins uses 200-degree high-pressure water to dissolve hardened syrups on contact without polluting local storm drains. Call (910) 390-1505 or visit yourcleanbins.com to book your Leland cart cleaning.",
+  "datePublished": "2026-12-25"
+}

@@ -1,0 +1,129 @@
+{
+  "name": "Hiring a Curbside Bin Cleaning Service in Wilmington NC: What to Check Before Booking",
+  "step": [
+    {
+      "name": "Step 1: Plan Selection and Online Scheduling",
+      "text": "You choose between a monthly recurring visit, a bi-monthly plan, or a one-time deep cleaning depending on your household waste volume. You provide your regular trash collection schedule so the cleaning stop aligns smoothly with your empty bin days. This initial step takes just a few minutes through an online portal or phone call.",
+      "@type": "HowToStep",
+      "position": 1
+    },
+    {
+      "name": "Step 2: Service Day Notification and Bin Placement",
+      "text": "Before the mobile cleaning truck arrives, you receive a text and email reminder letting you know service is scheduled. You simply leave your emptied garbage and recycling carts out at the curb following your normal municipal trash pickup. You do not need to stay home or wait outside for the service technician.",
+      "@type": "HowToStep",
+      "position": 2
+    },
+    {
+      "name": "Step 3: High-Pressure 200-Degree Curbside Sanitizing",
+      "text": "The specialized mobile cleaning unit arrives at your property during operating hours. A technician positions your bins onto the lifting mechanism over a self-contained hopper. High-pressure spray heads blast the interior using 200-degree hot water and biodegradable deodorizing products, stripping stuck-on grime and neutralizing odors in minutes.",
+      "@type": "HowToStep",
+      "position": 3
+    },
+    {
+      "name": "Step 4: Self-Contained Wastewater Collection",
+      "text": "During the blast cycle, every drop of dirty wash water drains directly into the onboard holding tank rather than spilling across your driveway or flowing toward street gutters. The technician inspects the cart exterior, wipes down high-touch points, and ensures no contaminated residue escapes into the surrounding environment.",
+      "@type": "HowToStep",
+      "position": 4
+    },
+    {
+      "name": "Step 5: Completion Alert and Return to the Curb",
+      "text": "Once the cans are fresh and sanitized, the technician places them neatly back at your curb. You receive a prompt notification letting you know the service is finished. You simply wheel clean, fresh-smelling cans back to your garage or side yard. What to Expect During the Process A primary decision factor is making sure your bins are fully empty before the truck arrives, as residual trash can delay washing. If you are ready to keep grime away from street drains, reach out to Your Clean Bins at (910) 390-1505 or schedule through their website to set up your curbside cleaning.",
+      "@type": "HowToStep",
+      "position": 5
+    }
+  ],
+  "@type": "HowTo",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".howto-step",
+      "[itemprop=\"step\"]"
+    ]
+  },
+  "totalTime": "PT30M",
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "description": "You choose between a monthly recurring visit, a bi-monthly plan, or a one-time deep cleaning depending on your household waste volume. You provide your regular trash collection schedule so the cleanin"
+}

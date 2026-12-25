@@ -1,0 +1,106 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Comparing Scheduled Post-Pickup Trash Bin Services in Kure Beach: A Homeowner Guide",
+  "publisher": {
+    "url": "https://yourcleanbins.com",
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Overview:\nScheduling curbside sanitation immediately following your weekly trash pickup is the most efficient way to keep residential carts fresh in Kure Beach. Because bins are already empty and waiting on the curb, professional crews can sanitize surfaces without disrupting your household routine.\n\nKey Benefits:\nThis scheduled service removes dried waste, harmful bacteria, and sour coastal smells using 200-degree water under high pressure. You never have to scrub dirty containers yourself, and all messy wastewater is captured safely on the truck, protecting coastal streets and storm drains.\n\nProcess Breakdown:\nYour service day tracks your local trash pickup schedule. Once your garbage collector empties your carts, the mobile wash unit arrives at the curb. Mechanized spray heads blast the interior clean, eco-safe deodorizers leave the bins fresh, and you receive an alert once everything is finished.\n\nReal Examples:\nRental owners and busy families in Kure Beach often struggle to keep up with smelly carts during peak warm months. A scheduled bi-monthly or monthly visit ensures bins are systematically sanitized right after collection before dirty grime has time to bake in the sun.\n\nWhat to Do Next:\nDetermine whether you want ongoing monthly care, a cost-effective bi-monthly plan, or a single visit. Contact Your Clean Bins at (910) 390-1505 to establish post-pickup sanitizing for your property.",
+  "datePublished": "2026-12-25"
+}

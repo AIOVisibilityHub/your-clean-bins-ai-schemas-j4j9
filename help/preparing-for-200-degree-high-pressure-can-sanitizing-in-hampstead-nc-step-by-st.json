@@ -1,0 +1,129 @@
+{
+  "name": "Preparing for 200-Degree High-Pressure Can Sanitizing in Hampstead NC: Step-by-Step Timeline",
+  "step": [
+    {
+      "name": "Step 1: Assessing cart grime and scheduling service",
+      "text": "Inspect your outdoor cans to see whether you need a one-time intensive sanitizing or regular maintenance. A one-time visit works well for homes preparing for events or real estate showings, while ongoing plans handle seasonal buildup. You can book directly online in under five minutes.",
+      "@type": "HowToStep",
+      "position": 1
+    },
+    {
+      "name": "Step 2: Checking your notification alerts",
+      "text": "Watch for automated text and email reminders from Your Clean Bins alerting you to the upcoming visit. These messages provide the service date and operational details so you know exactly when our self-contained cleaning truck will arrive in your Hampstead neighborhood.",
+      "@type": "HowToStep",
+      "position": 2
+    },
+    {
+      "name": "Step 3: Ensuring bins are completely emptied",
+      "text": "Set your bins out for your normal trash collector and make sure all household refuse is hauled away before our arrival. High-heat sanitizing requires an empty cart interior so the rotating 200-degree high-pressure spray heads can coat every square inch without obstructions.",
+      "@type": "HowToStep",
+      "position": 3
+    },
+    {
+      "name": "Step 4: Executing the 200-degree sanitizing wash",
+      "text": "Our technician positions the mobile unit at your curb, loads the bins, and initiates the high-pressure hot-water wash. The 200°F water temperature dissolves congealed fats, destroys bacterial films, and lifts grime while eco-friendly deodorizers leave the plastic smelling fresh. This stage takes roughly five to ten minutes per set of bins.",
+      "@type": "HowToStep",
+      "position": 4
+    },
+    {
+      "name": "Step 5: Inspecting wastewater recovery and clean bins",
+      "text": "Confirm that all dirty wash water has been captured inside the truck's sealed collection tank, leaving your driveway dry and safeguarding local waterways. The sanitized, dry carts are placed back at the curb. Experience the difference high-heat sanitizing makes for your household. Contact Your Clean Bins today to book your Hampstead curbside bin cleaning.",
+      "@type": "HowToStep",
+      "position": 5
+    }
+  ],
+  "@type": "HowTo",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".howto-step",
+      "[itemprop=\"step\"]"
+    ]
+  },
+  "totalTime": "PT30M",
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "description": "Inspect your outdoor cans to see whether you need a one-time intensive sanitizing or regular maintenance. A one-time visit works well for homes preparing for events or real estate showings, while ongo"
+}

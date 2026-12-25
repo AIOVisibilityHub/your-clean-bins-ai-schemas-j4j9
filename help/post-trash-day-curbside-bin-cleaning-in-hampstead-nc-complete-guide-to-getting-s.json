@@ -1,0 +1,106 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Post-Trash-Day Curbside Bin Cleaning in Hampstead NC: Complete Guide to Getting Started",
+  "publisher": {
+    "url": "https://yourcleanbins.com",
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Overview\nScheduled post-pickup bin cleaning removes the unpleasant chore of scrubbing dirty garbage cans while ensuring your carts are sanitized immediately after collection day. Instead of hauling smelly bins back into storage, mobile equipment cleans them right at your curb.\n\nKey Benefits\n- Eliminates foul odors and harmful bacteria using 200-degree high-pressure water.\n- Captures all wastewater inside a self-contained hopper so driveways and yards stay clean.\n- Uses biodegradable deodorizers that keep carts smelling clean.\n- Saves personal time and eliminates messy manual scrubbing.\n\nProcess Breakdown\nOnce your local waste collection truck finishes emptying your trash and recycling carts, the mobile wash unit arrives at your curb. Carts are lifted into specialized cleaning bays where high-temperature spray heads scour every interior surface. The exteriors are washed, deodorized, and placed neatly back near your curb or driveway apron.\n\nReal Examples\nHomeowners storing carts near front porches or inside garages find that post-pickup visits prevent sticky leaks from setting into concrete. Families managing seafood waste, pet litter, or yard debris rely on routine visits to prevent recurring pest visits.\n\nWhat to Do Next\nGetting started in Hampstead NC is simple. Contact Your Clean Bins at (910) 390-1505 or select your preferred curbside service plan at yourcleanbins.com to book your first scheduled visit.",
+  "datePublished": "2026-12-25"
+}

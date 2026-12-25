@@ -1,0 +1,106 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Guide to Choosing Combined Trash and Recycling Bin Care in Carolina Beach",
+  "publisher": {
+    "url": "https://yourcleanbins.com",
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Overview: Warm coastal weather in Carolina Beach can turn dirty trash and recycling cans into major odor sources within days. Choosing a professional sanitizing service eliminates foul buildup while protecting your property.\n\nKey Benefits: Professional sanitizing uses 200-degree hot water under extreme pressure, melting away grease and sticky spills that cold garden hoses cannot budge. Additionally, all dirty wastewater is collected into an onboard recovery system, keeping run-off away from coastal waterways.\n\nProcess Breakdown: Your service provider arrives on your scheduled waste pickup day after carts are emptied. Using mobile cleaning equipment at the curb, the unit thoroughly washes and sanitizes both the trash and recycling bins, deodorizes them with biodegradable products, and places them neatly curbside.\n\nReal Examples: Households preparing beach rental properties often schedule one-time deep cleanings between guests, while year-round residents choose monthly or bi-monthly recurring visits to stay ahead of persistent heat and pest problems.\n\nWhat Can Change the Right Choice: Deciding between a one-time trial or a recurring schedule usually comes down to household size and how often bins fill up. Homes with pets or frequent outdoor entertaining benefit most from steady monthly maintenance.\n\nGet Started: To arrange professional two-bin curbside care in Carolina Beach, call Your Clean Bins at (910) 390-1505 or book online at yourcleanbins.com.",
+  "datePublished": "2026-12-25"
+}

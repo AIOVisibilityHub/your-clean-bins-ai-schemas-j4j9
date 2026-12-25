@@ -1,0 +1,106 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Hiring a Two-Bin Curbside Cleaning Service in Leland NC: Mistakes to Avoid",
+  "publisher": {
+    "url": "https://yourcleanbins.com",
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Keeping both your refuse and recycling roll-out carts clean protects your garage from foul odors and prevents pests from lingering near your home. However, Leland homeowners often run into preventable headaches when arranging curbside service for both containers.\n\nCommon Mistakes to Avoid\n- Cleaning only the trash bin: Food particles and unrinsed containers frequently contaminate recycling carts, creating equal odors and bacteria if left untreated. Make sure both bins get sanitized together.\n- Letting dirty water run into storm drains: Blasting carts on your driveway washes grime, bacteria, and harsh chemicals into local watersheds. Professional curbside systems trap all wastewater in self-contained hoppers.\n- Booking on the wrong day: Scheduling cleaning before your local waste collectors have emptied both containers leads to missed appointments. Always book service after collection runs.\n- Relying on cold garden hose pressure: Cold water cannot dissolve congealed oils or destroy stubborn bacteria clinging to plastic grooved bottoms.\n- Missing communication updates: Overlooking arrival notifications can leave gates locked or bins tucked away where trucks cannot reach them.\n\nGetting both containers washed together keeps your storage area fresh and hygienic year-round. Your Clean Bins offers flexible bi-monthly and monthly plans across Leland with automated notifications. Call or sign up online to get your service started.",
+  "datePublished": "2026-12-25"
+}

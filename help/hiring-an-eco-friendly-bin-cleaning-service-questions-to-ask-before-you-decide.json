@@ -1,100 +1,16 @@
 {
-  "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Hiring an Eco-Friendly Bin Cleaning Service: Questions to Ask Before You Decide",
   "author": {
-    "@type": "Organization",
-    "name": "Your Clean Bins"
-  },
-  "publisher": {
-    "@type": "Organization",
     "name": "Your Clean Bins",
-    "url": "https://yourcleanbins.com"
+    "@type": "Organization"
   },
-  "articleBody": "If your trash carts still reek even after you drag them back from the street, hiring a specialized curbside cleaning crew can make life a whole lot easier. But not all approaches protect your neighborhood environment the same way.\n\nQuestions to Ask Before You Decide\n- What products do you apply inside the carts? Look for teams that rely on eco-safe, biodegradable deodorizers rather than harsh synthetic chemicals.\n- How do you control the dirty runoff? Your coastal community storm drains lead straight to local waterways, so making sure wastewater stays contained is vital.\n- How hot does the wash water get? High-pressure water heated to 200 degrees breaks down organic grease and lingering odors naturally, minimizing the need for heavy additives.\n- Do I have to wait around at home? A smooth service sends automated text or email updates so the work happens right at the curb without interrupting your day.\n\nChoosing between a single deep clean or a regular monthly visit usually comes down to household size and cooking habits. When you want clean cans without washing grime down your own driveway, Your Clean Bins offers curbside service across Wilmington and nearby coastal towns. Contact Stephan and the team at (910) 390-1505 or visit yourcleanbins.com to set up your service plan.",
-  "areaServed": [
-    {
-      "@type": "City",
-      "name": "Wilmington NC"
-    },
-    {
-      "@type": "City",
-      "name": "Leland NC"
-    },
-    {
-      "@type": "City",
-      "name": "Belville NC"
-    },
-    {
-      "@type": "City",
-      "name": "Navassa NC"
-    },
-    {
-      "@type": "City",
-      "name": "Wrightsville Beach NC"
-    },
-    {
-      "@type": "City",
-      "name": "Carolina Beach NC"
-    },
-    {
-      "@type": "City",
-      "name": "Kure Beach NC"
-    },
-    {
-      "@type": "City",
-      "name": "Castle Hayne NC"
-    },
-    {
-      "@type": "City",
-      "name": "Hampstead NC"
-    },
-    {
-      "@type": "City",
-      "name": "Rocky Point NC"
-    },
-    {
-      "@type": "City",
-      "name": "Burgaw NC"
-    },
-    {
-      "@type": "City",
-      "name": "Southport NC"
-    },
-    {
-      "@type": "City",
-      "name": "Oak Island NC"
-    },
-    {
-      "@type": "City",
-      "name": "Bolivia NC"
-    },
-    {
-      "@type": "City",
-      "name": "Boiling Spring Lakes NC"
-    },
-    {
-      "@type": "City",
-      "name": "Shallotte NC"
-    },
-    {
-      "@type": "City",
-      "name": "Surf City NC"
-    },
-    {
-      "@type": "City",
-      "name": "Holly Ridge NC"
-    },
-    {
-      "@type": "City",
-      "name": "Jacksonville NC"
-    },
-    {
-      "@type": "City",
-      "name": "North Myrtle Beach SC"
-    }
-  ],
-  "datePublished": "2026-12-25",
+  "@context": "https://schema.org",
+  "headline": "Hiring an Eco-Friendly Bin Cleaning Service: Questions to Ask Before You Decide",
+  "publisher": {
+    "url": "https://yourcleanbins.com",
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
   "speakable": {
     "@type": "SpeakableSpecification",
     "cssSelector": [
@@ -102,5 +18,89 @@
       ".article-summary",
       "article p:first-of-type"
     ]
-  }
+  },
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "If your trash carts still reek even after you drag them back from the street, hiring a specialized curbside cleaning crew can make life a whole lot easier. But not all approaches protect your neighborhood environment the same way.\n\nQuestions to Ask Before You Decide\n- What products do you apply inside the carts? Look for teams that rely on eco-safe, biodegradable deodorizers rather than harsh synthetic chemicals.\n- How do you control the dirty runoff? Your coastal community storm drains lead straight to local waterways, so making sure wastewater stays contained is vital.\n- How hot does the wash water get? High-pressure water heated to 200 degrees breaks down organic grease and lingering odors naturally, minimizing the need for heavy additives.\n- Do I have to wait around at home? A smooth service sends automated text or email updates so the work happens right at the curb without interrupting your day.\n\nChoosing between a single deep clean or a regular monthly visit usually comes down to household size and cooking habits. When you want clean cans without washing grime down your own driveway, Your Clean Bins offers curbside service across Wilmington and nearby coastal towns. Contact Stephan and the team at (910) 390-1505 or visit yourcleanbins.com to set up your service plan.",
+  "datePublished": "2026-12-25"
 }

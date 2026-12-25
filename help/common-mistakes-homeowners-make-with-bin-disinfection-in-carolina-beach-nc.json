@@ -1,0 +1,106 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Common Mistakes Homeowners Make with Bin Disinfection in Carolina Beach NC",
+  "publisher": {
+    "url": "https://yourcleanbins.com",
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Many Carolina Beach homeowners attempt to tackle dirty garbage cans themselves, only to discover that household tools rarely solve the underlying contamination. Coastal heat and moisture quickly turn minor residues into stubborn bacterial build-up. Avoiding these common mistakes will save you weekend effort and protect your neighborhood environment.\n\nCommon Mistakes to Avoid\n- Using cold garden hoses: Cold tap water lacks the thermal energy required to dissolve sticky grease and kill bacteria embedded deep inside plastic cart grooves.\n- Washing dirty slurry into storm drains: Spraying cans over driveways sends contaminated graywater, food waste, and chemicals straight into coastal drainage systems that feed local waters.\n- Relying on harsh chemical bleaches: Pouring chlorine bleach into cans can damage plastic over time and create hazardous runoff without completely removing hardened organic gunk at the bottom.\n- Waiting until pest infestations take over: Waiting until flies and maggots appear means colonies are already established, making maintenance much harder than regular routine sanitizing.\n- Storing unwashed bins inside warm garages: Keeping dirty, unsanitized cans in an enclosed garage circulates odors and airborne bacteria right next to your home living spaces.\n\nProfessional curbside cleaning eliminates these pitfalls by combining 200-degree water with self-contained wastewater capture. If you are ready for a cleaner, hands-off solution in Carolina Beach, contact Your Clean Bins at (910) 390-1505 or visit yourcleanbins.com to choose your plan.",
+  "datePublished": "2026-12-25"
+}

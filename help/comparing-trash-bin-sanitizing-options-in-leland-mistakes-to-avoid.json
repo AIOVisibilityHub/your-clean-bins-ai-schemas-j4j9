@@ -1,0 +1,106 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Comparing Trash Bin Sanitizing Options in Leland: Mistakes to Avoid",
+  "publisher": {
+    "url": "https://yourcleanbins.com",
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "If you are tired of bad odors coming from your carts, booking a professional cleaning service is a smart step. However, homeowners looking to sanitize their trash and recycling bins often run into common missteps when selecting an approach.\n\nCommon Mistakes to Avoid\n- Assuming cold water washes sanitize: Cold water can rinse away loose dirt, but it leaves behind oily residues and odor-causing bacteria that require high-heat washing.\n- Cleaning only the garbage bin: Recycling carts frequently collect soda syrup, milk residues, and condiment spills that smell just as strong if ignored.\n- Letting dirty water run into the street: Spraying carts on the driveway sends untreated runoff toward storm drains, creating environmental hazards.\n- Overlooking the need for scheduled maintenance: A single wash helps, but recurring bi-monthly or monthly visits prevent grime from baking onto plastic carts again.\n- Staying home unnecessarily: Quality curbside providers send automated text notifications before and after service so you do not have to rearrange your day.\n\nYour Clean Bins uses 200-degree high-pressure water and self-contained wastewater recovery to sanitize carts right at your Leland curb. Contact us at (910) 390-1505 or schedule through yourcleanbins.com.",
+  "datePublished": "2026-12-25"
+}

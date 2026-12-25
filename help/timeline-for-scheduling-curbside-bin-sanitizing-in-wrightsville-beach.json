@@ -1,0 +1,129 @@
+{
+  "name": "Timeline for Scheduling Curbside Bin Sanitizing in Wrightsville Beach",
+  "step": [
+    {
+      "name": "Step 1: Selecting your service frequency",
+      "text": "Homeowners evaluate their household trash volume and choose between recurring monthly visits, a cost-effective bi-monthly plan, or a one-time clean for specific occasions. This step takes just a few minutes online or over the phone.",
+      "@type": "HowToStep",
+      "position": 1
+    },
+    {
+      "name": "Step 2: Aligning with local collection days",
+      "text": "The service route is coordinated with your municipal trash and recycling pickup schedule so your bins are emptied by the waste hauler before washing begins. You confirm your regular collection schedule when booking.",
+      "@type": "HowToStep",
+      "position": 2
+    },
+    {
+      "name": "Step 3: Receiving service notifications",
+      "text": "On your scheduled cleaning day, automated text or email alerts inform you that the mobile wash unit is on route. You simply leave your emptied carts out at the curb, meaning you do not need to wait around or take time off work.",
+      "@type": "HowToStep",
+      "position": 3
+    },
+    {
+      "name": "Step 4: Executing curbside high-pressure sanitizing",
+      "text": "The technician lifts both bins onto the specialized mobile cleaning system right at your street. Specialized equipment blasts the interior and exterior using 200-degree high-pressure hot water, while an internal collection hopper captures all dirty wastewater so nothing touches your driveway.",
+      "@type": "HowToStep",
+      "position": 4
+    },
+    {
+      "name": "Step 5: Returning clean bins to your driveway",
+      "text": "Once sanitized and deodorized with eco-safe products, clean carts are returned to your designated curbside area, followed by a final completion alert. Ready to get started in Wrightsville Beach? Call Your Clean Bins at (910) 390-1505 or reserve your curbside bin cleaning plan online at yourcleanbins.com.",
+      "@type": "HowToStep",
+      "position": 5
+    }
+  ],
+  "@type": "HowTo",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".howto-step",
+      "[itemprop=\"step\"]"
+    ]
+  },
+  "totalTime": "PT30M",
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "description": "Homeowners evaluate their household trash volume and choose between recurring monthly visits, a cost-effective bi-monthly plan, or a one-time clean for specific occasions. This step takes just a few m"
+}

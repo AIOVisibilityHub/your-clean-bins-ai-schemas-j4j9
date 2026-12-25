@@ -1,0 +1,106 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "When to Call for High-Pressure Hot-Water Bin Sanitizing in Southport",
+  "publisher": {
+    "url": "https://yourcleanbins.com",
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Coastal heat and humidity make trash bins in Southport a breeding ground for unpleasant odors and bacteria. When regular hosing fails to solve the problem, it is time to consider commercial-grade hot-water sanitizing.\n\nWhen Professional Guidance Helps\n- Rinsing with a garden hose leaves sticky, dark grime stuck in the bottom corners of your bins.\n- Flies, gnats, or maggots begin appearing inside the cart lid despite using trash bags.\n- Foul smells drift across your driveway or enter your garage whenever the bin lid is opened.\n- You are concerned about driveway stains and greasy runoff flowing into local ditches or storm sewers.\n- You are moving into a new home or preparing a coastal property for guests and want truly clean receptacles.\n\nTrue sanitizing requires commercial equipment that heats water to 200 degrees under intense pressure. This heat dissolves built-up waste and sanitizes the surface without relying on harsh chemicals. Your Clean Bins brings self-contained mobile sanitizing equipment straight to your Southport home. To establish a monthly, bi-monthly, or one-time clean, call (910) 390-1505 or sign up at yourcleanbins.com.",
+  "datePublished": "2026-12-25"
+}

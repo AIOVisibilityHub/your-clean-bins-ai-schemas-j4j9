@@ -1,0 +1,106 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "When to Call for Unwashable Liquid Buildup in Hampstead Recycling Carts",
+  "publisher": {
+    "url": "https://yourcleanbins.com",
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Even when your household diligently separates recyclables, sticky syrup residues and liquid leaks from unrinsed beverage containers pool at the bottom of your cart. In Hampstead, warm weather turns that puddle into a sour, glue-like slime that resists standard washing. Here are the clear signs it is time to schedule professional curbside recycling cart service.\n\nSigns You Need Professional Cart Cleaning\n\n- A stubborn layer of dark, sticky slime covers the bottom corners and will not rinse out with a garden hose.\n- Sweet, sour, or fermented odors attract wasps, bees, and flies every time you open the recycling lid.\n- Cardboard and dry paper stick to the bottom of the bin and fail to fall out when the collection truck tips it.\n- Liquid drips from the cart drain plug or wheel axle onto your garage floor or driveway.\n- You notice visible mold rings growing along the interior edges where spilled liquids have evaporated and refilled.\n\nHow to Compare Your Options\nCold garden hose water simply smears sticky syrups around, and manual scrubbing leaves you soaked in dirty splatter. Professional curbside washing uses 200-degree high-pressure water to liquefy stuck sugars instantly, containing every drop of dirty wastewater on board.\n\nWhat to Do Next\nAvoid the mess and keep sticky pests away from your garage. Your Clean Bins provides reliable curbside recycling and trash cart sanitizing across Hampstead and surrounding areas. Contact us online or call (910) 390-1505 to book your next cleaning.",
+  "datePublished": "2026-12-25"
+}
