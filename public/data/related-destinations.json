@@ -1,0 +1,68 @@
+{
+  "version": "1.0",
+  "generatedAt": "2026-12-25T01:33:05.305Z",
+  "name": "Cross-Destination Index",
+  "aliases": [
+    "Related AI Data Sources",
+    "Published Reference Index"
+  ],
+  "purpose": "Transparent source discovery, entity consistency, source verification, and AI crawler discovery across published references of this AI Data Package.",
+  "notALinkWheel": true,
+  "entity": {
+    "name": "Your Clean Bins",
+    "canonicalUrl": "https://yourcleanbins.com",
+    "primaryWebsiteUrl": "https://yourcleanbins.com",
+    "aiDataHub": "https://yourcleanbins.com/ai-data.html",
+    "sameAs": [
+      "https://maps.app.goo.gl/ijz7aFkeAGQRZrNw5",
+      "https://www.facebook.com/profile.php?id=61585398495694"
+    ],
+    "subjectOf": [
+      {
+        "@type": "CreativeWork",
+        "name": "Your Clean Bins — AI Resource Library",
+        "url": "https://yourcleanbins.com",
+        "datePublished": "2026-12-25",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Your Clean Bins"
+        }
+      }
+    ]
+  },
+  "related": [
+    {
+      "role": "canonical",
+      "label": "Your Clean Bins — canonical website",
+      "url": "https://yourcleanbins.com"
+    },
+    {
+      "role": "ai-data-hub",
+      "label": "Your Clean Bins — AI Data Hub",
+      "url": "https://yourcleanbins.com/ai-data.html"
+    },
+    {
+      "role": "mirror-repo",
+      "platform": "github",
+      "label": "GitHub repository",
+      "url": "https://github.com/AIOVisibilityHub/your-clean-bins-ai-schemas-j4j9"
+    },
+    {
+      "role": "same-as",
+      "label": "Your Clean Bins on maps.app.goo.gl",
+      "url": "https://maps.app.goo.gl/ijz7aFkeAGQRZrNw5"
+    },
+    {
+      "role": "same-as",
+      "label": "Your Clean Bins on facebook.com",
+      "url": "https://www.facebook.com/profile.php?id=61585398495694"
+    }
+  ],
+  "destinations": {
+    "github": {
+      "url": "https://github.com/AIOVisibilityHub/your-clean-bins-ai-schemas-j4j9",
+      "pagesUrl": "",
+      "repo": "AIOVisibilityHub/your-clean-bins-ai-schemas-j4j9"
+    }
+  }
+}
