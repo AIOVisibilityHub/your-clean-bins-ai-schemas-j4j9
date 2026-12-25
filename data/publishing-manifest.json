@@ -1,0 +1,2522 @@
+{
+  "version": "1.0",
+  "generatedAt": "2026-12-25T01:33:05.310Z",
+  "client": {
+    "name": "Your Clean Bins",
+    "canonicalUrl": "https://yourcleanbins.com",
+    "primaryWebsiteUrl": "https://yourcleanbins.com",
+    "pagesUrl": "https://yourcleanbins.com",
+    "phone": "(910) 390-1505",
+    "email": "Info@yourcleanbins.com",
+    "locations": [
+      {
+        "zip": "",
+        "city": "Wilmington",
+        "name": "Your Clean Bins Office",
+        "email": "Info@yourcleanbins.com",
+        "phone": "(910) 390-1505",
+        "state": "NC",
+        "address": ""
+      }
+    ],
+    "services": [
+      "Curbside residential trash bin cleaning",
+      "Monthly curbside trash bin cleaning",
+      "Bi-monthly curbside trash bin cleaning",
+      "Multi-bin residential trash cart cleaning",
+      "Garage-stored trash bin odor-control cleaning",
+      "Contactless curbside bin cleaning",
+      "Post-pickup-day scheduled bin cleaning",
+      "Year-round seasonal coastal bin maintenance",
+      "Curbside recycling bin cleaning",
+      "Sticky residue and liquid buildup removal for recycling carts",
+      "Combined trash and recycling two-bin cleaning",
+      "Garage-stored recycling cart deodorizing",
+      "200-degree high-pressure hot-water bin sanitizing",
+      "Bacteria and germ disinfection for curbside bins",
+      "Eco-friendly biodegradable bin deodorizing",
+      "Maggot fly and larvae removal bin sanitizing",
+      "Raccoon and pest-attractant odor elimination",
+      "Summer heat and coastal humidity odor-control cleaning",
+      "Post-storm and post-hurricane delayed-pickup bin rescue",
+      "Non-hazardous interior and exterior cart washing",
+      "Self-contained wastewater-capture curbside bin washing",
+      "Storm-drain-safe and runoff-free bin cleaning",
+      "Coastal waterway-conscious cart sanitizing",
+      "One-time deep curbside bin cleaning",
+      "Move-in and move-out residential bin sanitizing",
+      "Pre-listing and home-sale curbside bin refresh",
+      "Post-event and seasonal deep bin cleaning",
+      "Trial one-time curbside bin cleaning",
+      "Coastal home and vacation-rental residential bin sanitizing",
+      "HOA and neighborhood group bin cleaning",
+      "Townhome and planned-community curbside bin sanitizing",
+      "Same-day neighborhood pickup-route bin cleaning",
+      "HOA garage-storage compliance odor-control service"
+    ],
+    "cities": [
+      "Wilmington NC",
+      "Leland NC",
+      "Belville NC",
+      "Navassa NC",
+      "Wrightsville Beach NC",
+      "Carolina Beach NC",
+      "Kure Beach NC",
+      "Castle Hayne NC",
+      "Hampstead NC",
+      "Rocky Point NC",
+      "Burgaw NC",
+      "Southport NC",
+      "Oak Island NC",
+      "Bolivia NC",
+      "Boiling Spring Lakes NC",
+      "Shallotte NC",
+      "Surf City NC",
+      "Holly Ridge NC",
+      "Jacksonville NC",
+      "North Myrtle Beach SC"
+    ],
+    "jurisdictions": []
+  },
+  "package": {
+    "totalFiles": 478,
+    "totalBytes": 1880293,
+    "stats": {
+      "faqs": 327,
+      "helpArticles": 48,
+      "services": 33,
+      "webpages": 0,
+      "personnel": 46,
+      "products": 0,
+      "locations": 1,
+      "awards": 0,
+      "caseStudies": 0,
+      "organization": 1,
+      "press": 0,
+      "reviews": 0,
+      "qna": 0,
+      "research": 0,
+      "total": 456
+    }
+  },
+  "entrypoints": {
+    "aiData": "ai-data.html",
+    "index": "index.html",
+    "llms": "llms.txt",
+    "aiSitemap": "ai-sitemap.xml",
+    "sitemap": "sitemap.xml",
+    "manifest": "data/publishing-manifest.json",
+    "canonicalManifest": "data/publishing-manifest.json",
+    "readme": "README.md"
+  },
+  "categories": {
+    "services": [
+      {
+        "path": "services/curbside-residential-trash-bin-cleaning-service.json",
+        "bytes": 1249,
+        "purpose": "schema"
+      },
+      {
+        "path": "services/monthly-curbside-trash-bin-cleaning-service.json",
+        "bytes": 1241,
+        "purpose": "schema"
+      },
+      {
+        "path": "services/bi-monthly-curbside-trash-bin-cleaning-service.json",
+        "bytes": 1247,
+        "purpose": "schema"
+      },
+      {
+        "path": "services/multi-bin-residential-trash-cart-cleaning-service.json",
+        "bytes": 1253,
+        "purpose": "schema"
+      },
+      {
+        "path": "services/garage-stored-trash-bin-odor-control-cleaning-service.json",
+        "bytes": 1261,
+        "purpose": "schema"
+      },
+      {
+        "path": "services/contactless-curbside-bin-cleaning-service.json",
+        "bytes": 1237,
+        "purpose": "schema"
+      },
+      {
+        "path": "services/post-pickup-day-scheduled-bin-cleaning-service.json",
+        "bytes": 1247,
+        "purpose": "schema"
+      },
+      {
+        "path": "services/year-round-seasonal-coastal-bin-maintenance-service.json",
+        "bytes": 1257,
+        "purpose": "schema"
+      },
+      {
+        "path": "services/curbside-recycling-bin-cleaning-service.json",
+        "bytes": 1233,
+        "purpose": "schema"
+      },
+      {
+        "path": "services/sticky-residue-and-liquid-buildup-removal-for-recycling-carts-service.json",
+        "bytes": 1293,
+        "purpose": "schema"
+      },
+      {
+        "path": "services/combined-trash-and-recycling-two-bin-cleaning-service.json",
+        "bytes": 1261,
+        "purpose": "schema"
+      },
+      {
+        "path": "services/garage-stored-recycling-cart-deodorizing-service.json",
+        "bytes": 1251,
+        "purpose": "schema"
+      },
+      {
+        "path": "services/200-degree-high-pressure-hot-water-bin-sanitizing-service.json",
+        "bytes": 1269,
+        "purpose": "schema"
+      },
+      {
+        "path": "services/bacteria-and-germ-disinfection-for-curbside-bins-service.json",
+        "bytes": 1267,
+        "purpose": "schema"
+      },
+      {
+        "path": "services/eco-friendly-biodegradable-bin-deodorizing-service.json",
+        "bytes": 1255,
+        "purpose": "schema"
+      },
+      {
+        "path": "services/maggot-fly-and-larvae-removal-bin-sanitizing-service.json",
+        "bytes": 1259,
+        "purpose": "schema"
+      },
+      {
+        "path": "services/raccoon-and-pest-attractant-odor-elimination-service.json",
+        "bytes": 1259,
+        "purpose": "schema"
+      },
+      {
+        "path": "services/summer-heat-and-coastal-humidity-odor-control-cleaning-service.json",
+        "bytes": 1279,
+        "purpose": "schema"
+      },
+      {
+        "path": "services/post-storm-and-post-hurricane-delayed-pickup-bin-rescue-service.json",
+        "bytes": 1281,
+        "purpose": "schema"
+      },
+      {
+        "path": "services/non-hazardous-interior-and-exterior-cart-washing-service.json",
+        "bytes": 1267,
+        "purpose": "schema"
+      },
+      {
+        "path": "services/self-contained-wastewater-capture-curbside-bin-washing-service.json",
+        "bytes": 1279,
+        "purpose": "schema"
+      },
+      {
+        "path": "services/storm-drain-safe-and-runoff-free-bin-cleaning-service.json",
+        "bytes": 1261,
+        "purpose": "schema"
+      },
+      {
+        "path": "services/coastal-waterway-conscious-cart-sanitizing-service.json",
+        "bytes": 1255,
+        "purpose": "schema"
+      },
+      {
+        "path": "services/one-time-deep-curbside-bin-cleaning-service.json",
+        "bytes": 1241,
+        "purpose": "schema"
+      },
+      {
+        "path": "services/move-in-and-move-out-residential-bin-sanitizing-service.json",
+        "bytes": 1265,
+        "purpose": "schema"
+      },
+      {
+        "path": "services/pre-listing-and-home-sale-curbside-bin-refresh-service.json",
+        "bytes": 1263,
+        "purpose": "schema"
+      },
+      {
+        "path": "services/post-event-and-seasonal-deep-bin-cleaning-service.json",
+        "bytes": 1253,
+        "purpose": "schema"
+      },
+      {
+        "path": "services/trial-one-time-curbside-bin-cleaning-service.json",
+        "bytes": 1243,
+        "purpose": "schema"
+      },
+      {
+        "path": "services/coastal-home-and-vacation-rental-residential-bin-sanitizing-service.json",
+        "bytes": 1289,
+        "purpose": "schema"
+      },
+      {
+        "path": "services/hoa-and-neighborhood-group-bin-cleaning-service.json",
+        "bytes": 1249,
+        "purpose": "schema"
+      },
+      {
+        "path": "services/townhome-and-planned-community-curbside-bin-sanitizing-service.json",
+        "bytes": 1279,
+        "purpose": "schema"
+      },
+      {
+        "path": "services/same-day-neighborhood-pickup-route-bin-cleaning-service.json",
+        "bytes": 1265,
+        "purpose": "schema"
+      },
+      {
+        "path": "services/hoa-garage-storage-compliance-odor-control-service-service.json",
+        "bytes": 1271,
+        "purpose": "schema"
+      }
+    ],
+    "team": [
+      {
+        "path": "team/stephan-kraemer-profile.json",
+        "bytes": 1958,
+        "purpose": "schema"
+      },
+      {
+        "path": "team/stephan-kraemer-wilmington-nc.json",
+        "bytes": 1180,
+        "purpose": "schema"
+      },
+      {
+        "path": "team/stephan-kraemer-leland-nc.json",
+        "bytes": 1176,
+        "purpose": "schema"
+      },
+      {
+        "path": "team/stephan-kraemer-belville-nc.json",
+        "bytes": 1178,
+        "purpose": "schema"
+      },
+      {
+        "path": "team/stephan-kraemer-navassa-nc.json",
+        "bytes": 1177,
+        "purpose": "schema"
+      },
+      {
+        "path": "team/stephan-kraemer-wrightsville-beach-nc.json",
+        "bytes": 1188,
+        "purpose": "schema"
+      },
+      {
+        "path": "team/stephan-kraemer-carolina-beach-nc.json",
+        "bytes": 1184,
+        "purpose": "schema"
+      },
+      {
+        "path": "team/stephan-kraemer-kure-beach-nc.json",
+        "bytes": 1180,
+        "purpose": "schema"
+      },
+      {
+        "path": "team/stephan-kraemer-castle-hayne-nc.json",
+        "bytes": 1182,
+        "purpose": "schema"
+      },
+      {
+        "path": "team/stephan-kraemer-hampstead-nc.json",
+        "bytes": 1179,
+        "purpose": "schema"
+      },
+      {
+        "path": "team/stephan-kraemer-rocky-point-nc.json",
+        "bytes": 1181,
+        "purpose": "schema"
+      },
+      {
+        "path": "team/stephan-kraemer-burgaw-nc.json",
+        "bytes": 1176,
+        "purpose": "schema"
+      },
+      {
+        "path": "team/stephan-kraemer-southport-nc.json",
+        "bytes": 1179,
+        "purpose": "schema"
+      },
+      {
+        "path": "team/stephan-kraemer-oak-island-nc.json",
+        "bytes": 1180,
+        "purpose": "schema"
+      },
+      {
+        "path": "team/stephan-kraemer-bolivia-nc.json",
+        "bytes": 1177,
+        "purpose": "schema"
+      },
+      {
+        "path": "team/stephan-kraemer-boiling-spring-lakes-nc.json",
+        "bytes": 1190,
+        "purpose": "schema"
+      },
+      {
+        "path": "team/stephan-kraemer-shallotte-nc.json",
+        "bytes": 1179,
+        "purpose": "schema"
+      },
+      {
+        "path": "team/stephan-kraemer-surf-city-nc.json",
+        "bytes": 1179,
+        "purpose": "schema"
+      },
+      {
+        "path": "team/stephan-kraemer-holly-ridge-nc.json",
+        "bytes": 1181,
+        "purpose": "schema"
+      },
+      {
+        "path": "team/stephan-kraemer-jacksonville-nc.json",
+        "bytes": 1182,
+        "purpose": "schema"
+      },
+      {
+        "path": "team/stephan-kraemer-north-myrtle-beach-sc.json",
+        "bytes": 1188,
+        "purpose": "schema"
+      },
+      {
+        "path": "team/stephan-kraemer-eco-friendly-curbside-trash-bin-cleaning-wilmington-nc-faq.json",
+        "bytes": 1164,
+        "purpose": "schema"
+      },
+      {
+        "path": "team/stephan-kraemer-eco-friendly-curbside-trash-bin-cleaning-leland-nc-faq.json",
+        "bytes": 1148,
+        "purpose": "schema"
+      },
+      {
+        "path": "team/stephan-kraemer-eco-friendly-curbside-trash-bin-cleaning-belville-nc-faq.json",
+        "bytes": 1156,
+        "purpose": "schema"
+      },
+      {
+        "path": "team/stephan-kraemer-eco-friendly-curbside-trash-bin-cleaning-navassa-nc-faq.json",
+        "bytes": 1152,
+        "purpose": "schema"
+      },
+      {
+        "path": "team/stephan-kraemer-eco-friendly-curbside-trash-bin-cleaning-wrightsville-beach-nc-f.json",
+        "bytes": 1196,
+        "purpose": "schema"
+      },
+      {
+        "path": "team/stephan-kraemer-200-degree-high-pressure-hot-water-sanitizing-wilmington-nc-faq.json",
+        "bytes": 1184,
+        "purpose": "schema"
+      },
+      {
+        "path": "team/stephan-kraemer-200-degree-high-pressure-hot-water-sanitizing-leland-nc-faq.json",
+        "bytes": 1168,
+        "purpose": "schema"
+      },
+      {
+        "path": "team/stephan-kraemer-200-degree-high-pressure-hot-water-sanitizing-belville-nc-faq.json",
+        "bytes": 1176,
+        "purpose": "schema"
+      },
+      {
+        "path": "team/stephan-kraemer-200-degree-high-pressure-hot-water-sanitizing-navassa-nc-faq.json",
+        "bytes": 1172,
+        "purpose": "schema"
+      },
+      {
+        "path": "team/stephan-kraemer-200-degree-high-pressure-hot-water-sanitizing-wrightsville-beach.json",
+        "bytes": 1216,
+        "purpose": "schema"
+      },
+      {
+        "path": "team/stephan-kraemer-self-contained-wastewater-capture-and-safe-disposal-wilmington-n.json",
+        "bytes": 1208,
+        "purpose": "schema"
+      },
+      {
+        "path": "team/stephan-kraemer-self-contained-wastewater-capture-and-safe-disposal-leland-nc-fa.json",
+        "bytes": 1192,
+        "purpose": "schema"
+      },
+      {
+        "path": "team/stephan-kraemer-self-contained-wastewater-capture-and-safe-disposal-belville-nc-.json",
+        "bytes": 1200,
+        "purpose": "schema"
+      },
+      {
+        "path": "team/stephan-kraemer-self-contained-wastewater-capture-and-safe-disposal-navassa-nc-f.json",
+        "bytes": 1196,
+        "purpose": "schema"
+      },
+      {
+        "path": "team/stephan-kraemer-self-contained-wastewater-capture-and-safe-disposal-wrightsville.json",
+        "bytes": 1240,
+        "purpose": "schema"
+      },
+      {
+        "path": "team/stephan-kraemer-biodegradable-deodorizing-and-disinfecting-wilmington-nc-faq.json",
+        "bytes": 1172,
+        "purpose": "schema"
+      },
+      {
+        "path": "team/stephan-kraemer-biodegradable-deodorizing-and-disinfecting-leland-nc-faq.json",
+        "bytes": 1156,
+        "purpose": "schema"
+      },
+      {
+        "path": "team/stephan-kraemer-biodegradable-deodorizing-and-disinfecting-belville-nc-faq.json",
+        "bytes": 1164,
+        "purpose": "schema"
+      },
+      {
+        "path": "team/stephan-kraemer-biodegradable-deodorizing-and-disinfecting-navassa-nc-faq.json",
+        "bytes": 1160,
+        "purpose": "schema"
+      },
+      {
+        "path": "team/stephan-kraemer-biodegradable-deodorizing-and-disinfecting-wrightsville-beach-nc.json",
+        "bytes": 1204,
+        "purpose": "schema"
+      },
+      {
+        "path": "team/stephan-kraemer-odor-and-bacteria-elimination-wilmington-nc-faq.json",
+        "bytes": 1120,
+        "purpose": "schema"
+      },
+      {
+        "path": "team/stephan-kraemer-odor-and-bacteria-elimination-leland-nc-faq.json",
+        "bytes": 1104,
+        "purpose": "schema"
+      },
+      {
+        "path": "team/stephan-kraemer-odor-and-bacteria-elimination-belville-nc-faq.json",
+        "bytes": 1112,
+        "purpose": "schema"
+      },
+      {
+        "path": "team/stephan-kraemer-odor-and-bacteria-elimination-navassa-nc-faq.json",
+        "bytes": 1108,
+        "purpose": "schema"
+      },
+      {
+        "path": "team/stephan-kraemer-odor-and-bacteria-elimination-wrightsville-beach-nc-faq.json",
+        "bytes": 1152,
+        "purpose": "schema"
+      }
+    ],
+    "locations": [
+      {
+        "path": "locations/your-clean-bins-office.json",
+        "bytes": 277,
+        "purpose": "schema"
+      }
+    ],
+    "organization": [
+      {
+        "path": "organization/your-clean-bins-organization.json",
+        "bytes": 6092,
+        "purpose": "schema"
+      }
+    ],
+    "faqs": [
+      {
+        "path": "faqs/what-is-curbside-residential-trash-bin-cleaning-and-how-does-it-work.json",
+        "bytes": 1612,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/why-should-i-hire-a-professional-bin-cleaning-service-instead-of-using-my-garden.json",
+        "bytes": 1632,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/do-i-need-to-be-home-when-my-bins-are-cleaned.json",
+        "bytes": 1374,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/when-does-bin-cleaning-happen-relative-to-my-regular-trash-pickup.json",
+        "bytes": 1415,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-do-i-choose-between-monthly-bi-monthly-or-one-time-bin-cleaning.json",
+        "bytes": 1488,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-does-the-cost-of-residential-bin-cleaning-work.json",
+        "bytes": 1416,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-do-i-need-to-do-to-prepare-my-bins-before-the-cleaning-truck-arrives.json",
+        "bytes": 1322,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/where-does-the-dirty-wastewater-go-during-curbside-bin-cleaning.json",
+        "bytes": 1370,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/when-do-i-need-to-schedule-professional-trash-bin-cleaning.json",
+        "bytes": 1439,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/why-is-curbside-bin-cleaning-especially-important-for-wilmington-and-cape-fear-c.json",
+        "bytes": 1634,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-is-monthly-curbside-trash-bin-cleaning-and-how-does-it-work.json",
+        "bytes": 1468,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/should-i-choose-monthly-or-bi-monthly-trash-bin-cleaning.json",
+        "bytes": 1504,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/do-i-need-to-be-home-during-my-monthly-trash-bin-cleaning-service.json",
+        "bytes": 1377,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/when-does-the-monthly-cleaning-occur-relative-to-my-trash-collection-day.json",
+        "bytes": 1357,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/why-should-i-hire-a-professional-monthly-service-instead-of-washing-bins-with-a.json",
+        "bytes": 1557,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-does-pricing-work-for-a-monthly-trash-bin-cleaning-subscription.json",
+        "bytes": 1400,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-preparation-is-required-before-my-scheduled-monthly-bin-cleaning.json",
+        "bytes": 1316,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/why-is-monthly-bin-cleaning-especially-beneficial-in-coastal-north-carolina.json",
+        "bytes": 1556,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/can-both-my-trash-and-recycling-bins-be-cleaned-on-a-monthly-plan.json",
+        "bytes": 1387,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/are-group-or-hoa-discounts-available-for-monthly-trash-bin-cleaning-in-the-cape.json",
+        "bytes": 1489,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-does-bi-monthly-curbside-trash-bin-cleaning-include.json",
+        "bytes": 1517,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-do-i-choose-between-monthly-and-bi-monthly-trash-bin-cleaning.json",
+        "bytes": 1557,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-does-the-bi-monthly-curbside-cleaning-process-work-on-service-day.json",
+        "bytes": 1456,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-are-bi-monthly-cleaning-dates-scheduled-throughout-the-year.json",
+        "bytes": 1423,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-preparation-is-required-from-the-homeowner-before-a-bi-monthly-visit.json",
+        "bytes": 1448,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/do-i-need-to-be-home-when-my-bi-monthly-bin-cleaning-occurs.json",
+        "bytes": 1354,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-does-the-cost-of-a-bi-monthly-plan-compare-to-a-one-time-cleaning.json",
+        "bytes": 1449,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/why-hire-a-curbside-service-instead-of-hosing-out-bins-myself-every-two-months.json",
+        "bytes": 1528,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/why-is-a-bi-monthly-cleaning-plan-beneficial-for-coastal-north-carolina-homes.json",
+        "bytes": 1499,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/can-recycling-bins-be-included-in-the-bi-monthly-cleaning-plan.json",
+        "bytes": 1457,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/can-i-get-both-my-trash-and-recycling-carts-cleaned-at-the-same-time.json",
+        "bytes": 1381,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-does-curbside-multi-bin-cleaning-work.json",
+        "bytes": 1343,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-do-i-choose-between-monthly-bi-monthly-and-one-time-cleaning-for-multiple-bi.json",
+        "bytes": 1504,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/is-cleaning-multiple-trash-bins-more-economical-than-cleaning-just-one.json",
+        "bytes": 1301,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/do-i-need-to-be-home-when-my-multiple-trash-carts-are-cleaned.json",
+        "bytes": 1265,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-should-i-prepare-multiple-bins-for-service-day.json",
+        "bytes": 1257,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/why-hire-a-multi-cart-cleaning-service-instead-of-hosing-out-bins-myself.json",
+        "bytes": 1464,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/where-is-multi-bin-residential-cart-cleaning-available-in-the-cape-fear-area.json",
+        "bytes": 1352,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/can-our-neighborhood-or-hoa-set-up-multi-bin-cleaning-for-multiple-homes.json",
+        "bytes": 1373,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/why-is-multi-bin-cleaning-particularly-important-for-coastal-carolina-homes-in-t.json",
+        "bytes": 1445,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/why-do-trash-cans-kept-inside-a-garage-smell-so-much-worse-than-outdoor-bins.json",
+        "bytes": 1501,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/can-i-clean-garage-stored-trash-bins-myself-or-should-i-hire-a-professional-curb.json",
+        "bytes": 1525,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-often-should-indoor-and-garage-stored-trash-bins-be-sanitized-to-prevent-sme.json",
+        "bytes": 1513,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/does-the-coastal-north-carolina-climate-make-garage-bin-odors-worse.json",
+        "bytes": 1439,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-is-the-process-for-curbside-odor-control-bin-cleaning.json",
+        "bytes": 1401,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/do-i-need-to-be-home-when-my-garage-trash-bins-are-being-cleaned-at-the-curb.json",
+        "bytes": 1341,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-preparation-is-needed-before-a-curbside-bin-cleaning-appointment.json",
+        "bytes": 1367,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-factors-determine-the-cost-of-residential-trash-bin-odor-control-cleaning.json",
+        "bytes": 1425,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/when-is-it-time-to-schedule-a-professional-bin-cleaning-for-an-indoor-garage-car.json",
+        "bytes": 1392,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-long-do-trash-bins-stay-odor-free-in-a-garage-after-being-professionally-san.json",
+        "bytes": 1405,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/do-i-need-to-be-home-when-my-trash-bins-are-being-cleaned.json",
+        "bytes": 1391,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/when-should-i-leave-my-bins-out-for-curbside-cleaning.json",
+        "bytes": 1309,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-does-professional-curbside-bin-cleaning-compare-to-hosing-bins-out-myself.json",
+        "bytes": 1450,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/should-i-choose-a-one-time-deep-clean-or-a-recurring-service-plan.json",
+        "bytes": 1396,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-much-does-contactless-curbside-bin-cleaning-cost.json",
+        "bytes": 1303,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-preparation-is-required-before-my-bins-are-cleaned.json",
+        "bytes": 1290,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/where-does-the-dirty-wastewater-go-during-curbside-cleaning.json",
+        "bytes": 1360,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/when-do-i-need-to-get-my-trash-and-recycling-bins-professionally-cleaned.json",
+        "bytes": 1369,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/where-is-curbside-bin-cleaning-available-in-the-wilmington-area.json",
+        "bytes": 1359,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/can-our-hoa-or-neighborhood-set-up-group-curbside-bin-cleaning.json",
+        "bytes": 1416,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-does-post-pickup-day-bin-cleaning-work-with-my-regular-trash-schedule.json",
+        "bytes": 1481,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/do-i-need-to-be-home-when-my-bins-are-cleaned-after-trash-day.json",
+        "bytes": 1338,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-sanitization-process-is-used-to-clean-and-deodorize-the-bins.json",
+        "bytes": 1456,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-does-professional-curbside-cleaning-compare-to-hosing-bins-out-myself.json",
+        "bytes": 1501,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/can-i-schedule-a-one-time-cleaning-instead-of-signing-up-for-recurring-service.json",
+        "bytes": 1400,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/why-is-scheduled-bin-cleaning-especially-beneficial-for-coastal-north-carolina-h.json",
+        "bytes": 1470,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-is-the-cost-for-scheduled-bin-cleaning-determined.json",
+        "bytes": 1412,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-happens-if-my-trash-hauler-is-delayed-and-my-bins-are-still-full.json",
+        "bytes": 1344,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-do-i-choose-between-monthly-bi-monthly-or-one-time-service-plans.json",
+        "bytes": 1439,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/do-you-provide-neighborhood-or-hoa-group-bin-cleaning-services.json",
+        "bytes": 1411,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/why-do-coastal-trash-and-recycling-bins-need-year-round-cleaning-instead-of-just.json",
+        "bytes": 1448,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-do-i-choose-between-monthly-bi-monthly-and-one-time-coastal-bin-cleaning.json",
+        "bytes": 1548,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/can-i-just-hose-out-my-bins-myself-instead-of-booking-professional-maintenance.json",
+        "bytes": 1422,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/do-i-need-to-be-home-when-my-bins-are-cleaned-curbside.json",
+        "bytes": 1280,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-should-i-prepare-my-carts-for-a-curbside-cleaning-visit.json",
+        "bytes": 1316,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-happens-to-the-dirty-wash-water-during-coastal-bin-cleaning-in-the-wilmingt.json",
+        "bytes": 1412,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-factors-make-coastal-trash-bin-maintenance-different-from-inland-areas.json",
+        "bytes": 1454,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/will-high-pressure-hot-water-remove-heavy-seafood-and-pet-waste-odors-from-carts.json",
+        "bytes": 1420,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/when-do-i-need-to-schedule-a-bin-deep-clean.json",
+        "bytes": 1267,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-does-service-scheduling-work-alongside-local-municipal-trash-collection-days.json",
+        "bytes": 1397,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-does-professional-curbside-recycling-bin-cleaning-work.json",
+        "bytes": 1450,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/why-do-recycling-bins-need-professional-cleaning-if-they-only-hold-recyclables.json",
+        "bytes": 1529,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/do-i-need-to-be-home-when-my-recycling-bins-are-cleaned.json",
+        "bytes": 1375,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-does-professional-curbside-bin-cleaning-compare-to-hosing-it-out-myself.json",
+        "bytes": 1477,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-much-does-curbside-recycling-bin-cleaning-cost.json",
+        "bytes": 1371,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-do-i-decide-between-monthly-bi-monthly-or-one-time-bin-cleaning.json",
+        "bytes": 1456,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-do-i-need-to-do-to-prepare-my-recycling-bin-for-cleaning-day.json",
+        "bytes": 1357,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/where-does-the-dirty-wastewater-go-after-my-bins-are-cleaned.json",
+        "bytes": 1425,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/can-our-neighborhood-or-hoa-set-up-group-recycling-bin-cleaning.json",
+        "bytes": 1482,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/why-is-recycling-bin-sanitation-especially-important-for-coastal-north-carolina.json",
+        "bytes": 1565,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/why-does-sticky-residue-and-liquid-buildup-form-in-recycling-carts.json",
+        "bytes": 1448,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-does-professional-cleaning-remove-hardened-syrup-and-liquid-residue-from-rec.json",
+        "bytes": 1512,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/can-i-wash-out-sticky-recycling-bin-residue-myself-with-a-garden-hose.json",
+        "bytes": 1475,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/when-is-it-time-to-get-sticky-buildup-professionally-removed-from-a-recycling-ca.json",
+        "bytes": 1444,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-does-coastal-weather-around-wilmington-impact-sticky-buildup-in-recycling-bi.json",
+        "bytes": 1503,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-much-does-it-cost-to-remove-sticky-residue-from-recycling-carts.json",
+        "bytes": 1384,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/should-i-choose-a-one-time-deep-clean-or-a-recurring-plan-for-recycling-cart-bui.json",
+        "bytes": 1473,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-do-i-need-to-do-before-your-clean-bins-cleans-sticky-residue-from-my-cart.json",
+        "bytes": 1395,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/when-does-the-cleaning-take-place-and-do-i-need-to-be-home.json",
+        "bytes": 1315,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/where-does-the-dirty-water-go-when-sticky-cart-residue-is-blasted-away.json",
+        "bytes": 1391,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-is-included-in-a-combined-trash-and-recycling-two-bin-cleaning-service.json",
+        "bytes": 1562,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/why-should-i-clean-my-recycling-bin-along-with-my-trash-can-instead-of-just-the.json",
+        "bytes": 1537,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/do-i-need-to-be-home-when-my-two-bins-are-being-cleaned.json",
+        "bytes": 1348,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-preparation-is-required-before-my-two-bins-can-be-cleaned.json",
+        "bytes": 1382,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-does-pricing-work-for-two-bin-cleaning-compared-to-recurring-plans.json",
+        "bytes": 1454,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-do-i-choose-between-monthly-bi-monthly-and-one-time-two-bin-cleaning.json",
+        "bytes": 1496,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/when-is-the-two-bin-cleaning-scheduled-relative-to-regular-trash-collection.json",
+        "bytes": 1411,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-does-professional-two-bin-cleaning-protect-coastal-waterways-in-wilmington.json",
+        "bytes": 1501,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-does-professional-two-bin-cleaning-compare-to-washing-carts-with-a-garden-ho.json",
+        "bytes": 1506,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/when-do-i-need-to-schedule-a-two-bin-deep-cleaning.json",
+        "bytes": 1390,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/why-does-my-garage-stored-recycling-cart-smell-bad-even-without-regular-garbage.json",
+        "bytes": 1497,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/can-i-deodorize-a-garage-recycling-cart-with-a-garden-hose-or-do-i-need-professi.json",
+        "bytes": 1527,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-often-should-a-recycling-cart-kept-in-the-garage-be-professionally-cleaned-a.json",
+        "bytes": 1484,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-does-curbside-recycling-cart-deodorizing-work-if-my-bin-stays-in-the-garage.json",
+        "bytes": 1514,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-much-does-professional-recycling-bin-deodorizing-cost-for-residential-carts.json",
+        "bytes": 1399,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/when-do-i-need-to-schedule-professional-deodorizing-for-an-indoor-recycling-cart.json",
+        "bytes": 1429,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/do-i-need-to-be-home-when-the-mobile-cleaning-truck-arrives.json",
+        "bytes": 1269,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/why-are-garage-recycling-bin-odors-worse-in-coastal-north-carolina-communities.json",
+        "bytes": 1437,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-do-i-need-to-do-before-my-garage-recycling-cart-is-cleaned.json",
+        "bytes": 1300,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-can-hoa-residents-handle-garage-recycling-cart-odors-under-strict-outdoor-st.json",
+        "bytes": 1520,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/why-is-200-degree-high-pressure-hot-water-used-to-sanitize-trash-bins.json",
+        "bytes": 1494,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-does-professional-hot-water-bin-sanitizing-compare-to-cleaning-bins-with-a-g.json",
+        "bytes": 1544,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/where-does-the-dirty-wastewater-go-during-the-hot-water-cleaning-process.json",
+        "bytes": 1502,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/do-i-need-to-be-home-when-my-bins-are-sanitized.json",
+        "bytes": 1280,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/when-should-bin-sanitizing-take-place-relative-to-my-trash-pickup-day.json",
+        "bytes": 1372,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-factors-affect-the-cost-of-hot-water-trash-bin-sanitizing.json",
+        "bytes": 1397,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-do-i-choose-between-monthly-bi-monthly-and-one-time-bin-sanitizing.json",
+        "bytes": 1423,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/why-is-hot-water-bin-sanitizing-especially-helpful-for-coastal-north-carolina-pr.json",
+        "bytes": 1505,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-does-hot-water-sanitizing-remove-stuck-on-residue-without-harsh-chemical-sol.json",
+        "bytes": 1480,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-should-an-hoa-or-neighborhood-group-consider-before-setting-up-curbside-bin.json",
+        "bytes": 1492,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/do-outdoor-curbside-trash-bins-really-harbor-dangerous-bacteria.json",
+        "bytes": 1440,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-does-professional-bin-disinfection-compare-to-rinsing-bins-out-with-a-garden.json",
+        "bytes": 1538,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-happens-during-a-professional-curbside-bin-disinfection-visit.json",
+        "bytes": 1453,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-do-i-decide-between-monthly-bi-monthly-or-one-time-bin-disinfection.json",
+        "bytes": 1514,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/why-is-bin-disinfection-especially-important-for-coastal-communities-like-wilmin.json",
+        "bytes": 1580,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/do-i-need-to-be-home-when-my-bins-are-disinfected.json",
+        "bytes": 1294,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-factors-influence-the-cost-of-curbside-bin-disinfection.json",
+        "bytes": 1411,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/where-does-the-contaminated-wash-water-go-during-the-disinfection-process.json",
+        "bytes": 1469,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/can-i-disinfect-my-bins-just-as-well-using-household-bleach.json",
+        "bytes": 1482,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-should-i-prepare-my-bins-before-the-cleaning-truck-arrives.json",
+        "bytes": 1377,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-does-eco-friendly-biodegradable-bin-deodorizing-differ-from-chemical-deodori.json",
+        "bytes": 1649,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/is-biodegradable-bin-deodorizing-safe-around-pets-and-children.json",
+        "bytes": 1526,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/does-biodegradable-bin-deodorizing-protect-coastal-waterways-and-storm-drains.json",
+        "bytes": 1588,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-is-the-process-for-applying-biodegradable-deodorizer-to-trash-bins.json",
+        "bytes": 1519,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-long-does-an-eco-friendly-bin-deodorizing-treatment-last.json",
+        "bytes": 1528,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/does-biodegradable-bin-deodorizing-leave-a-strong-artificial-fragrance.json",
+        "bytes": 1512,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-much-does-eco-friendly-biodegradable-bin-deodorizing-cost.json",
+        "bytes": 1490,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/when-do-i-need-to-book-eco-friendly-deodorizing-for-my-garbage-carts.json",
+        "bytes": 1493,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-do-i-choose-the-right-eco-friendly-bin-deodorizing-service.json",
+        "bytes": 1521,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-do-i-need-to-do-to-prepare-my-bins-for-eco-friendly-deodorizing.json",
+        "bytes": 1447,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/does-curbside-bin-cleaning-actually-get-rid-of-maggots-and-fly-larvae.json",
+        "bytes": 1443,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/can-i-wash-maggots-out-of-my-trash-can-myself-with-a-garden-hose.json",
+        "bytes": 1447,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/why-do-maggots-and-flies-infest-trash-bins-so-quickly-in-coastal-north-carolina.json",
+        "bytes": 1420,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/when-should-i-schedule-a-bin-cleaning-if-i-notice-maggots-in-my-trash-can.json",
+        "bytes": 1392,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-prep-work-is-required-before-having-maggot-infested-bins-cleaned.json",
+        "bytes": 1404,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/should-i-choose-a-one-time-cleaning-or-a-recurring-plan-for-maggot-control.json",
+        "bytes": 1404,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/are-the-treatments-used-for-larvae-and-fly-removal-safe-for-pets-and-lawns.json",
+        "bytes": 1436,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-soon-after-regular-trash-pickup-does-the-bin-sanitizing-happen.json",
+        "bytes": 1360,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-can-i-prevent-flies-and-larvae-from-returning-between-professional-cleanings.json",
+        "bytes": 1410,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/can-an-hoa-or-neighborhood-set-up-group-bin-cleaning-for-fly-and-odor-control.json",
+        "bytes": 1487,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/why-do-raccoons-and-pests-keep-coming-to-my-trash-bins-even-when-bags-are-tied.json",
+        "bytes": 1518,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-is-professional-odor-elimination-different-from-spraying-my-bins-with-a-gard.json",
+        "bytes": 1613,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-often-should-i-clean-my-trash-cans-to-permanently-prevent-pest-issues.json",
+        "bytes": 1518,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-is-the-process-for-eliminating-pest-attractant-odors-from-curbside-bins.json",
+        "bytes": 1522,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/why-are-pest-attracting-trash-odors-more-severe-in-coastal-north-carolina-areas.json",
+        "bytes": 1532,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/do-i-need-to-be-home-when-my-bins-are-cleaned-for-odor-control.json",
+        "bytes": 1397,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/will-a-one-time-bin-cleaning-keep-raccoons-away-permanently-or-do-i-need-recurri.json",
+        "bytes": 1551,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-do-i-need-to-prepare-before-my-scheduled-odor-elimination-bin-cleaning.json",
+        "bytes": 1435,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/can-i-use-household-chemical-sprays-or-mothballs-to-keep-raccoons-out-of-my-garb.json",
+        "bytes": 1566,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-does-service-frequency-affect-the-cost-of-trash-bin-odor-elimination.json",
+        "bytes": 1482,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/why-do-trash-bins-smell-so-much-worse-during-humid-coastal-summers.json",
+        "bytes": 1558,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-does-professional-curbside-bin-cleaning-compare-to-hosing-out-cans-with-dish.json",
+        "bytes": 1557,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-do-i-choose-between-monthly-bi-monthly-and-one-time-bin-cleaning-during-the.json",
+        "bytes": 1513,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-is-the-process-for-curbside-bin-sanitizing-on-service-day.json",
+        "bytes": 1446,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/when-do-i-need-professional-bin-cleaning-instead-of-waiting-for-regular-trash-pi.json",
+        "bytes": 1434,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/can-summer-odor-control-cleaning-eliminate-rotting-seafood-and-fish-smells.json",
+        "bytes": 1405,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-do-i-need-to-prepare-before-the-mobile-bin-cleaning-truck-arrives.json",
+        "bytes": 1354,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/why-do-coastal-beach-properties-in-communities-like-wrightsville-beach-require-s.json",
+        "bytes": 1586,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-factors-determine-the-cost-of-summer-trash-bin-deodorizing-and-cleaning-pla.json",
+        "bytes": 1465,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/should-i-have-my-recycling-bin-cleaned-along-with-my-regular-trash-cart-in-summe.json",
+        "bytes": 1437,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-is-post-storm-bin-rescue-and-why-is-it-needed-after-delayed-trash-pickup.json",
+        "bytes": 1526,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/when-should-i-schedule-bin-cleaning-if-hurricane-waste-collection-is-running-beh.json",
+        "bytes": 1485,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-preparation-is-required-before-your-truck-arrives-for-a-post-storm-cleaning.json",
+        "bytes": 1456,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/should-i-book-a-one-time-storm-rescue-clean-or-sign-up-for-a-recurring-plan.json",
+        "bytes": 1474,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/why-not-just-hose-out-my-storm-soaked-garbage-can-in-the-driveway.json",
+        "bytes": 1496,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-much-does-post-hurricane-curbside-bin-cleaning-cost.json",
+        "bytes": 1417,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/can-your-equipment-remove-maggots-and-rotten-food-odors-caused-by-storm-power-ou.json",
+        "bytes": 1466,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/can-hoas-or-neighborhood-groups-in-wilmington-and-leland-schedule-group-bin-resc.json",
+        "bytes": 1505,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/do-i-need-to-be-home-when-your-mobile-cleaning-truck-arrives.json",
+        "bytes": 1273,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/will-your-clean-bins-haul-away-extra-storm-debris-or-uncollected-trash-bags.json",
+        "bytes": 1401,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-qualifies-as-non-hazardous-cart-washing.json",
+        "bytes": 1399,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-does-the-interior-and-exterior-cart-washing-process-work.json",
+        "bytes": 1376,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/why-choose-professional-bin-cleaning-over-rinsing-carts-with-a-garden-hose.json",
+        "bytes": 1370,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-do-i-choose-between-a-one-time-cleaning-and-a-recurring-plan.json",
+        "bytes": 1324,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-preparation-is-required-before-my-carts-are-washed.json",
+        "bytes": 1214,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/do-i-need-to-be-home-during-the-curbside-bin-cleaning-service.json",
+        "bytes": 1197,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/can-neighborhoods-or-hoas-set-up-group-bin-cleaning-plans-in-the-wilmington-area.json",
+        "bytes": 1356,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-factors-determine-the-cost-of-interior-and-exterior-cart-washing.json",
+        "bytes": 1311,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-are-your-operating-hours-and-when-are-bins-typically-cleaned.json",
+        "bytes": 1202,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/why-do-outdoor-garbage-bins-smell-worse-in-coastal-north-carolina-climates.json",
+        "bytes": 1369,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-does-self-contained-wastewater-capture-mean-for-curbside-bin-cleaning.json",
+        "bytes": 1514,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-is-self-contained-truck-washing-different-from-hosing-bins-out-in-the-drivew.json",
+        "bytes": 1516,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/when-should-i-leave-my-bins-out-for-a-wastewater-capture-cleaning-visit.json",
+        "bytes": 1394,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-preparation-is-required-before-the-mobile-cleaning-truck-arrives.json",
+        "bytes": 1349,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-do-recurring-cleaning-plans-compare-in-cost-to-a-one-time-bin-service.json",
+        "bytes": 1440,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-do-i-decide-between-a-one-time-deep-clean-and-ongoing-scheduled-service.json",
+        "bytes": 1421,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/do-i-need-to-be-home-while-the-curbside-bin-cleaning-takes-place.json",
+        "bytes": 1371,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/why-is-contained-wastewater-bin-washing-especially-important-for-wilmington-coas.json",
+        "bytes": 1541,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/which-areas-around-wilmington-are-eligible-for-curbside-bin-cleaning-routes.json",
+        "bytes": 1393,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-does-mobile-bin-cleaning-capture-wastewater-so-it-does-not-enter-storm-drain.json",
+        "bytes": 1488,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-is-the-difference-between-washing-bins-at-home-and-using-a-runoff-free-curb.json",
+        "bytes": 1566,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/are-the-cleaning-products-used-during-curbside-bin-sanitizing-environmentally-sa.json",
+        "bytes": 1422,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/why-is-storm-drain-protection-particularly-critical-for-bin-cleaning-in-coastal.json",
+        "bytes": 1555,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-preparation-is-needed-before-a-runoff-free-bin-cleaning-visit.json",
+        "bytes": 1323,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-do-i-choose-between-a-one-time-cleaning-and-a-recurring-curbside-plan.json",
+        "bytes": 1438,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-will-i-know-when-my-bins-have-been-cleaned-and-wastewater-removed.json",
+        "bytes": 1335,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-should-neighborhoods-and-hoas-consider-when-evaluating-curbside-bin-cleanin.json",
+        "bytes": 1448,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-factors-affect-the-cost-of-professional-curbside-bin-cleaning.json",
+        "bytes": 1333,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/when-do-household-bins-need-a-professional-high-temperature-sanitizing-wash.json",
+        "bytes": 1396,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-is-coastal-waterway-conscious-cart-sanitizing.json",
+        "bytes": 1420,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-does-professional-cart-sanitizing-compare-to-rinsing-bins-with-a-garden-hose.json",
+        "bytes": 1539,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-cleaning-agents-are-used-to-ensure-the-process-is-waterway-safe.json",
+        "bytes": 1395,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-preparation-is-needed-before-our-bins-are-sanitized-at-the-curb.json",
+        "bytes": 1333,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/when-do-i-need-to-schedule-professional-cart-sanitizing.json",
+        "bytes": 1380,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/why-is-runoff-prevention-especially-critical-in-wilmington-and-wrightsville-beac.json",
+        "bytes": 1480,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-does-pricing-work-for-waterway-conscious-cart-sanitizing.json",
+        "bytes": 1433,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-long-does-curbside-cart-sanitizing-take-and-when-is-it-performed.json",
+        "bytes": 1352,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-do-i-choose-between-monthly-bi-monthly-and-one-time-cart-sanitizing.json",
+        "bytes": 1410,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-is-a-one-time-deep-curbside-bin-cleaning.json",
+        "bytes": 1526,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-does-the-one-time-curbside-bin-cleaning-process-work.json",
+        "bytes": 1509,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/when-do-i-need-a-one-time-bin-cleaning-instead-of-a-recurring-plan.json",
+        "bytes": 1500,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-are-the-tradeoffs-between-a-one-time-clean-and-a-monthly-subscription.json",
+        "bytes": 1469,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/do-i-have-to-be-home-when-my-bins-are-cleaned.json",
+        "bytes": 1317,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-should-i-prepare-my-bins-for-a-one-time-deep-cleaning-visit.json",
+        "bytes": 1372,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/why-choose-professional-curbside-cleaning-over-hosing-out-bins-myself.json",
+        "bytes": 1499,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-is-the-cost-of-a-one-time-bin-cleaning-determined.json",
+        "bytes": 1341,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/is-one-time-curbside-bin-cleaning-available-in-coastal-beach-communities-like-wr.json",
+        "bytes": 1585,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/can-i-get-both-my-trash-and-recycling-bins-cleaned-during-the-same-one-time-visi.json",
+        "bytes": 1413,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/can-i-book-a-one-time-bin-sanitizing-service-just-for-moving-in-or-out.json",
+        "bytes": 1393,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/should-i-book-a-one-time-cleaning-or-sign-up-for-a-recurring-plan-when-moving.json",
+        "bytes": 1484,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-does-the-move-in-and-move-out-bin-cleaning-process-work.json",
+        "bytes": 1402,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-do-i-need-to-prepare-before-my-move-in-or-move-out-bin-cleaning.json",
+        "bytes": 1385,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/do-i-need-to-be-home-when-my-bins-are-sanitized-during-a-move.json",
+        "bytes": 1339,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/why-should-i-hire-a-professional-bin-cleaner-instead-of-hosing-out-the-cans-myse.json",
+        "bytes": 1475,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-is-move-in-and-move-out-bin-sanitizing-priced.json",
+        "bytes": 1322,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/when-is-the-best-time-to-schedule-bin-sanitizing-during-a-move.json",
+        "bytes": 1336,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/do-you-offer-move-in-and-move-out-bin-sanitizing-across-wilmington-and-wrightsvi.json",
+        "bytes": 1483,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/can-you-sanitize-both-trash-and-recycling-bins-during-a-move-in-or-move-out.json",
+        "bytes": 1374,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/why-should-i-get-my-trash-bins-professionally-cleaned-before-listing-my-home-for.json",
+        "bytes": 1470,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/when-is-the-best-time-to-schedule-a-curbside-bin-refresh-during-the-home-sale-pr.json",
+        "bytes": 1489,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/should-home-sellers-book-a-one-time-bin-cleaning-or-a-recurring-plan-while-on-th.json",
+        "bytes": 1460,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/do-i-need-to-be-present-at-the-house-when-the-pre-listing-bin-cleaning-occurs.json",
+        "bytes": 1336,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-should-sellers-prepare-their-carts-before-the-cleaning-truck-arrives.json",
+        "bytes": 1328,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/can-i-just-spray-my-bins-out-with-a-garden-hose-instead-of-booking-a-professiona.json",
+        "bytes": 1485,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-much-does-a-pre-listing-curbside-bin-refresh-cost.json",
+        "bytes": 1354,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/why-is-bin-sanitizing-especially-important-for-homes-selling-in-coastal-north-ca.json",
+        "bytes": 1443,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/can-real-estate-agents-or-staging-coordinators-book-this-service-on-behalf-of-a.json",
+        "bytes": 1425,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-service-areas-are-covered-for-pre-listing-bin-cleaning-near-wilmington-nc.json",
+        "bytes": 1376,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/when-should-i-schedule-a-one-time-deep-clean-instead-of-a-recurring-service-plan.json",
+        "bytes": 1509,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-does-your-curbside-equipment-remove-stubborn-party-waste-and-holiday-grease.json",
+        "bytes": 1474,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-do-i-need-to-do-to-prepare-my-bins-for-a-post-event-cleaning.json",
+        "bytes": 1356,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-soon-after-an-event-or-holiday-party-can-you-clean-my-bins.json",
+        "bytes": 1394,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/why-not-just-rinse-out-party-trash-cans-with-a-garden-hose.json",
+        "bytes": 1392,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/why-does-seasonal-bin-cleaning-matter-more-in-coastal-north-carolina-communities.json",
+        "bytes": 1453,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-factors-determine-the-price-of-a-seasonal-or-post-event-bin-cleaning.json",
+        "bytes": 1418,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/can-our-hoa-or-neighborhood-group-book-community-wide-bin-cleaning-after-an-even.json",
+        "bytes": 1446,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/will-a-single-deep-cleaning-keep-my-bins-odor-free-for-the-entire-season.json",
+        "bytes": 1404,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-does-post-event-cleaning-help-coastal-vacation-rentals-and-seasonal-properti.json",
+        "bytes": 1437,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-is-included-in-a-trial-one-time-curbside-bin-cleaning.json",
+        "bytes": 1504,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/do-i-need-to-be-home-during-my-trial-bin-cleaning-appointment.json",
+        "bytes": 1372,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-does-a-one-time-bin-cleaning-differ-from-a-recurring-subscription.json",
+        "bytes": 1492,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-should-i-prepare-my-bins-for-a-one-time-curbside-cleaning.json",
+        "bytes": 1398,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/when-will-my-bins-be-cleaned-after-i-book-a-one-time-trial.json",
+        "bytes": 1383,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/when-should-i-choose-a-one-time-trial-cleaning-instead-of-a-routine-plan.json",
+        "bytes": 1425,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-factors-affect-the-cost-of-a-one-time-bin-cleaning.json",
+        "bytes": 1342,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/why-choose-professional-curbside-cleaning-over-washing-bins-with-a-garden-hose.json",
+        "bytes": 1469,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/do-you-offer-trial-bin-cleaning-services-throughout-the-wilmington-nc-area.json",
+        "bytes": 1392,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/can-i-switch-to-a-monthly-or-bi-monthly-plan-after-my-one-time-trial.json",
+        "bytes": 1352,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/why-do-coastal-vacation-rentals-need-professional-bin-sanitizing-instead-of-gard.json",
+        "bytes": 1586,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/do-property-managers-or-guests-need-to-be-present-when-rental-bins-are-sanitized.json",
+        "bytes": 1464,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-should-coastal-landlords-choose-between-one-time-bin-cleaning-and-a-recurrin.json",
+        "bytes": 1496,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/when-is-the-best-time-to-schedule-bin-sanitizing-around-rental-turnover-and-pick.json",
+        "bytes": 1456,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-much-does-residential-and-vacation-rental-bin-sanitizing-cost.json",
+        "bytes": 1428,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-should-a-rental-owner-prepare-before-booking-curbside-bin-sanitizing.json",
+        "bytes": 1383,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/why-is-bin-sanitizing-critical-for-beach-properties-in-areas-like-wrightsville-b.json",
+        "bytes": 1501,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-cleaning-agents-and-temperatures-are-used-to-eliminate-persistent-odors.json",
+        "bytes": 1409,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-do-i-know-when-my-coastal-property-needs-immediate-bin-sanitizing.json",
+        "bytes": 1332,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/can-hoas-or-multi-unit-coastal-neighborhoods-in-leland-and-wilmington-set-up-gro.json",
+        "bytes": 1505,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-does-hoa-or-neighborhood-group-bin-cleaning-work-with-your-clean-bins.json",
+        "bytes": 1532,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-is-neighborhood-group-or-hoa-bin-cleaning-priced.json",
+        "bytes": 1444,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/do-residents-need-to-be-home-when-their-bins-are-cleaned-during-an-hoa-service-d.json",
+        "bytes": 1447,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/when-should-an-hoa-schedule-bin-cleaning-relative-to-normal-trash-pickup.json",
+        "bytes": 1437,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/can-an-hoa-pay-for-the-whole-community-or-must-individual-homeowners-sign-up.json",
+        "bytes": 1526,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/why-do-hoas-in-the-wilmington-and-cape-fear-region-invest-in-community-bin-clean.json",
+        "bytes": 1514,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-is-the-difference-between-diy-bin-washing-and-professional-curbside-service.json",
+        "bytes": 1570,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-information-should-an-hoa-board-gather-before-requesting-a-group-service-qu.json",
+        "bytes": 1444,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-are-residents-notified-about-neighborhood-bin-cleaning-days.json",
+        "bytes": 1413,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-areas-in-coastal-north-carolina-does-your-clean-bins-serve-for-hoa-group-pl.json",
+        "bytes": 1428,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/can-our-hoa-or-townhome-association-set-up-group-curbside-bin-sanitizing.json",
+        "bytes": 1435,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-does-bin-cleaning-timing-work-with-our-community-trash-pickup-schedule.json",
+        "bytes": 1400,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/where-does-the-dirty-wastewater-go-when-townhome-bins-are-cleaned-on-shared-stre.json",
+        "bytes": 1431,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/do-residents-need-to-be-home-when-their-townhome-bins-are-sanitized.json",
+        "bytes": 1310,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-should-a-townhome-resident-choose-between-monthly-bi-monthly-and-one-time-bi.json",
+        "bytes": 1474,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-does-professional-curbside-bin-sanitizing-compare-to-washing-bins-with-a-gar.json",
+        "bytes": 1502,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-does-curbside-bin-sanitizing-help-townhomes-meet-hoa-cleanliness-guidelines.json",
+        "bytes": 1454,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-preparation-is-required-before-our-townhome-bins-can-be-cleaned.json",
+        "bytes": 1360,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-do-narrow-streets-or-tight-alleyways-in-wilmington-area-townhome-communities.json",
+        "bytes": 1500,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-is-townhome-and-community-curbside-bin-sanitizing-priced.json",
+        "bytes": 1380,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-does-same-day-neighborhood-pickup-route-bin-cleaning-work.json",
+        "bytes": 1355,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/do-i-need-to-be-home-when-my-bins-are-cleaned-on-our-neighborhood-route-day.json",
+        "bytes": 1363,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-does-professional-mobile-route-cleaning-compare-to-hosing-out-bins-myself.json",
+        "bytes": 1499,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-happens-to-the-dirty-wastewater-during-the-curbside-cleaning-process.json",
+        "bytes": 1432,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-do-neighborhood-group-or-hoa-cleaning-plans-differ-from-individual-service.json",
+        "bytes": 1535,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-preparation-is-needed-before-the-cleaning-truck-arrives-on-our-route.json",
+        "bytes": 1418,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/can-you-clean-both-my-garbage-and-recycling-bins-on-the-same-route-visit.json",
+        "bytes": 1347,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-are-neighborhood-route-bin-cleaning-services-priced.json",
+        "bytes": 1374,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/why-is-same-day-curbside-bin-cleaning-especially-helpful-for-wrightsville-beach.json",
+        "bytes": 1487,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-are-your-route-operating-hours-for-wilmington-and-cape-fear-communities.json",
+        "bytes": 1358,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/why-do-i-need-professional-odor-control-if-my-hoa-requires-garage-bin-storage.json",
+        "bytes": 1456,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-does-professional-bin-cleaning-compare-to-washing-bins-out-myself-with-a-gar.json",
+        "bytes": 1411,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-do-i-choose-between-monthly-bi-monthly-or-one-time-bin-cleaning-for-garage-s.json",
+        "bytes": 1440,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/does-warm-coastal-weather-affect-how-quickly-garage-stored-bins-start-to-smell.json",
+        "bytes": 1387,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-happens-during-the-curbside-cleaning-process-to-ensure-bins-are-safe-for-in.json",
+        "bytes": 1378,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/can-our-hoa-or-neighborhood-coordinate-group-bin-cleaning-to-help-residents-main.json",
+        "bytes": 1419,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/when-do-i-need-professional-bin-sanitizing-instead-of-just-using-store-bought-de.json",
+        "bytes": 1421,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/is-it-necessary-to-clean-recycling-bins-along-with-regular-trash-carts-for-garag.json",
+        "bytes": 1358,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-does-the-service-schedule-align-with-our-neighborhood-trash-pickup-days.json",
+        "bytes": 1305,
+        "purpose": "schema"
+      }
+    ],
+    "help": [
+      {
+        "path": "help/curbside-trash-bin-cleaning-when-to-call-a-professional-service.json",
+        "bytes": 2848,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/hiring-curbside-residential-bin-cleaning-common-mistakes-to-avoid.json",
+        "bytes": 2986,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/choosing-curbside-residential-trash-bin-cleaning-a-complete-guide.json",
+        "bytes": 2769,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/monthly-curbside-trash-bin-cleaning-service-how-to-compare-your-options.json",
+        "bytes": 2895,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/hiring-a-monthly-trash-bin-cleaning-service-common-mistakes-homeowners-make.json",
+        "bytes": 2921,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/setting-up-monthly-curbside-trash-bin-cleaning-what-to-expect-during-the-process.json",
+        "bytes": 3545,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/signs-it-is-time-to-call-a-professional-for-bi-monthly-trash-bin-sanitizing.json",
+        "bytes": 2819,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/mistakes-to-avoid-when-setting-up-bi-monthly-curbside-trash-can-cleaning.json",
+        "bytes": 2876,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/complete-guide-to-bi-monthly-curbside-trash-bin-cleaning-for-coastal-homes.json",
+        "bytes": 2940,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/timeline-of-multi-bin-residential-trash-cart-cleaning-from-booking-to-finished-c.json",
+        "bytes": 3574,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/signs-your-household-needs-multi-bin-residential-trash-cart-sanitizing.json",
+        "bytes": 2843,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/complete-guide-to-multi-bin-residential-trash-cart-cleaning-for-busy-households.json",
+        "bytes": 2974,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/mistakes-to-avoid-when-trying-to-clean-stinky-garage-trash-cans.json",
+        "bytes": 2675,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/signs-it-is-time-to-call-a-professional-for-trash-bin-cleaning.json",
+        "bytes": 2667,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/what-to-do-when-garage-stored-trash-bins-stink-up-your-home.json",
+        "bytes": 2647,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/what-to-expect-during-a-contactless-curbside-bin-cleaning-visit.json",
+        "bytes": 3552,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/questions-to-ask-before-hiring-a-curbside-trash-bin-cleaner.json",
+        "bytes": 2794,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/mistakes-to-avoid-when-selecting-a-curbside-bin-cleaning-plan.json",
+        "bytes": 2947,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/hiring-curbside-bin-cleaning-signs-it-is-time-to-call-a-professional.json",
+        "bytes": 2739,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/post-pickup-bin-cleaning-cost-factors-and-plan-choices-to-consider.json",
+        "bytes": 2801,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/choosing-a-curbside-bin-cleaning-service-common-mistakes-to-avoid.json",
+        "bytes": 2750,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/scheduling-post-trash-day-can-washing-a-step-by-step-timeline-guide.json",
+        "bytes": 3416,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/coastal-trash-bin-maintenance-signs-you-need-year-round-professional-service.json",
+        "bytes": 2770,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/year-round-coastal-bin-care-mistakes-to-avoid-when-managing-coastal-can-odors.json",
+        "bytes": 2952,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/choosing-a-curbside-recycling-bin-cleaning-service-signs-it-is-time-to-call-a-pr.json",
+        "bytes": 2715,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/hiring-curbside-recycling-bin-cleaning-common-mistakes-to-avoid-when-choosing-a-.json",
+        "bytes": 2781,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/scheduling-professional-curbside-recycling-bin-cleaning-what-to-expect-during-th.json",
+        "bytes": 3331,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/sticky-residue-in-recycling-carts-signs-you-need-professional-high-pressure-clea.json",
+        "bytes": 2775,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/hiring-a-service-for-recycling-cart-buildup-mistakes-to-avoid-before-you-book.json",
+        "bytes": 2840,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/removing-hardened-liquid-buildup-from-recycling-carts-what-to-expect-from-profes.json",
+        "bytes": 3349,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/hiring-a-trash-and-recycling-bin-cleaner-questions-to-ask-before-you-sign-up.json",
+        "bytes": 2571,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/when-to-call-a-professional-for-combined-trash-and-recycling-bin-cleaning.json",
+        "bytes": 2574,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/setting-up-curbside-two-bin-service-timeline-from-signup-to-first-wash.json",
+        "bytes": 3438,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/garage-stored-recycling-cart-smells-mistakes-to-avoid-when-deodorizing.json",
+        "bytes": 2582,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/choosing-a-bin-cleaning-schedule-for-your-garage-stored-recycling-cart.json",
+        "bytes": 2634,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/deodorizing-an-attached-garage-recycling-cart-step-by-step-cleaning-timeline.json",
+        "bytes": 3280,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/hiring-a-curbside-bin-sanitizing-service-questions-to-ask-before-you-decide.json",
+        "bytes": 2620,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/what-to-expect-during-professional-200-degree-hot-water-bin-cleaning.json",
+        "bytes": 3537,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/deciding-between-diy-garden-hose-washing-and-professional-200-degree-bin-sanitiz.json",
+        "bytes": 2791,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/signs-it-is-time-to-schedule-professional-200-degree-trash-bin-washing.json",
+        "bytes": 2746,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/selecting-a-curbside-bin-disinfection-plan-mistakes-to-avoid.json",
+        "bytes": 2800,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/how-to-compare-monthly-and-bi-monthly-curbside-bin-sanitizing-plans.json",
+        "bytes": 2740,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/hiring-an-eco-friendly-bin-cleaning-service-questions-to-ask-before-you-decide.json",
+        "bytes": 2590,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/timeline-for-curbside-biodegradable-bin-deodorizing-what-to-expect-during-the-pr.json",
+        "bytes": 3345,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/mistakes-to-avoid-when-choosing-an-eco-safe-trash-bin-cleaning-plan.json",
+        "bytes": 2685,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/maggot-infestation-in-curbside-carts-when-to-call-for-high-heat-bin-sanitizing.json",
+        "bytes": 2579,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/timeline-for-curbside-maggot-and-larvae-sanitizing-what-to-expect-during-the-pro.json",
+        "bytes": 3272,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/mistakes-to-avoid-when-dealing-with-maggots-in-your-curbside-trash-cart.json",
+        "bytes": 2716,
+        "purpose": "schema"
+      },
+      {
+        "path": "help/publishing-plan.json",
+        "bytes": 136,
+        "purpose": "schema"
+      }
+    ],
+    "public": [
+      {
+        "path": "index.html",
+        "bytes": 17994,
+        "purpose": "LLM-optimized public page"
+      },
+      {
+        "path": "about.html",
+        "bytes": 93977,
+        "purpose": "LLM-optimized public page"
+      },
+      {
+        "path": "services.html",
+        "bytes": 49049,
+        "purpose": "LLM-optimized public page"
+      },
+      {
+        "path": "contact.html",
+        "bytes": 16711,
+        "purpose": "LLM-optimized public page"
+      },
+      {
+        "path": "faqs.html",
+        "bytes": 419549,
+        "purpose": "LLM-optimized public page"
+      },
+      {
+        "path": "articles.html",
+        "bytes": 15684,
+        "purpose": "LLM-optimized public page"
+      },
+      {
+        "path": "team-members.html",
+        "bytes": 58317,
+        "purpose": "LLM-optimized public page"
+      }
+    ],
+    "root": [
+      {
+        "path": "robots.txt",
+        "bytes": 291,
+        "purpose": "Robots policy"
+      },
+      {
+        "path": "llms.txt",
+        "bytes": 3123,
+        "purpose": "LLM hint"
+      },
+      {
+        "path": ".nojekyll",
+        "bytes": 0,
+        "purpose": "Disable Jekyll on GitHub Pages"
+      },
+      {
+        "path": "index.html",
+        "bytes": 341,
+        "purpose": "Landing page (redirects to ai-data.html)"
+      },
+      {
+        "path": "manifest.json",
+        "bytes": 199,
+        "purpose": "Web app manifest"
+      },
+      {
+        "path": "related-destinations.json",
+        "bytes": 2061,
+        "purpose": "Cross-Destination Index (Related AI Data Sources)"
+      },
+      {
+        "path": "ai-data.html",
+        "bytes": 227811,
+        "purpose": "Master AI data index"
+      },
+      {
+        "path": "llms-full.txt",
+        "bytes": 58060,
+        "purpose": "Extended LLM context"
+      },
+      {
+        "path": "llms-full.md",
+        "bytes": 58060,
+        "purpose": "Extended LLM context (markdown)"
+      },
+      {
+        "path": "full-context.md",
+        "bytes": 3184,
+        "purpose": "Full markdown context"
+      },
+      {
+        "path": "README.md",
+        "bytes": 83285,
+        "purpose": "Repository README"
+      },
+      {
+        "path": "ai-sitemap.xml",
+        "bytes": 60115,
+        "purpose": "AI sitemap"
+      },
+      {
+        "path": "sitemap.xml",
+        "bytes": 749,
+        "purpose": "Standard sitemap"
+      }
+    ]
+  },
+  "destinations": {
+    "github": {
+      "url": "https://github.com/AIOVisibilityHub/your-clean-bins-ai-schemas-j4j9",
+      "pagesUrl": "",
+      "repo": "AIOVisibilityHub/your-clean-bins-ai-schemas-j4j9"
+    }
+  }
+}
