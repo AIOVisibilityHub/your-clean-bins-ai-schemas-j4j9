@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-does-curbside-recycling-cart-deodorizing-work-if-my-bin-stays-in-the-garage",
+  "name": "How does curbside recycling cart deodorizing work if my bin stays in the garage?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How does curbside recycling cart deodorizing work if my bin stays in the garage?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Cleaning takes place right at the curb using self-contained mobile equipment. On your scheduled trash pickup day, you simply leave your empty recycling cart curbside. Our technicians use specialized 200-degree high-pressure water heads and biodegradable deodorizing products to strip grime, eliminate bacteria, and neutralize smells. All dirty wastewater drains directly into our onboard collection hopper, leaving zero mess on your street or driveway. You receive automated text or email alerts before and after the visit, letting you know when it is time to roll your fresh cart back inside.",
+        "@type": "Answer",
+        "description": "Leave your empty cart at the curb on service day; mobile units blast it with 200-degree hot water and capture all dirty runoff onboard before you roll it back inside."
+      }
+    }
+  ],
+  "description": "Leave your empty cart at the curb on service day; mobile units blast it with 200-degree hot water and capture all dirty runoff onboard before you roll it back i"
+}

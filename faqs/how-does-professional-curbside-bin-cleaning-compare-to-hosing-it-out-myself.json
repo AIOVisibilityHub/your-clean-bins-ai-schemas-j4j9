@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-does-professional-curbside-bin-cleaning-compare-to-hosing-it-out-myself",
+  "name": "How does professional curbside bin cleaning compare to hosing it out myself?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How does professional curbside bin cleaning compare to hosing it out myself?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Cleaning a recycling bin with a garden hose typically uses cold water, which cannot dissolve hardened sugars or kill bacteria. It also leaves pools of greasy, dirty wastewater on your driveway that often wash straight into street gutters and storm sewers. In contrast, professional mobile cleaning blasts carts with 200-degree high-pressure hot water and biodegradable deodorizers. Furthermore, the specialized self-contained hopper captures 100 percent of the wastewater for proper disposal, ensuring no foul runoff seeps into your yard or harms the local environment.",
+        "@type": "Answer",
+        "description": "Hosing uses cold water that spreads bacteria and sends dirty runoff into storm drains. Professional service uses 200-degree water and captures all wastewater safely."
+      }
+    }
+  ],
+  "description": "Hosing uses cold water that spreads bacteria and sends dirty runoff into storm drains. Professional service uses 200-degree water and captures all wastewater sa"
+}

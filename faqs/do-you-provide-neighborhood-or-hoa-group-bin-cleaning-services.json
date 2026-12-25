@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/do-you-provide-neighborhood-or-hoa-group-bin-cleaning-services",
+  "name": "Do you provide neighborhood or HOA group bin cleaning services?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do you provide neighborhood or HOA group bin cleaning services?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, we provide coordinated group cleaning programs for neighborhoods and Homeowners Associations throughout our service territory, including Leland, Belville, and Navassa. Group cleanings are scheduled around community-wide trash pickup days so multiple homes can have their carts washed in a single visit. This approach helps neighborhoods eliminate persistent trash odors near sidewalks and driveways, discourages scavengers, and keeps community streetscapes neat. HOA managers or neighborhood representatives can set up recurring shared schedules for participating residents.",
+        "@type": "Answer",
+        "description": "Yes, we offer group cleaning options for HOAs and neighborhoods in our service areas, aligning appointments with community collection schedules."
+      }
+    }
+  ],
+  "description": "Yes, we offer group cleaning options for HOAs and neighborhoods in our service areas, aligning appointments with community collection schedules."
+}

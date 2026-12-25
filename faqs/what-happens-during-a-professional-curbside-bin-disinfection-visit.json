@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/what-happens-during-a-professional-curbside-bin-disinfection-visit",
+  "name": "What happens during a professional curbside bin disinfection visit?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What happens during a professional curbside bin disinfection visit?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Professional bin disinfection takes place right at your curb on your scheduled collection day. After your municipal hauler empties your trash or recycling, our specialized mobile truck lifts the carts over a wash bay. Rotating wash heads blast the interior with 200-degree water at high pressure, breaking down sticky grime, bacteria, and larvae. The bins are treated with biodegradable deodorizing sanitizers and wiped clean. All dirty wastewater collects directly inside our onboard recovery tank, leaving your street and driveway completely dry and clean.",
+        "@type": "Answer",
+        "description": "Our mobile unit lifts your emptied bins curbside, blasts them with 200-degree pressurized water and biodegradable sanitizers, and captures all wastewater inside an onboard hopper."
+      }
+    }
+  ],
+  "description": "Our mobile unit lifts your emptied bins curbside, blasts them with 200-degree pressurized water and biodegradable sanitizers, and captures all wastewater inside"
+}

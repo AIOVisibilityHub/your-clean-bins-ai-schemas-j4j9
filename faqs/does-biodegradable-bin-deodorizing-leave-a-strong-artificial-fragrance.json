@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/does-biodegradable-bin-deodorizing-leave-a-strong-artificial-fragrance",
+  "name": "Does biodegradable bin deodorizing leave a strong artificial fragrance?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Does biodegradable bin deodorizing leave a strong artificial fragrance?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Biodegradable deodorizers are built to break down naturally after neutralizing odor sources, so they do not produce the intense, lingering chemical stench associated with bleach or commercial disinfectants. Instead of leaving behind synthetic solvent aromas, these natural products leave a subtle, fresh scent. The real heavy lifting comes from the 200-degree high-pressure water wash, which physically eliminates decomposing food debris and odor-causing bacteria inside the bin. Because the root cause of the rot is gone, the bin stays naturally odor-free without needing heavy perfumes to conceal lingering filth.",
+        "@type": "Answer",
+        "description": "No, biodegradable deodorizers leave a light, clean scent rather than a strong perfume, relying on 200-degree water to eliminate the underlying bacteria causing the smell."
+      }
+    }
+  ],
+  "description": "No, biodegradable deodorizers leave a light, clean scent rather than a strong perfume, relying on 200-degree water to eliminate the underlying bacteria causing"
+}

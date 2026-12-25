@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-do-i-decide-between-monthly-bi-monthly-or-one-time-bin-disinfection",
+  "name": "How do I decide between monthly, bi-monthly, or one-time bin disinfection?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I decide between monthly, bi-monthly, or one-time bin disinfection?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Most residential households maintain a sanitary baseline with monthly or bi-monthly disinfection, but your optimal schedule depends on bin usage and seasonal climate. Families who cook frequently, discard raw meat packaging, use disposable baby diapers, or dispose of dog waste typically require monthly visits to keep bacteria and odors in check. If you generate minimal organic waste or keep your bins in shaded, cool areas, bi-monthly service or occasional one-time deep cleanings may be sufficient. During hot summer months, increased decomposition often warrants more frequent service.",
+        "@type": "Answer",
+        "description": "Choose monthly visits if your bins frequently hold food scraps, diapers, or pet waste. Homes with minimal food waste or cooler storage can manage with bi-monthly or one-time deep cleanings."
+      }
+    }
+  ],
+  "description": "Choose monthly visits if your bins frequently hold food scraps, diapers, or pet waste. Homes with minimal food waste or cooler storage can manage with bi-monthl"
+}

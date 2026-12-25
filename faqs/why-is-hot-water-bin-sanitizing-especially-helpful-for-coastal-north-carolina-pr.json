@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/why-is-hot-water-bin-sanitizing-especially-helpful-for-coastal-north-carolina-pr",
+  "name": "Why is hot-water bin sanitizing especially helpful for coastal North Carolina properties?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why is hot-water bin sanitizing especially helpful for coastal North Carolina properties?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Coastal North Carolina environments, including Wilmington, Wrightsville Beach, and Leland, expose bins to elevated summer heat, high humidity, and salty coastal air. These conditions accelerate food rot, leading to intense odors and rapid bacterial spread. Additionally, disposing of coastal staples like seafood waste can quickly attract flies, maggots, and neighborhood scavengers. Using 200-degree hot water sanitizing regularly helps coastal residents control harsh odors and keeps bins sanitary despite prolonged seasonal heat and heavy outdoor humidity.",
+        "@type": "Answer",
+        "description": "Coastal heat, humidity, and seafood scraps cause rapid bacterial growth and strong odors, making regular 200-degree hot-water sanitizing essential for pest and odor control."
+      }
+    }
+  ],
+  "description": "Coastal heat, humidity, and seafood scraps cause rapid bacterial growth and strong odors, making regular 200-degree hot-water sanitizing essential for pest and"
+}

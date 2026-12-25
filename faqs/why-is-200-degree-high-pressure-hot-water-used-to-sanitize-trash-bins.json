@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/why-is-200-degree-high-pressure-hot-water-used-to-sanitize-trash-bins",
+  "name": "Why is 200-degree high-pressure hot water used to sanitize trash bins?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why is 200-degree high-pressure hot water used to sanitize trash bins?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Sanitizing trash bins with 200-degree high-pressure hot water breaks down stubborn grease, lifts stuck-on residue, and neutralizes foul odors far more effectively than cold water. A standard garden hose cannot reach the heat or pressure required to cut through baked-on grime or sanitize surfaces. In coastal North Carolina climates, summer heat and humidity accelerate bacterial growth and pest activity inside waste containers. High-pressure hot water flushes interior surfaces thoroughly and lifts hardened sludge, leaving bins visibly clean and sanitary without relying on harsh industrial solvents or manual scrubbing.",
+        "@type": "Answer",
+        "description": "200-degree hot water combined with high pressure dissolves grease, removes stuck-on waste, and sanitizes surfaces far better than a cold garden hose can."
+      }
+    }
+  ],
+  "description": "200-degree hot water combined with high pressure dissolves grease, removes stuck-on waste, and sanitizes surfaces far better than a cold garden hose can."
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-do-i-choose-between-monthly-bi-monthly-and-one-time-bin-sanitizing",
+  "name": "How do I choose between monthly, bi-monthly, and one-time bin sanitizing?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I choose between monthly, bi-monthly, and one-time bin sanitizing?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Monthly sanitizing is recommended for busy households, families with small children or pets, and properties disposing of raw meat, seafood, or diapers regularly. Bi-monthly visits are a practical tradeoff for smaller households that produce less organic waste but still want to prevent long-term residue and pest attraction. If you only experience seasonal issues or want to reset heavily neglected cans, a one-time deep clean works well. Routine maintenance prevents stubborn sludge that requires longer cleaning cycles.",
+        "@type": "Answer",
+        "description": "Choose monthly if you frequently dispose of food scraps, seafood, or diapers; select bi-monthly for lighter household waste, or a one-time clean to reset neglected carts."
+      }
+    }
+  ],
+  "description": "Choose monthly if you frequently dispose of food scraps, seafood, or diapers; select bi-monthly for lighter household waste, or a one-time clean to reset neglec"
+}

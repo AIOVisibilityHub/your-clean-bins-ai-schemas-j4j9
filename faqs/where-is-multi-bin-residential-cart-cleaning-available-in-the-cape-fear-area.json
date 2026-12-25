@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/where-is-multi-bin-residential-cart-cleaning-available-in-the-cape-fear-area",
+  "name": "Where is multi-bin residential cart cleaning available in the Cape Fear area?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Where is multi-bin residential cart cleaning available in the Cape Fear area?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Your Clean Bins provides multi-bin cleaning across New Hanover and Brunswick counties, including Wilmington, Leland, Belville, Navassa, and Wrightsville Beach. Because these coastal communities often experience hot, humid summers, outdoor carts can rapidly develop strong odors and attract pests. When scheduling service across these areas, ensure your cans are left curbside along public streets or accessible driveways, as routing coincides with local residential waste schedules.",
+        "@type": "Answer",
+        "description": "Service is available throughout Wilmington, Leland, Belville, Navassa, Wrightsville Beach, and surrounding coastal North Carolina communities."
+      }
+    }
+  ],
+  "description": "Service is available throughout Wilmington, Leland, Belville, Navassa, Wrightsville Beach, and surrounding coastal North Carolina communities."
+}

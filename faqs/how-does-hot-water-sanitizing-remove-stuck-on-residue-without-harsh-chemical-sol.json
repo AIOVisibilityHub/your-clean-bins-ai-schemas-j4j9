@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-does-hot-water-sanitizing-remove-stuck-on-residue-without-harsh-chemical-sol",
+  "name": "How does hot-water sanitizing remove stuck-on residue without harsh chemical solvents?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How does hot-water sanitizing remove stuck-on residue without harsh chemical solvents?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "First-party mobile equipment delivers pressurized water heated up to 200 degrees through specialized rotating spray heads designed to scour rounded cart corners and lids. Cold-water chemical cleaners rely almost entirely on active ingredients to dissolve grease, often leaving chemical odors or chemical film behind. Hot water breaks thermal bonds in oil and organic residue physically, meaning less chemical reliance. We follow the hot-water blast with biodegradable deodorizing products that leave bins fresh without harsh fumes or environmental hazards.",
+        "@type": "Answer",
+        "description": "The thermal energy of 200-degree water softens and dissolves grease and residue mechanically, allowing thorough cleaning using only biodegradable deodorizers."
+      }
+    }
+  ],
+  "description": "The thermal energy of 200-degree water softens and dissolves grease and residue mechanically, allowing thorough cleaning using only biodegradable deodorizers."
+}

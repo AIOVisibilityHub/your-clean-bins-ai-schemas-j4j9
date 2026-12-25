@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-do-i-choose-between-monthly-bi-monthly-and-one-time-two-bin-cleaning",
+  "name": "How do I choose between monthly, bi-monthly, and one-time two-bin cleaning?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I choose between monthly, bi-monthly, and one-time two-bin cleaning?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Deciding between monthly, bi-monthly, or one-time two-bin cleanings depends on your household size, coastal heat, and cooking habits. Families with young children, pet owners, and households frequently discarding seafood or meat packaging generally benefit from monthly service, especially during warm North Carolina summers when maggots and bacteria thrive. Smaller households with minimal food scrap volume often find a bi-monthly plan adequate. A one-time deep clean is best suited for seasonal move-outs, rental turnovers, or clearing out months of stubborn, neglected grime.",
+        "@type": "Answer",
+        "description": "Choose monthly cleaning if heat, pets, or food scraps cause rapid odors and pests; choose bi-monthly for lighter household use, or one-time cleaning for move-outs and deep resets."
+      }
+    }
+  ],
+  "description": "Choose monthly cleaning if heat, pets, or food scraps cause rapid odors and pests; choose bi-monthly for lighter household use, or one-time cleaning for move-ou"
+}

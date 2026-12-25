@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-do-i-decide-between-monthly-bi-monthly-or-one-time-bin-cleaning",
+  "name": "How do I decide between monthly, bi-monthly, or one-time bin cleaning?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I decide between monthly, bi-monthly, or one-time bin cleaning?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "For most coastal households, scheduling service on a monthly or bi-monthly basis provides the right balance between odor control and cost. In warm and humid environments like the Wilmington and Cape Fear areas, sticky residues and bacteria multiply rapidly inside outdoor bins, making monthly cleanings ideal during peak heat. Households that thoroughly rinse all recyclables before tossing them into the cart may find a bi-monthly plan sufficient. If you only notice sour odors after seasonal cleanouts or large gatherings, a one-time deep clean may fit your needs.",
+        "@type": "Answer",
+        "description": "Choose monthly service if heat creates frequent odors and flies, bi-monthly if you rinse recyclables regularly, or one-time cleaning for occasional seasonal refreshes."
+      }
+    }
+  ],
+  "description": "Choose monthly service if heat creates frequent odors and flies, bi-monthly if you rinse recyclables regularly, or one-time cleaning for occasional seasonal ref"
+}

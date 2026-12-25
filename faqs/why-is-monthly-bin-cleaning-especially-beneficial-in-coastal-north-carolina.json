@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/why-is-monthly-bin-cleaning-especially-beneficial-in-coastal-north-carolina",
+  "name": "Why is monthly bin cleaning especially beneficial in coastal North Carolina?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why is monthly bin cleaning especially beneficial in coastal North Carolina?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Coastal North Carolina communities like Wilmington, Wrightsville Beach, Carolina Beach, and Southport experience intense summer heat, high humidity, and salty sea air. These environmental conditions dramatically accelerate food decomposition, creating overpowering odors, attracting maggots, and drawing unwanted pests to your storage area or garage. High-pressure, 200-degree sanitization strips out bacterial films that thrive in humid beach climates. Furthermore, capturing all wash wastewater in a closed mobile hopper protects sensitive coastal watersheds, marshes, and the Cape Fear River basin from harmful detergents and organic waste runoff.",
+        "@type": "Answer",
+        "description": "Wilmington's heat and humidity accelerate rotting odors and pest activity, while our self-contained wastewater capture protects coastal waterways and storm drains."
+      }
+    }
+  ],
+  "description": "Wilmington's heat and humidity accelerate rotting odors and pest activity, while our self-contained wastewater capture protects coastal waterways and storm drai"
+}

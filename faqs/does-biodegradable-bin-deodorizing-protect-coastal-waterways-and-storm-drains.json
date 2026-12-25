@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/does-biodegradable-bin-deodorizing-protect-coastal-waterways-and-storm-drains",
+  "name": "Does biodegradable bin deodorizing protect coastal waterways and storm drains?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Does biodegradable bin deodorizing protect coastal waterways and storm drains?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "No, biodegradable deodorizers will not harm coastal storm drains because all cleaning water is captured during service. During curbside cleaning, specialized mobile equipment collects 100% of the wash water inside a self-contained hopper, preventing any liquid from spilling onto your street or yard. In coastal communities like Wilmington and Wrightsville Beach, municipal storm drains empty directly into sensitive local waterways and marshlands. Hosing out bins by hand washes grease, rotting food scraps, and detergents into the street. Our contained recovery system ensures wastewater is transported away and disposed of safely, fully protecting local storm sewer systems.",
+        "@type": "Answer",
+        "description": "Yes, because all wastewater and biodegradable agents are captured inside our self-contained mobile hopper, preventing runoff into coastal streets or storm drains."
+      }
+    }
+  ],
+  "description": "Yes, because all wastewater and biodegradable agents are captured inside our self-contained mobile hopper, preventing runoff into coastal streets or storm drain"
+}

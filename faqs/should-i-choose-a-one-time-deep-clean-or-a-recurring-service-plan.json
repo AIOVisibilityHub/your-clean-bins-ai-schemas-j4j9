@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/should-i-choose-a-one-time-deep-clean-or-a-recurring-service-plan",
+  "name": "Should I choose a one-time deep clean or a recurring service plan?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Should I choose a one-time deep clean or a recurring service plan?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A one-time deep cleaning is ideal if you are preparing a rental turnover, moving into a new home, or tackling intense seasonal buildup. However, for ongoing odor and pest control, monthly or bi-monthly recurring plans offer consistent sanitation at a lower cost per visit. In warm coastal climates, bacteria, mold, and maggots can return within weeks, especially in bins holding food waste. Choosing a recurring plan keeps your containers sanitized year-round without requiring you to rebook service each time odors flare up.",
+        "@type": "Answer",
+        "description": "Choose a one-time cleaning for move-outs or seasonal resets, and pick monthly or bi-monthly plans for continuous odor, fly, and bacteria prevention year-round."
+      }
+    }
+  ],
+  "description": "Choose a one-time cleaning for move-outs or seasonal resets, and pick monthly or bi-monthly plans for continuous odor, fly, and bacteria prevention year-round."
+}

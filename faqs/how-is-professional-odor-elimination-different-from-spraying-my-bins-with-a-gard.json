@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-is-professional-odor-elimination-different-from-spraying-my-bins-with-a-gard",
+  "name": "How is professional odor elimination different from spraying my bins with a garden hose and bleach?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How is professional odor elimination different from spraying my bins with a garden hose and bleach?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Hosing bins out with a garden hose typically moves foul-smelling grease around and flushes contaminated runoff into your yard or local storm drains. Garden hoses lack the heat required to liquefy congealed fats where pest-attracting scents live. In contrast, specialized mobile cleaning units blast surfaces with 200-degree high-pressure water to eliminate grease and bacteria, paired with biodegradable deodorizing products. Furthermore, professional curbside service captures all contaminated wastewater in a self-contained onboard hopper for proper disposal, preventing pest-attracting smells from soaking into your driveway gravel or grass.",
+        "@type": "Answer",
+        "description": "Garden hoses lack the 200-degree water needed to dissolve grease, and bleach runoff can enter storm drains. Mobile systems lift oily films and capture dirty wash water safely."
+      }
+    }
+  ],
+  "description": "Garden hoses lack the 200-degree water needed to dissolve grease, and bleach runoff can enter storm drains. Mobile systems lift oily films and capture dirty was"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/why-are-pest-attracting-trash-odors-more-severe-in-coastal-north-carolina-areas",
+  "name": "Why are pest-attracting trash odors more severe in coastal North Carolina areas?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why are pest-attracting trash odors more severe in coastal North Carolina areas?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Coastal communities like Wilmington, Wrightsville Beach, and Carolina Beach present unique pest challenges due to humid air, coastal wildlife, and diets rich in seafood waste. Warm coastal temperatures accelerate bacterial decomposition, causing discarded fish, shrimp shells, and household leftovers to produce intense odors within hours. These scents carry on coastal breezes, attracting raccoons, feral cats, and flies from marshlands and maritime forests. Regular high-heat bin sanitizing removes the oils and bacteria that cling to container walls, stopping odors before local wildlife targets your bins.",
+        "@type": "Answer",
+        "description": "High humidity and coastal heat speed up the decay of organic waste like seafood, sending strong scents across maritime breezes that attract raccoons and marsh critters."
+      }
+    }
+  ],
+  "description": "High humidity and coastal heat speed up the decay of organic waste like seafood, sending strong scents across maritime breezes that attract raccoons and marsh c"
+}

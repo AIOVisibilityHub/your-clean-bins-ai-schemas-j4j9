@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-can-i-prevent-flies-and-larvae-from-returning-between-professional-cleanings",
+  "name": "How can I prevent flies and larvae from returning between professional cleanings?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How can I prevent flies and larvae from returning between professional cleanings?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "To keep flies away between visits, bag and tie all food scraps securely in plastic bags before dropping them in the cart. Double-bag pungent waste like raw meat, seafood shells, or pet droppings to lock in scents that draw adult flies. Always keep the can lid completely closed to block access, and store the container in a shaded area away from direct coastal sun whenever possible. Pairing these practices with regular monthly curbside sanitization keeps bins free of pest attractants.",
+        "@type": "Answer",
+        "description": "Double-bag food scraps, keep bin lids tightly shut, store carts in the shade, and maintain a recurring cleaning schedule to prevent flies from detecting food smells."
+      }
+    }
+  ],
+  "description": "Double-bag food scraps, keep bin lids tightly shut, store carts in the shade, and maintain a recurring cleaning schedule to prevent flies from detecting food sm"
+}

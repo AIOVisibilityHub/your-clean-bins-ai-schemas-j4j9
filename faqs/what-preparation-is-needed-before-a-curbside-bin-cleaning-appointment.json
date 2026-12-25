@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/what-preparation-is-needed-before-a-curbside-bin-cleaning-appointment",
+  "name": "What preparation is needed before a curbside bin cleaning appointment?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What preparation is needed before a curbside bin cleaning appointment?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "First, verify that your waste hauler has fully emptied the bins, as cleaning technicians cannot wash carts containing leftover bags or loose trash. Second, ensure your bins are placed curbside in a clear, accessible spot along the street, clear of parked vehicles, low-hanging branches, and mailboxes. Finally, make sure there are no hazardous materials inside, such as wet paint, motor oil, or construction debris, which cannot be processed through mobile sanitization equipment.",
+        "@type": "Answer",
+        "description": "Ensure your bins are completely empty after trash collection, placed at the curb in an unobstructed spot, and free of hazardous items like chemicals or wet paint."
+      }
+    }
+  ],
+  "description": "Ensure your bins are completely empty after trash collection, placed at the curb in an unobstructed spot, and free of hazardous items like chemicals or wet pain"
+}

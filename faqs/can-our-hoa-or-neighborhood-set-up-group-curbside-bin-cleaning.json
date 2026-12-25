@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/can-our-hoa-or-neighborhood-set-up-group-curbside-bin-cleaning",
+  "name": "Can our HOA or neighborhood set up group curbside bin cleaning?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can our HOA or neighborhood set up group curbside bin cleaning?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Neighborhood associations and clustered homes can coordinate scheduled group visits to have multiple properties cleaned on the same day. Servicing several homes along the same street minimizes truck travel and ensures neighborhood streets stay uniformly tidy and odor-free. HOAs often prefer self-contained mobile washing because it eliminates unsightly oily puddles and dirty trails on community streets. To arrange group service, neighbors or HOA board members can establish a shared schedule aligned with their community's standard trash pickup day.",
+        "@type": "Answer",
+        "description": "Yes, neighborhoods and HOAs can schedule group cleaning days so multiple bins on a street are cleaned together, keeping common streets free of runoff and odors."
+      }
+    }
+  ],
+  "description": "Yes, neighborhoods and HOAs can schedule group cleaning days so multiple bins on a street are cleaned together, keeping common streets free of runoff and odors."
+}

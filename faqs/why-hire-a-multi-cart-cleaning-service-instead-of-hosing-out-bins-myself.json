@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/why-hire-a-multi-cart-cleaning-service-instead-of-hosing-out-bins-myself",
+  "name": "Why hire a multi-cart cleaning service instead of hosing out bins myself?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why hire a multi-cart cleaning service instead of hosing out bins myself?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Cleaning multiple bins at home with a garden hose consumes significant time and water while lacking the heat required to kill bacteria. Cold garden hose pressure typically spreads contaminated wastewater across your driveway or lawn, creating greasy runoff that can flow into local storm drains. In contrast, professional curbside service uses 200-degree high-pressure water and biodegradable deodorizers to lift baked-on grime. All runoff is fully captured in a self-contained tank, protecting coastal waterways and saving you from handling dirty, foul-smelling wash water.",
+        "@type": "Answer",
+        "description": "Professional cleaning uses 200-degree water to sanitize bins safely, capturing all dirty runoff so harmful grime does not wash into your yard or storm drains."
+      }
+    }
+  ],
+  "description": "Professional cleaning uses 200-degree water to sanitize bins safely, capturing all dirty runoff so harmful grime does not wash into your yard or storm drains."
+}

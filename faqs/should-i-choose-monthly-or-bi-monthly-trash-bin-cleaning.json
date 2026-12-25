@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/should-i-choose-monthly-or-bi-monthly-trash-bin-cleaning",
+  "name": "Should I choose monthly or bi-monthly trash bin cleaning?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Should I choose monthly or bi-monthly trash bin cleaning?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Choosing between monthly and bi-monthly cleaning depends on household trash volume, food waste frequency, and climate. Monthly visits provide consistent odor control and pest prevention, making it the ideal choice for families, households with diapers or pets, and warm coastal summers where heat rapidly accelerates bacteria growth and strong smells. Bi-monthly cleaning works well for smaller households generating minimal organic waste. While bi-monthly visits save on total annual service frequency, monthly service prevents severe grime build-up, ensuring your carts stay fresh and sanitary year-round without foul odors lingering between cleanings.",
+        "@type": "Answer",
+        "description": "Monthly service is best for busy homes, pet owners, and hot coastal weather to prevent foul smells, while bi-monthly suits smaller households with low waste output."
+      }
+    }
+  ],
+  "description": "Monthly service is best for busy homes, pet owners, and hot coastal weather to prevent foul smells, while bi-monthly suits smaller households with low waste out"
+}

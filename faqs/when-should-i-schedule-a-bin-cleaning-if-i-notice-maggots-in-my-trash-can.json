@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/when-should-i-schedule-a-bin-cleaning-if-i-notice-maggots-in-my-trash-can",
+  "name": "When should I schedule a bin cleaning if I notice maggots in my trash can?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "When should I schedule a bin cleaning if I notice maggots in my trash can?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "You need professional sanitizing as soon as you notice active larvae, clusters of white fly eggs, or persistent foul odors that remain after your trash is collected. If flies swarm the cart whenever you open the lid, decaying organic matter is stuck inside the bottom grooves. Booking immediately after your scheduled trash pickup day ensures the cart is empty so our equipment can directly treat the plastic surface, eradicate the pests, and stop adult flies from laying successive generations of eggs.",
+        "@type": "Answer",
+        "description": "Schedule service as soon as you spot larvae or swarming flies, ideally aligned with your normal trash collection day so our team can sanitize an empty cart."
+      }
+    }
+  ],
+  "description": "Schedule service as soon as you spot larvae or swarming flies, ideally aligned with your normal trash collection day so our team can sanitize an empty cart."
+}

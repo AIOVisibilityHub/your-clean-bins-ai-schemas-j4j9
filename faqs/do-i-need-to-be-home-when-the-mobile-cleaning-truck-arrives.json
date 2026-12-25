@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/do-i-need-to-be-home-when-the-mobile-cleaning-truck-arrives",
+  "name": "Do I need to be home when the mobile cleaning truck arrives?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need to be home when the mobile cleaning truck arrives?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "You do not need to be home when your recycling bin is cleaned. The entire process takes place curbside on your normal collection day. All you need to do is roll your empty recycling cart out to the street before our truck arrives. Once the cleaning, sanitizing, and deodorizing process is finished, you will receive a completion notification by text or email. You can roll your clean, odor-free cart back into your garage whenever you return.",
+        "@type": "Answer",
+        "description": "No, you do not need to be home. Simply leave your empty bin at the curb, and you will receive a text or email update once the service is complete."
+      }
+    }
+  ],
+  "description": "No, you do not need to be home. Simply leave your empty bin at the curb, and you will receive a text or email update once the service is complete."
+}

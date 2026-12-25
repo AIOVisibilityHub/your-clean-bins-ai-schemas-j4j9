@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/what-preparation-is-required-before-my-scheduled-monthly-bin-cleaning",
+  "name": "What preparation is required before my scheduled monthly bin cleaning?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What preparation is required before my scheduled monthly bin cleaning?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The primary preparation requirement is ensuring your trash and recycling carts are completely empty of all loose garbage, yard waste, and bags. Our equipment uses high-pressure interior wash heads that need full access to the bin surfaces to blast away bacteria and grime. Simply leave your emptied carts out at the curb where your waste hauler left them. If unexpected uncollected waste remains in the bin, reach out immediately so our team can adjust your schedule or plan the wash once the cart is emptied.",
+        "@type": "Answer",
+        "description": "Make sure your bins are completely empty of all trash and left curbside after your regular waste collection has occurred."
+      }
+    }
+  ],
+  "description": "Make sure your bins are completely empty of all trash and left curbside after your regular waste collection has occurred."
+}

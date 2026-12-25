@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/where-does-the-dirty-wastewater-go-during-curbside-cleaning",
+  "name": "Where does the dirty wastewater go during curbside cleaning?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Where does the dirty wastewater go during curbside cleaning?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "All wash water is collected inside a self-contained hopper built directly into our mobile cleaning vehicle. We blast the inside and outside of your carts using 200-degree water and biodegradable deodorizing solutions, capturing every drop of dirty effluent. This closed-loop system prevents contaminated runoff, grease, and rotting waste from entering your driveway, yard, or municipal storm sewer systems. Once full, the onboard tank is emptied at approved wastewater facilities in compliance with local environmental standards.",
+        "@type": "Answer",
+        "description": "All dirty water is captured inside our truck's self-contained hopper and transported for safe, legal disposal, leaving zero runoff on your property."
+      }
+    }
+  ],
+  "description": "All dirty water is captured inside our truck's self-contained hopper and transported for safe, legal disposal, leaving zero runoff on your property."
+}

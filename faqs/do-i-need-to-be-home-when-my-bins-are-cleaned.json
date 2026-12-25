@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/do-i-need-to-be-home-when-my-bins-are-cleaned",
+  "name": "Do I need to be home when my bins are cleaned?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need to be home when my bins are cleaned?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "No, you do not need to be home when your trash and recycling bins are cleaned. The service takes place right at your curb on your scheduled service day, allowing technicians to handle everything outside without disturbing your routine. To prepare for service, simply ensure your bins are empty and left at the curb or in your designated accessible pickup spot. Customers receive automated text and email alerts before the truck arrives and once the cleaning is finished, giving you full visibility of the visit whether you are home, at work, or out running errands.",
+        "@type": "Answer",
+        "description": "No, you do not need to be home. Just leave your empty bins at the curb, and you will receive text or email updates before and after the cleaning is completed."
+      }
+    }
+  ],
+  "description": "No, you do not need to be home. Just leave your empty bins at the curb, and you will receive text or email updates before and after the cleaning is completed."
+}

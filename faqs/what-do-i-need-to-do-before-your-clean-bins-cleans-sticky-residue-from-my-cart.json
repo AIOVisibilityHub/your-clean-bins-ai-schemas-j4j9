@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/what-do-i-need-to-do-before-your-clean-bins-cleans-sticky-residue-from-my-cart",
+  "name": "What do I need to do before Your Clean Bins cleans sticky residue from my cart?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What do I need to do before Your Clean Bins cleans sticky residue from my cart?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "To prepare for service, simply ensure your recycling cart is fully empty on your scheduled cleaning day. Our service is scheduled around your regular collection day, so you leave your bin at the curb as usual after trash and recycling pickup. Please check that no loose cardboard, plastic bottles, or uncollected recyclables remain stuck at the bottom. You do not need to be home for our visit; our mobile unit handles the cleaning at the curb and sends text and email updates when complete.",
+        "@type": "Answer",
+        "description": "Leave your empty recycling cart at the curb following your regular collection day. Ensure no trash or recyclables remain inside; you do not need to be home."
+      }
+    }
+  ],
+  "description": "Leave your empty recycling cart at the curb following your regular collection day. Ensure no trash or recyclables remain inside; you do not need to be home."
+}

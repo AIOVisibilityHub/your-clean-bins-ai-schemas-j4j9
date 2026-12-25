@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-do-i-choose-between-monthly-bi-monthly-and-one-time-coastal-bin-cleaning",
+  "name": "How do I choose between monthly, bi-monthly, and one-time coastal bin cleaning?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I choose between monthly, bi-monthly, and one-time coastal bin cleaning?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "For most coastal households, a monthly maintenance plan provides the best balance of sanitation and odor control. Coastal humidity, seafood scraps, and warm temperatures quickly create bacteria and attract pests if bins are ignored. A monthly plan keeps carts fresh consistently. A bi-monthly plan works well for smaller households with low waste output, while one-time deep cleanings are best reserved for move-outs, post-storm cleanups, or clearing severe grime before starting a recurring plan. Delaying service to quarterly or one-off visits often allows foul odors and pest activity to return between visits.",
+        "@type": "Answer",
+        "description": "Choose monthly service for consistent pest and odor control in warm, humid coastal air. Bi-monthly fits low-waste homes, while one-time cleans are ideal for move-outs or heavy cleanups."
+      }
+    }
+  ],
+  "description": "Choose monthly service for consistent pest and odor control in warm, humid coastal air. Bi-monthly fits low-waste homes, while one-time cleans are ideal for mov"
+}

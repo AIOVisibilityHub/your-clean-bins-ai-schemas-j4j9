@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-much-does-curbside-recycling-bin-cleaning-cost",
+  "name": "How much does curbside recycling bin cleaning cost?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How much does curbside recycling bin cleaning cost?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Pricing for curbside bin cleaning depends on the service frequency you choose and how many carts you want cleaned. Recurring options, such as monthly or bi-monthly maintenance visits, provide the lowest cost per cleaning because regular upkeep keeps grime from hardening over time. One-time deep cleanings require more water and time to break down heavy buildup, making them slightly more expensive per visit. Adding your recycling bin to an existing trash bin plan also offers better overall value than scheduling single bins separately.",
+        "@type": "Answer",
+        "description": "Costs vary based on whether you choose a one-time deep clean or ongoing service like monthly or bi-monthly plans, with discounts for cleaning multiple bins together."
+      }
+    }
+  ],
+  "description": "Costs vary based on whether you choose a one-time deep clean or ongoing service like monthly or bi-monthly plans, with discounts for cleaning multiple bins toge"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-should-i-prepare-my-bins-before-the-cleaning-truck-arrives",
+  "name": "How should I prepare my bins before the cleaning truck arrives?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How should I prepare my bins before the cleaning truck arrives?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Preparing for service takes only a couple of simple steps on your scheduled appointment day. First, confirm that your regular municipal trash and recycling collectors have completely emptied your bins, as we cannot clean containers containing loose trash bags or yard debris. Second, leave your carts accessible at the curb or along the street edge where our mobile truck can reach them. You will receive an alert prior to arrival, and our crew handles the cleaning, sanitizing, and wastewater containment from there.",
+        "@type": "Answer",
+        "description": "Ensure your trash hauler has completely emptied the carts and leave them curbside or near the street edge so our mobile cleaning truck can access them easily."
+      }
+    }
+  ],
+  "description": "Ensure your trash hauler has completely emptied the carts and leave them curbside or near the street edge so our mobile cleaning truck can access them easily."
+}

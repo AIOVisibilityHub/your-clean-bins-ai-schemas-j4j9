@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/what-do-i-need-to-prepare-before-my-scheduled-odor-elimination-bin-cleaning",
+  "name": "What do I need to prepare before my scheduled odor-elimination bin cleaning?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What do I need to prepare before my scheduled odor-elimination bin cleaning?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The primary preparation is ensuring your trash and recycling carts are completely empty of bagged and loose trash before the cleaning truck arrives. If bags or loose debris remain inside, the high-pressure spray heads cannot reach the bottom and sides of the plastic to strip away the food residues attracting pests. If your municipal collection was delayed or items were left behind, let your service provider know right away so your stop can be adjusted. No hose hookups, chemicals, or equipment are needed from your home.",
+        "@type": "Answer",
+        "description": "Ensure all garbage and recycling carts are completely empty and left at the curb. The cleaning equipment handles everything else with no water hookup required from you."
+      }
+    }
+  ],
+  "description": "Ensure all garbage and recycling carts are completely empty and left at the curb. The cleaning equipment handles everything else with no water hookup required f"
+}

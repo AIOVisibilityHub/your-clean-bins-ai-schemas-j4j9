@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-does-pricing-work-for-two-bin-cleaning-compared-to-recurring-plans",
+  "name": "How does pricing work for two-bin cleaning compared to recurring plans?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How does pricing work for two-bin cleaning compared to recurring plans?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Pricing for combined two-bin cleanings is determined by whether you select a recurring maintenance plan or a one-time deep clean. Monthly and bi-monthly service plans offer a lower per-visit cost because routine washing prevents heavy buildup and reduces washing time. A one-time visit carries a different rate reflecting the extra time and hot water needed to dissolve hardened grime. You can choose to add extra cans beyond the primary pair, and neighborhood or HOA group rates may also adjust overall pricing for participating communities.",
+        "@type": "Answer",
+        "description": "Two-bin cleanings are priced based on service frequency; monthly and bi-monthly visits cost less per clean than one-time deep cleanings, with options for extra bins and HOA group rates."
+      }
+    }
+  ],
+  "description": "Two-bin cleanings are priced based on service frequency; monthly and bi-monthly visits cost less per clean than one-time deep cleanings, with options for extra"
+}

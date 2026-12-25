@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/do-i-need-to-be-home-when-my-recycling-bins-are-cleaned",
+  "name": "Do I need to be home when my recycling bins are cleaned?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need to be home when my recycling bins are cleaned?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "No, you do not need to be at home during your curbside bin cleaning appointment. The service is completed outside at the curb using specialized mobile equipment. Customers receive automated text and email notifications when service is approaching and immediately after the cleaning is finished. To prepare, simply ensure your bins are completely empty and left at the curb or in your designated accessible spot on your scheduled service day. Once cleaned and sanitized, your carts are ready to be wheeled back to your garage or side yard at your convenience.",
+        "@type": "Answer",
+        "description": "No, you do not need to be home. Simply leave your empty bins at the curb, and you will receive text and email alerts before and after the cleaning."
+      }
+    }
+  ],
+  "description": "No, you do not need to be home. Simply leave your empty bins at the curb, and you will receive text and email alerts before and after the cleaning."
+}

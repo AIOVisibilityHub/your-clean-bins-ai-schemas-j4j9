@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/what-do-i-need-to-do-to-prepare-my-recycling-bin-for-cleaning-day",
+  "name": "What do I need to do to prepare my recycling bin for cleaning day?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What do I need to do to prepare my recycling bin for cleaning day?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The primary preparation is ensuring your recycling bin is completely empty after your regular waste collection has occurred. Curbside cleaning units cannot wash carts that contain loose recyclables, bagged garbage, or yard debris. Leave your empty bin right at the curb or in a clear, unobstructed location where the mobile truck can easily reach it. Be sure to keep vehicles or other obstacles from blocking access to the cart. You do not need to pre-rinse or wipe down the container before the service truck arrives.",
+        "@type": "Answer",
+        "description": "Ensure your bin is completely empty after trash pickup and leave it accessible at the curb, free of parked cars or other physical obstructions."
+      }
+    }
+  ],
+  "description": "Ensure your bin is completely empty after trash pickup and leave it accessible at the curb, free of parked cars or other physical obstructions."
+}

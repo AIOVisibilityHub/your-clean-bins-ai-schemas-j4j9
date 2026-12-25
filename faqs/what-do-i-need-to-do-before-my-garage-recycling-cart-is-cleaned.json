@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/what-do-i-need-to-do-before-my-garage-recycling-cart-is-cleaned",
+  "name": "What do I need to do before my garage recycling cart is cleaned?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What do I need to do before my garage recycling cart is cleaned?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "To prepare for service, ensure your recycling bin is completely empty and placed at the curb following your regular municipal or private collection. Remove any uncollected cardboard, plastic liners, or stray bottles before the cleaning unit arrives, as bins must be empty for the high-pressure wash heads to function properly. Also make sure the cart is placed in an accessible spot free from parked cars or low-hanging branches so the mobile lift can safely secure and wash the container.",
+        "@type": "Answer",
+        "description": "Empty the bin completely after regular collection and leave it curbside in an accessible spot away from parked cars or low branches."
+      }
+    }
+  ],
+  "description": "Empty the bin completely after regular collection and leave it curbside in an accessible spot away from parked cars or low branches."
+}

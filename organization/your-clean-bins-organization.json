@@ -1,0 +1,339 @@
+{
+  "url": "https://yourcleanbins.com",
+  "name": "Your Clean Bins",
+  "@type": "Organization",
+  "email": "Info@yourcleanbins.com",
+  "sameAs": [
+    "https://maps.app.goo.gl/ijz7aFkeAGQRZrNw5",
+    "https://www.facebook.com/profile.php?id=61585398495694"
+  ],
+  "@context": "https://schema.org",
+  "employee": [
+    {
+      "name": "Stephan Kraemer",
+      "@type": "Person",
+      "jobTitle": "Founder and Owner"
+    }
+  ],
+  "telephone": "(910) 390-1505",
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "description": "Your Clean Bins (YCB Services LLC) is a family-owned, mobile curbside trash and recycling bin cleaning service serving Wilmington, North Carolina and surrounding coastal communities. Founded by Stephan Kraemer, the company helps homeowners, neighborhoods, and coastal properties keep their garbage and recycling carts clean, sanitary, and odor-free without the mess of hosing bins out by hand.\n\nUsing specialized mobile cleaning equipment right at the curb, Your Clean Bins blasts away grime, bacteria, and foul odors with 200-degree high-pressure hot water and biodegradable deodorizing products. Every drop of dirty wastewater is captured inside a self-contained hopper and disposed of safely so nothing runs into driveways, yards, or local storm drains. Customers receive convenient text and email notifications before and after each visit, and there is no need to be home while bins are cleaned.\n\nYour Clean Bins offers flexible residential plans, including monthly, bi-monthly, and one-time deep cleanings for single or multiple bins, along with group service options for neighborhoods and HOAs across the Wilmington and Cape Fear region.\n\nBusiness Hours: Monday through Friday, 8:00 AM to 4:00 PM; Saturday, 8:00 AM to 12:00 PM; Sunday, Closed.",
+  "hasOfferCatalog": {
+    "name": "Your Clean Bins Services",
+    "@type": "OfferCatalog",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "name": "Curbside residential trash bin cleaning",
+          "@type": "Service"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "name": "Monthly curbside trash bin cleaning",
+          "@type": "Service"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "name": "Bi-monthly curbside trash bin cleaning",
+          "@type": "Service"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "name": "Multi-bin residential trash cart cleaning",
+          "@type": "Service"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "name": "Garage-stored trash bin odor-control cleaning",
+          "@type": "Service"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "name": "Contactless curbside bin cleaning",
+          "@type": "Service"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "name": "Post-pickup-day scheduled bin cleaning",
+          "@type": "Service"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "name": "Year-round seasonal coastal bin maintenance",
+          "@type": "Service"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "name": "Curbside recycling bin cleaning",
+          "@type": "Service"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "name": "Sticky residue and liquid buildup removal for recycling carts",
+          "@type": "Service"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "name": "Combined trash and recycling two-bin cleaning",
+          "@type": "Service"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "name": "Garage-stored recycling cart deodorizing",
+          "@type": "Service"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "name": "200-degree high-pressure hot-water bin sanitizing",
+          "@type": "Service"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "name": "Bacteria and germ disinfection for curbside bins",
+          "@type": "Service"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "name": "Eco-friendly biodegradable bin deodorizing",
+          "@type": "Service"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "name": "Maggot fly and larvae removal bin sanitizing",
+          "@type": "Service"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "name": "Raccoon and pest-attractant odor elimination",
+          "@type": "Service"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "name": "Summer heat and coastal humidity odor-control cleaning",
+          "@type": "Service"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "name": "Post-storm and post-hurricane delayed-pickup bin rescue",
+          "@type": "Service"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "name": "Non-hazardous interior and exterior cart washing",
+          "@type": "Service"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "name": "Self-contained wastewater-capture curbside bin washing",
+          "@type": "Service"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "name": "Storm-drain-safe and runoff-free bin cleaning",
+          "@type": "Service"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "name": "Coastal waterway-conscious cart sanitizing",
+          "@type": "Service"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "name": "One-time deep curbside bin cleaning",
+          "@type": "Service"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "name": "Move-in and move-out residential bin sanitizing",
+          "@type": "Service"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "name": "Pre-listing and home-sale curbside bin refresh",
+          "@type": "Service"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "name": "Post-event and seasonal deep bin cleaning",
+          "@type": "Service"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "name": "Trial one-time curbside bin cleaning",
+          "@type": "Service"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "name": "Coastal home and vacation-rental residential bin sanitizing",
+          "@type": "Service"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "name": "HOA and neighborhood group bin cleaning",
+          "@type": "Service"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "name": "Townhome and planned-community curbside bin sanitizing",
+          "@type": "Service"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "name": "Same-day neighborhood pickup-route bin cleaning",
+          "@type": "Service"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "name": "HOA garage-storage compliance odor-control service",
+          "@type": "Service"
+        }
+      }
+    ]
+  }
+}

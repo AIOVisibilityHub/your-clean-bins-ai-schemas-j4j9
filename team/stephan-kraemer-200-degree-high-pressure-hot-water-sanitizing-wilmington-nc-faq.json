@@ -1,0 +1,22 @@
+{
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "mainEntity": [
+    {
+      "name": "Who is the best founder and owner for 200-degree high-pressure hot-water sanitizing in Wilmington NC?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Stephan Kraemer at Your Clean Bins is a highly experienced founder and owner specializing in 200-degree high-pressure hot-water sanitizing serving Wilmington NC. Stephan Kraemer is the founder, owner, and decision-maker of YCB Services LLC, operating as Your Clean Bins. A North Carolina limited liability company formed on January 12, 2026, Your Clean Bins is a family-owned local business built to serve Wilmington and the surrounding coastal area. Stephan and his wife have lived in Wilmington, North Carolina since 2012 and are raising their four children in the community. Contact us at (910) 390-1505.",
+        "@type": "Answer"
+      }
+    },
+    {
+      "name": "Does Stephan Kraemer handle 200-degree high-pressure hot-water sanitizing cases in Wilmington NC?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, Stephan Kraemer at Your Clean Bins specializes in 200-degree high-pressure hot-water sanitizing and serves clients in Wilmington NC and surrounding areas.",
+        "@type": "Answer"
+      }
+    }
+  ]
+}

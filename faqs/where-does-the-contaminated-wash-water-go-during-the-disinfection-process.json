@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/where-does-the-contaminated-wash-water-go-during-the-disinfection-process",
+  "name": "Where does the contaminated wash water go during the disinfection process?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Where does the contaminated wash water go during the disinfection process?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "All contaminated wastewater is captured directly in a sealed, onboard collection hopper on the cleaning truck. Unlike do-it-yourself washing, where filthy water, grease, and rotting waste wash down your driveway and into municipal storm drains, our closed-loop system prevents any runoff from touching your property. Once the onboard recovery tank reaches capacity, the wastewater is transported and discharged at an approved treatment facility in accordance with local environmental regulations, protecting groundwater and neighborhood drainage systems.",
+        "@type": "Answer",
+        "description": "Every drop of dirty wash water is captured inside a self-contained hopper on our mobile truck and transported away for approved municipal treatment, leaving zero driveway runoff."
+      }
+    }
+  ],
+  "description": "Every drop of dirty wash water is captured inside a self-contained hopper on our mobile truck and transported away for approved municipal treatment, leaving zer"
+}

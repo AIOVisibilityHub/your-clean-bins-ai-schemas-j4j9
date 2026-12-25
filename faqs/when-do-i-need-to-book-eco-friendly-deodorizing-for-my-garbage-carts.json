@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/when-do-i-need-to-book-eco-friendly-deodorizing-for-my-garbage-carts",
+  "name": "When do I need to book eco-friendly deodorizing for my garbage carts?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "When do I need to book eco-friendly deodorizing for my garbage carts?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "You should schedule deodorizing as soon as you notice foul odors escaping closed lids, visible slime, or increased activity from flies, maggots, and neighborhood pests. In coastal North Carolina, intense summer heat causes trapped organic waste to ferment within hours, creating unbearable smells in garages and beside homes. If you must store your carts inside a garage due to HOA rules, regular deodorizing prevents indoor odors from spreading into your living space. Choosing a recurring plan keeps bacteria from establishing deep colonies, preventing stubborn grime from baking into plastic cart walls.",
+        "@type": "Answer",
+        "description": "Book service when bins smell with the lid closed, attract flies, or must sit inside a garage, especially during warm months when coastal heat accelerates waste decay."
+      }
+    }
+  ],
+  "description": "Book service when bins smell with the lid closed, attract flies, or must sit inside a garage, especially during warm months when coastal heat accelerates waste"
+}

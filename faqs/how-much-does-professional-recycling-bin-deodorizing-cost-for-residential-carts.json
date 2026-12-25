@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-much-does-professional-recycling-bin-deodorizing-cost-for-residential-carts",
+  "name": "How much does professional recycling bin deodorizing cost for residential carts?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How much does professional recycling bin deodorizing cost for residential carts?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Service costs depend on whether you select a recurring plan or a one-time service, as well as the number of bins being cleaned. Routine maintenance plans, such as monthly or bi-monthly visits, offer the lowest per-visit rate because regular upkeep prevents heavy buildup and reduces cleaning time. Single deep cleanings cost slightly more per visit to account for stubborn residues. You can choose to clean just your recycling cart or bundle it with your main trash bin for greater overall value.",
+        "@type": "Answer",
+        "description": "Pricing varies by service frequency and bin count, with recurring monthly or bi-monthly plans offering lower per-visit rates than one-time deep cleanings."
+      }
+    }
+  ],
+  "description": "Pricing varies by service frequency and bin count, with recurring monthly or bi-monthly plans offering lower per-visit rates than one-time deep cleanings."
+}

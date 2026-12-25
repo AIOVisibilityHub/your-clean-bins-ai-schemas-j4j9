@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/what-factors-determine-the-cost-of-residential-trash-bin-odor-control-cleaning",
+  "name": "What factors determine the cost of residential trash bin odor-control cleaning?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What factors determine the cost of residential trash bin odor-control cleaning?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The pricing for garage trash bin cleaning depends primarily on the service frequency and the number of bins cleaned per visit. Choosing a recurring monthly plan offers the lowest per-cleaning rate, making it the most cost-effective option for year-round odor prevention. One-time deep cleanings cost more per visit because our technicians often face months or years of caked-on residue. Adding second or third carts, such as recycling or yard debris bins, is typically available at a discounted add-on rate.",
+        "@type": "Answer",
+        "description": "Cost depends on service frequency and bin count. Recurring monthly or bi-monthly plans offer substantial savings per visit compared to single one-time deep cleanings."
+      }
+    }
+  ],
+  "description": "Cost depends on service frequency and bin count. Recurring monthly or bi-monthly plans offer substantial savings per visit compared to single one-time deep clea"
+}

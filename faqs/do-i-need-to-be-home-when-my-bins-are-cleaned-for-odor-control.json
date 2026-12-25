@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/do-i-need-to-be-home-when-my-bins-are-cleaned-for-odor-control",
+  "name": "Do I need to be home when my bins are cleaned for odor control?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need to be home when my bins are cleaned for odor control?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "You do not need to be present when Your Clean Bins services your carts. Visits are scheduled around your regular municipal collection days so bins are empty and ready at the street. Simply leave your emptied trash and recycling carts at the curb after your normal trash collection pickup. Our mobile unit arrives during business hours, cleans and deodorizes the cans, and sends text and email notifications confirming the job is finished. You can simply roll your fresh, pest-resistant bins back to your house at your convenience.",
+        "@type": "Answer",
+        "description": "No, you do not need to be home. Just leave your empty bins at the curb on your scheduled service day, and you will receive notifications before and after cleaning."
+      }
+    }
+  ],
+  "description": "No, you do not need to be home. Just leave your empty bins at the curb on your scheduled service day, and you will receive notifications before and after cleani"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/can-our-neighborhood-or-hoa-set-up-multi-bin-cleaning-for-multiple-homes",
+  "name": "Can our neighborhood or HOA set up multi-bin cleaning for multiple homes?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can our neighborhood or HOA set up multi-bin cleaning for multiple homes?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, Your Clean Bins offers group service options for neighborhoods, streets, and homeowners associations. Coordinating multi-bin cleaning across several adjoining properties allows communities to maintain uniform cleanliness and eliminate community-wide odors. Group scheduling can streamline route stops on designated neighborhood trash pickup days. Community organizers or HOA boards can contact us directly to discuss custom scheduling that covers primary and secondary containers for participating residents.",
+        "@type": "Answer",
+        "description": "Yes, Your Clean Bins offers group and HOA programs to service trash and recycling carts across multiple homes on coordinated neighborhood days."
+      }
+    }
+  ],
+  "description": "Yes, Your Clean Bins offers group and HOA programs to service trash and recycling carts across multiple homes on coordinated neighborhood days."
+}

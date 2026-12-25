@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-does-curbside-multi-bin-cleaning-work",
+  "name": "How does curbside multi-bin cleaning work?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How does curbside multi-bin cleaning work?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Our specialized mobile cleaning truck washes your carts curbside using 200-degree high-pressure hot water. The automated system blasts away stubborn grime, residue, and bacteria from the interior and exterior surfaces of each bin, followed by an application of biodegradable deodorizing products. All dirty wash water is collected into a self-contained onboard hopper and hauled away for proper disposal, ensuring no runoff enters your driveway, yard, or storm drains. You receive text and email notifications before and after the service is completed.",
+        "@type": "Answer",
+        "description": "Our mobile truck cleans your bins curbside using 200-degree hot water, captures all runoff in a self-contained tank, and applies biodegradable deodorizers."
+      }
+    }
+  ],
+  "description": "Our mobile truck cleans your bins curbside using 200-degree hot water, captures all runoff in a self-contained tank, and applies biodegradable deodorizers."
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-much-does-eco-friendly-biodegradable-bin-deodorizing-cost",
+  "name": "How much does eco-friendly biodegradable bin deodorizing cost?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How much does eco-friendly biodegradable bin deodorizing cost?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Eco-friendly biodegradable deodorizing is included as a standard feature of our curbside cleaning service rather than sold as an expensive standalone add-on. Pricing is structured around the service frequency and number of bins you select. Your Clean Bins offers flexible residential plans including monthly, bi-monthly, and one-time deep cleanings for single or multiple trash and recycling carts. Enrolling in recurring monthly or bi-monthly plans reduces the per-cleaning cost compared to a single one-time visit. Group rates and neighborhood discounts are also available for HOAs across the Cape Fear area.",
+        "@type": "Answer",
+        "description": "Deodorizing is included in every curbside cleaning plan. Pricing depends on whether you choose a one-time visit, bi-monthly, or monthly service, with discounts for recurring plans."
+      }
+    }
+  ],
+  "description": "Deodorizing is included in every curbside cleaning plan. Pricing depends on whether you choose a one-time visit, bi-monthly, or monthly service, with discounts"
+}

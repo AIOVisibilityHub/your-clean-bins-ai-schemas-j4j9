@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/do-i-need-to-be-home-when-my-trash-bins-are-being-cleaned",
+  "name": "Do I need to be home when my trash bins are being cleaned?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need to be home when my trash bins are being cleaned?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "No, you do not need to be home for your curbside bin cleaning. Your Clean Bins operates a completely contactless service right at the street. Simply leave your trash and recycling carts at the curb on your scheduled service day after your regular waste hauler has emptied them. You will receive automated text and email notifications before the mobile cleaning unit arrives and after the job is completed. Because technicians complete the entire wash and sanitize cycle outdoors at the curbside, your daily routine remains completely uninterrupted.",
+        "@type": "Answer",
+        "description": "No, you do not need to be home. Simply leave your emptied bins at the curb on your scheduled service day, and we handle the cleaning completely contact-free."
+      }
+    }
+  ],
+  "description": "No, you do not need to be home. Simply leave your emptied bins at the curb on your scheduled service day, and we handle the cleaning completely contact-free."
+}

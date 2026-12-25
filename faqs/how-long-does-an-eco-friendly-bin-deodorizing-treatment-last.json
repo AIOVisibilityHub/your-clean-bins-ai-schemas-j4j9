@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-long-does-an-eco-friendly-bin-deodorizing-treatment-last",
+  "name": "How long does an eco-friendly bin deodorizing treatment last?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How long does an eco-friendly bin deodorizing treatment last?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Biodegradable deodorizing typically keeps trash bins fresh for several weeks, though longevity depends on your household waste habits and local climate conditions. In hot, humid coastal climates around Wilmington and Leland, organic food waste decomposes rapidly, accelerating bacteria and odor buildup. Homes that frequently dispose of seafood shells, pet waste, or dirty diapers will see odors return faster than households generating mostly dry packaging. For standard residential use, a recurring monthly or bi-monthly service plan maintains consistent odor control, while households with lighter trash often choose bi-monthly or periodic one-time deep cleanings.",
+        "@type": "Answer",
+        "description": "Treatments generally last several weeks, though coastal heat, seafood waste, and pet trash cause odors to return sooner, making monthly or bi-monthly upkeep ideal."
+      }
+    }
+  ],
+  "description": "Treatments generally last several weeks, though coastal heat, seafood waste, and pet trash cause odors to return sooner, making monthly or bi-monthly upkeep ide"
+}

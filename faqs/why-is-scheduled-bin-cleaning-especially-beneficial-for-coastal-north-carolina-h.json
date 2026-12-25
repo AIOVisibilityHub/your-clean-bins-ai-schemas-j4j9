@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/why-is-scheduled-bin-cleaning-especially-beneficial-for-coastal-north-carolina-h",
+  "name": "Why is scheduled bin cleaning especially beneficial for coastal North Carolina homes?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why is scheduled bin cleaning especially beneficial for coastal North Carolina homes?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Coastal heat and humidity create an environment where trapped food scraps break down quickly, producing intense odors and attracting flies, maggots, raccoons, and insects. In beach towns and coastal neighborhoods like Wilmington and Wrightsville Beach, seafood waste and warm weather make regular sanitization critical. Enclosed outdoor storage required by local HOAs can also trap odors against your home. Routine cleaning with 200-degree water kills the bacteria responsible for foul smells, keeping your property sanitary and discouraging local pests.",
+        "@type": "Answer",
+        "description": "Coastal heat and seafood waste cause severe odors and attract pests quickly. Regular 200-degree washings eliminate bacteria and keep outdoor bins sanitary."
+      }
+    }
+  ],
+  "description": "Coastal heat and seafood waste cause severe odors and attract pests quickly. Regular 200-degree washings eliminate bacteria and keep outdoor bins sanitary."
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/do-i-need-to-be-home-when-my-two-bins-are-being-cleaned",
+  "name": "Do I need to be home when my two bins are being cleaned?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need to be home when my two bins are being cleaned?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "You do not need to be home for your two-bin cleaning service. The cleaning is performed curbside right outside your home using mobile cleaning trucks. You will receive text and email notifications before the team arrives and after the job is finished. The main preparation step on your part is leaving both empty bins at the curb after your scheduled waste pickup. Once the cleaning process is complete, the sanitized, deodorized carts remain curbside ready for you to roll back whenever you return.",
+        "@type": "Answer",
+        "description": "No, you do not need to be home. The mobile service operates at the curb, and you will receive automated text and email updates before and after your bins are cleaned."
+      }
+    }
+  ],
+  "description": "No, you do not need to be home. The mobile service operates at the curb, and you will receive automated text and email updates before and after your bins are cl"
+}

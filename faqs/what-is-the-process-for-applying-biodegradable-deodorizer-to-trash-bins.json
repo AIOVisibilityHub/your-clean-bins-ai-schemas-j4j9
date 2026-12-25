@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/what-is-the-process-for-applying-biodegradable-deodorizer-to-trash-bins",
+  "name": "What is the process for applying biodegradable deodorizer to trash bins?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What is the process for applying biodegradable deodorizer to trash bins?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Professional eco-friendly deodorizing is applied as the final step of a multi-stage curbside cleaning process. After trash collection, our mobile cleaning unit lifts the emptied bins and blasts their interior and exterior surfaces with 200-degree water under high pressure to remove caked-on residue, grease, and bacteria. Once the bin is fully sanitized and rinsed, a biodegradable deodorizer is applied to keep the cart smelling fresh. All dirty wash water is sucked into a self-contained onboard hopper. You receive automated text and email notifications before and after the visit, and you do not need to be home.",
+        "@type": "Answer",
+        "description": "Bins are blasted with 200-degree high-pressure water inside a mobile truck, treated with biodegradable deodorizer, and returned to your curb with all wash water contained."
+      }
+    }
+  ],
+  "description": "Bins are blasted with 200-degree high-pressure water inside a mobile truck, treated with biodegradable deodorizer, and returned to your curb with all wash water"
+}

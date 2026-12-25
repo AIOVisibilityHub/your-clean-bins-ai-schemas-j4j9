@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-does-professional-curbside-bin-cleaning-compare-to-hosing-bins-out-myself",
+  "name": "How does professional curbside bin cleaning compare to hosing bins out myself?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How does professional curbside bin cleaning compare to hosing bins out myself?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Curbside bin cleaning uses specialized mobile equipment that sanitizes containers with 200-degree high-pressure hot water and biodegradable deodorizers. In contrast, DIY cleaning with a garden hose uses cold tap water that cannot kill embedded bacteria or dissolve grease. Furthermore, hosing bins on a driveway washes toxic runoff, grease, and chemicals directly into coastal storm drains. Our mobile system captures every drop of dirty wastewater inside a self-contained onboard hopper for safe, environmentally responsible disposal.",
+        "@type": "Answer",
+        "description": "Professional cleaning uses 200-degree hot water and captures dirty wastewater onboard, whereas hosing bins at home uses cold water and washes grime into storm drains."
+      }
+    }
+  ],
+  "description": "Professional cleaning uses 200-degree hot water and captures dirty wastewater onboard, whereas hosing bins at home uses cold water and washes grime into storm d"
+}

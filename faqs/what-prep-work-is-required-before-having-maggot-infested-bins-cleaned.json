@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/what-prep-work-is-required-before-having-maggot-infested-bins-cleaned",
+  "name": "What prep work is required before having maggot-infested bins cleaned?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What prep work is required before having maggot-infested bins cleaned?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Before our mobile cleaning truck arrives, make sure your bins have been emptied by your regular waste hauler and placed out at the curb. We cannot clean cans that still hold full trash bags or unbagged household waste. If any solid pet waste, loose yard debris, or construction material remains at the bottom, remove it prior to service so our high-pressure wash heads can access the plastic floor and eradicate insect nests effectively. Customers receive text and email alerts before our arrival, so being home is unnecessary.",
+        "@type": "Answer",
+        "description": "Ensure your trash collector has fully emptied the bins and leave them at the curb. Please remove any remaining loose trash or solid debris before we arrive."
+      }
+    }
+  ],
+  "description": "Ensure your trash collector has fully emptied the bins and leave them at the curb. Please remove any remaining loose trash or solid debris before we arrive."
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/can-i-use-household-chemical-sprays-or-mothballs-to-keep-raccoons-out-of-my-garb",
+  "name": "Can I use household chemical sprays or mothballs to keep raccoons out of my garbage cans?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I use household chemical sprays or mothballs to keep raccoons out of my garbage cans?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "DIY attempts to mask rotten odors with scented sprays, ammonia, or mothballs rarely solve the underlying problem and can present chemical risks. Scented household products temporarily cover up bad smells without dissolving the underlying organic grease where odor-causing bacteria thrive. In contrast, commercial curbside cleaning relies on thermal sanitization—using 200-degree high-pressure water—to liquefy fats and kill bacteria, finished with biodegradable deodorizers. This eliminates the food source itself rather than masking it, and keeps harsh chemicals out of your household environment and local waterways.",
+        "@type": "Answer",
+        "description": "Chemicals and repellents only mask smells temporarily without removing the rotten fats. High-pressure, 200-degree water eliminates the underlying grease bacteria feed on."
+      }
+    }
+  ],
+  "description": "Chemicals and repellents only mask smells temporarily without removing the rotten fats. High-pressure, 200-degree water eliminates the underlying grease bacteri"
+}

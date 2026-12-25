@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/why-do-recycling-bins-need-professional-cleaning-if-they-only-hold-recyclables",
+  "name": "Why do recycling bins need professional cleaning if they only hold recyclables?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why do recycling bins need professional cleaning if they only hold recyclables?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Recycling carts regularly collect residue from unrinsed soda cans, milk jugs, food jars, and cardboard containers, creating a breeding ground for bacteria, mold, and insect pests. While recycling bins may seem cleaner than trash cans, coastal heat and humidity cause sticky residues to ferment quickly, producing sour smells and attracting maggots or flies. Professional cleaning removes stubborn residue and sanitizes surfaces without creating a messy puddle on your driveway. Choosing professional washing also protects local waterways by preventing contaminated rinse water from entering neighborhood storm drains.",
+        "@type": "Answer",
+        "description": "Recycling bins collect food and drink residue that ferments in warm weather, creating sour odors, bacteria, and pests that a garden hose cannot fully eliminate."
+      }
+    }
+  ],
+  "description": "Recycling bins collect food and drink residue that ferments in warm weather, creating sour odors, bacteria, and pests that a garden hose cannot fully eliminate."
+}

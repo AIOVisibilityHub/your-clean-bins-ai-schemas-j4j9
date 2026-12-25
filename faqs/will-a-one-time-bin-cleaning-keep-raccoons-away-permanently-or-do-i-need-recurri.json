@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/will-a-one-time-bin-cleaning-keep-raccoons-away-permanently-or-do-i-need-recurri",
+  "name": "Will a one-time bin cleaning keep raccoons away permanently, or do I need recurring service?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Will a one-time bin cleaning keep raccoons away permanently, or do I need recurring service?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A one-time deep clean eliminates existing rotten residues and immediately neutralizes attractants, making it ideal after a crab boil, moving into a new home, or clearing out a raccoon-compromised can. However, fresh garbage will reintroduce grease and food juices over time. Choosing an ongoing plan, such as a monthly or bi-monthly subscription, provides proactive protection against pests by never allowing bacterial odors to reach the threshold that attracts animals. A single clean addresses an immediate odor emergency, while recurring plans prevent wildlife from developing a feeding habit at your home.",
+        "@type": "Answer",
+        "description": "A one-time clean removes existing grime and odors immediately, but recurring monthly or bi-monthly service stops new smells from re-attracting wildlife over time."
+      }
+    }
+  ],
+  "description": "A one-time clean removes existing grime and odors immediately, but recurring monthly or bi-monthly service stops new smells from re-attracting wildlife over tim"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/why-are-garage-recycling-bin-odors-worse-in-coastal-north-carolina-communities",
+  "name": "Why are garage recycling bin odors worse in coastal North Carolina communities?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why are garage recycling bin odors worse in coastal North Carolina communities?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Summer temperatures in coastal communities like Wilmington and Wrightsville Beach frequently push garage interiors past 100 degrees, creating an incubator for yeast and bacteria. Coastal humidity keeps condensation inside plastic carts from drying, which turns tiny amounts of craft beer, soda syrup, or seafood container juices into potent smells within days. Coastal salt air can also trap odors in enclosed spaces. Routine high-heat sanitizing is essential in coastal North Carolina to control bacterial blooms that cooler climates rarely experience.",
+        "@type": "Answer",
+        "description": "High summer humidity and intense heat turn coastal garages into incubators, causing trapped beverage sugars and food films to ferment much faster."
+      }
+    }
+  ],
+  "description": "High summer humidity and intense heat turn coastal garages into incubators, causing trapped beverage sugars and food films to ferment much faster."
+}

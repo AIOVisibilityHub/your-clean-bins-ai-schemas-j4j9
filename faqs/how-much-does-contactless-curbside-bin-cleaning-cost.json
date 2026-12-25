@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-much-does-contactless-curbside-bin-cleaning-cost",
+  "name": "How much does contactless curbside bin cleaning cost?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How much does contactless curbside bin cleaning cost?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Pricing depends on whether you choose a recurring plan (monthly or bi-monthly) or a one-time deep cleaning, as well as the number of carts you need serviced. Recurring visits provide a discounted rate per cleaning compared to standalone single visits. Customers can also include both trash and recycling bins on their plan. For neighborhoods or homeowner associations coordinating service for multiple houses at once, group discounts are available across our service territory.",
+        "@type": "Answer",
+        "description": "Cost depends on whether you select a monthly, bi-monthly, or one-time plan and how many bins you have. Group discounts are also available for neighborhoods."
+      }
+    }
+  ],
+  "description": "Cost depends on whether you select a monthly, bi-monthly, or one-time plan and how many bins you have. Group discounts are also available for neighborhoods."
+}

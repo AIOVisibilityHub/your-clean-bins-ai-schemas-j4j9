@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-do-i-choose-between-monthly-bi-monthly-or-one-time-bin-cleaning",
+  "name": "How do I choose between monthly, bi-monthly, or one-time bin cleaning?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I choose between monthly, bi-monthly, or one-time bin cleaning?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Selecting the right cleaning frequency depends on household size, cooking habits, and personal odor tolerance. A monthly plan is best for larger families, homes with young children in diapers, or households that regularly discard raw food scraps that produce strong odors. Bi-monthly cleaning serves as a balanced option for average households looking to maintain clean cans without continuous visits. A one-time deep clean is ideal as a seasonal refresh, after hosting large gatherings, or before moving in or out of a home. Choosing a recurring plan keeps bins consistently fresh and avoids heavy buildup over time.",
+        "@type": "Answer",
+        "description": "Monthly works best for busy families and heavy food waste, bi-monthly fits average upkeep, and one-time service is ideal for seasonal cleanouts or moving."
+      }
+    }
+  ],
+  "description": "Monthly works best for busy families and heavy food waste, bi-monthly fits average upkeep, and one-time service is ideal for seasonal cleanouts or moving."
+}

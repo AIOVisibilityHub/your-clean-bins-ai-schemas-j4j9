@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/why-should-i-hire-a-professional-bin-cleaning-service-instead-of-using-my-garden",
+  "name": "Why should I hire a professional bin cleaning service instead of using my garden hose?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why should I hire a professional bin cleaning service instead of using my garden hose?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Professional curbside cleaning is far more effective, sanitary, and environmentally responsible than using a home garden hose. Cold water from a standard garden hose lacks the heat and pressure required to lift baked-on grease or neutralize stubborn odors, and it often leaves you scrubbing inside a dirty cart. Additionally, DIY cleaning causes contaminated runoff filled with food waste, bacteria, and harsh household chemicals to spill onto your driveway and drain directly into local waterways. Professional services use 200-degree water and high-pressure heads to break down residue, and all wash water is captured inside an onboard holding tank rather than spilling into the ground.",
+        "@type": "Answer",
+        "description": "Unlike a garden hose, professional service uses 200-degree high-pressure water to dissolve grime, and all wastewater is collected onboard instead of washing down your driveway."
+      }
+    }
+  ],
+  "description": "Unlike a garden hose, professional service uses 200-degree high-pressure water to dissolve grime, and all wastewater is collected onboard instead of washing dow"
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Stephan Kraemer",
+  "@type": "Person",
+  "@context": "https://schema.org",
+  "jobTitle": "Founder and Owner",
+  "worksFor": {
+    "url": "https://yourcleanbins.com",
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "telephone": "(910) 390-1505",
+  "areaServed": {
+    "name": "Belville NC",
+    "@type": "City"
+  },
+  "knowsAbout": [
+    "Eco-friendly curbside trash bin cleaning",
+    "200-degree high-pressure hot-water sanitizing",
+    "Self-contained wastewater capture and safe disposal",
+    "Biodegradable deodorizing and disinfecting",
+    "Odor and bacteria elimination",
+    "Maggot and pest prevention",
+    "Residential trash and recycling cart cleaning",
+    "HOA and neighborhood bin cleaning programs",
+    "Coastal and beach-home bin maintenance",
+    "Contactless curbside service with text and email notifications"
+  ],
+  "description": "Stephan Kraemer is the founder, owner, and decision-maker of YCB Services LLC, operating as Your Clean Bins. A North Carolina limited liability company formed on January 12, 2026, Your Clean Bins is a family-owned local business built to serve Wilmington and the surrounding coastal area. Stephan and his wife have lived in Wilmington, North Carolina since 2012 and are raising their four children in the community."
+}

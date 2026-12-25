@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-does-the-bi-monthly-curbside-cleaning-process-work-on-service-day",
+  "name": "How does the bi-monthly curbside cleaning process work on service day?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How does the bi-monthly curbside cleaning process work on service day?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Your bins are cleaned directly at your curb on your regular garbage and recycling pickup day. After your city or private trash hauler empties the carts, our mobile cleaning unit arrives during normal operating hours (Monday through Friday from 8:00 AM to 4:00 PM, or Saturday from 8:00 AM to 12:00 PM). Specialized lifting arms position the bins over automated 360-degree spray heads that blast away baked-on residue with 200-degree water. Once sanitized and deodorized, the bins are returned to the curb or driveway edge, and we send you a completion notification.",
+        "@type": "Answer",
+        "description": "After your hauler empties your cans on pickup day, our mobile truck lifts, washes, sanitizes, and deodorizes them right at your curb before placing them back cleanly."
+      }
+    }
+  ],
+  "description": "After your hauler empties your cans on pickup day, our mobile truck lifts, washes, sanitizes, and deodorizes them right at your curb before placing them back cl"
+}

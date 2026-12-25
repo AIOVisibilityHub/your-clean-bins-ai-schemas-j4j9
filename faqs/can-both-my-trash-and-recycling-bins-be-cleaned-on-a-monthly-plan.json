@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/can-both-my-trash-and-recycling-bins-be-cleaned-on-a-monthly-plan",
+  "name": "Can both my trash and recycling bins be cleaned on a monthly plan?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can both my trash and recycling bins be cleaned on a monthly plan?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, monthly curbside cleaning handles both standard garbage carts and recycling containers. While recycling bins may not hold raw food scraps, they frequently accumulate soda syrup, beer dregs, dairy residues, and sticky liquids that spill from rinsed bottles and cans. Over time, these residues turn into sticky grime, attract insects like ants and flies, and produce foul smells. Adding your recycling bin to your monthly schedule ensures both home containers remain spotless, sanitized, and pleasant to store in your garage.",
+        "@type": "Answer",
+        "description": "Yes, you can include both garbage and recycling bins on your monthly plan to eliminate sticky residues, odors, and pests across all your household carts."
+      }
+    }
+  ],
+  "description": "Yes, you can include both garbage and recycling bins on your monthly plan to eliminate sticky residues, odors, and pests across all your household carts."
+}

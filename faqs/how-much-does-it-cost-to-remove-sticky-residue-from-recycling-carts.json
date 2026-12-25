@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-much-does-it-cost-to-remove-sticky-residue-from-recycling-carts",
+  "name": "How much does it cost to remove sticky residue from recycling carts?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How much does it cost to remove sticky residue from recycling carts?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Your Clean Bins provides flexible service plans, including one-time deep cleanings, bi-monthly visits, and monthly maintenance plans. Pricing depends on whether you select a recurring schedule or a single cleaning, as well as how many carts you want serviced. Because pricing varies by the frequency and number of bins, customers often find that recurring plans provide a lower per-cleaning cost while preventing syrup, beer, and sauce leaks from hardening into difficult buildup between visits.",
+        "@type": "Answer",
+        "description": "Costs depend on whether you book a one-time deep clean or a monthly or bi-monthly plan, with recurring visits offering lower per-clean rates for single or multiple carts."
+      }
+    }
+  ],
+  "description": "Costs depend on whether you book a one-time deep clean or a monthly or bi-monthly plan, with recurring visits offering lower per-clean rates for single or multi"
+}

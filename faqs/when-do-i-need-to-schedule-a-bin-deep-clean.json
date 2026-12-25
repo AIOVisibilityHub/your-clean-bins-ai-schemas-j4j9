@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/when-do-i-need-to-schedule-a-bin-deep-clean",
+  "name": "When do I need to schedule a bin deep clean?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "When do I need to schedule a bin deep clean?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "You should look into scheduling a professional cleaning as soon as your carts produce foul odors that linger even when empty, attract flies or maggots, or show black mold and mildew inside. Sticky residues at the bottom of the bin that refuse to budge during normal trash dumping are another clear indicator. For coastal beach rentals or homes hosting frequent outdoor gatherings, scheduling service before heavy summer turnover begins prevents guest complaints and pest infestations.",
+        "@type": "Answer",
+        "description": "Schedule a clean when carts smell even after being emptied, attract flies or maggots, collect stuck sludge, or show visible mold and mildew buildup."
+      }
+    }
+  ],
+  "description": "Schedule a clean when carts smell even after being emptied, attract flies or maggots, collect stuck sludge, or show visible mold and mildew buildup."
+}

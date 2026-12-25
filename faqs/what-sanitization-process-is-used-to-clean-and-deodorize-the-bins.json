@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/what-sanitization-process-is-used-to-clean-and-deodorize-the-bins",
+  "name": "What sanitization process is used to clean and deodorize the bins?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What sanitization process is used to clean and deodorize the bins?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "We blast away built-up grime, residue, and bacteria using specialized mobile equipment operating at 200 degrees with high-pressure hot water. After pressure washing, we apply biodegradable deodorizing agents that eliminate stubborn odors without introducing harsh chemicals onto your property. All dirty wastewater, debris, and grease are fully collected inside our truck’s self-contained hopper system. Nothing is dumped onto your grass, driveway, or neighborhood storm drains, preventing runoff and keeping your property clean and compliant with environmental standards.",
+        "@type": "Answer",
+        "description": "We clean bins using 200-degree high-pressure hot water and biodegradable deodorizers, capturing all wastewater in a self-contained hopper so nothing runs into your yard."
+      }
+    }
+  ],
+  "description": "We clean bins using 200-degree high-pressure hot water and biodegradable deodorizers, capturing all wastewater in a self-contained hopper so nothing runs into y"
+}

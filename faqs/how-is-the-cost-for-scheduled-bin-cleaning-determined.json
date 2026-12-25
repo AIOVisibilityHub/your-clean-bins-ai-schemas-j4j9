@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-is-the-cost-for-scheduled-bin-cleaning-determined",
+  "name": "How is the cost for scheduled bin cleaning determined?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How is the cost for scheduled bin cleaning determined?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Service pricing depends primarily on how many bins you have and whether you choose a recurring schedule or a single cleaning. Selecting a routine plan, such as monthly or bi-monthly service, offers a lower per-cleaning cost compared to an individual, one-time deep clean. Additionally, properties cleaning multiple containers—such as separate trash, recycling, or yard debris carts—can combine them on the same service ticket for a streamlined rate. We also provide group service arrangements for neighborhoods and HOAs looking to clean entire communities together.",
+        "@type": "Answer",
+        "description": "Cost depends on the number of bins cleaned and your schedule frequency, with monthly and bi-monthly plans offering lower rates per visit than one-time deep cleanings."
+      }
+    }
+  ],
+  "description": "Cost depends on the number of bins cleaned and your schedule frequency, with monthly and bi-monthly plans offering lower rates per visit than one-time deep clea"
+}

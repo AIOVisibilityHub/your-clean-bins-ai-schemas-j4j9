@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/can-i-just-hose-out-my-bins-myself-instead-of-booking-professional-maintenance",
+  "name": "Can I just hose out my bins myself instead of booking professional maintenance?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I just hose out my bins myself instead of booking professional maintenance?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Cleaning bins yourself with a garden hose only moves dirty water and surface debris around without killing harmful pathogens. Garden hose water lacks the heat needed to break down grease, and runoff carries bacteria directly into your yard, driveway, or coastal storm drains. Professional service uses 200-degree high-pressure water to sanitize surfaces and lift stuck grime. Furthermore, self-contained mobile trucks capture all wastewater in an onboard hopper for proper disposal, preventing local watershed contamination.",
+        "@type": "Answer",
+        "description": "Hosing bins out lacks the 200-degree heat needed to kill bacteria and washes dirty, contaminated runoff directly into driveways and coastal storm drains."
+      }
+    }
+  ],
+  "description": "Hosing bins out lacks the 200-degree heat needed to kill bacteria and washes dirty, contaminated runoff directly into driveways and coastal storm drains."
+}

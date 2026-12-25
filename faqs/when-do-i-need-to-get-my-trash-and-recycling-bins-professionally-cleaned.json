@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/when-do-i-need-to-get-my-trash-and-recycling-bins-professionally-cleaned",
+  "name": "When do I need to get my trash and recycling bins professionally cleaned?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "When do I need to get my trash and recycling bins professionally cleaned?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "You should consider scheduling professional cleaning if you notice persistent odors, visible grime or sticky residues, fruit flies, maggots, or pest activity around your containers. In hot, humid conditions, bacteria multiply rapidly, turning outdoor carts into breeding grounds for germs even after trash is collected. Many homeowners schedule service when moving into a home with neglected bins, after hosting large gatherings, or as part of spring property maintenance to keep their garage and storage areas clean.",
+        "@type": "Answer",
+        "description": "Schedule cleaning when your bins smell foul, show grease and grime buildup, attract flies or rodents, or after moving into a new residence."
+      }
+    }
+  ],
+  "description": "Schedule cleaning when your bins smell foul, show grease and grime buildup, attract flies or rodents, or after moving into a new residence."
+}

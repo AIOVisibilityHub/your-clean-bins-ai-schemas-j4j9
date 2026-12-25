@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-soon-after-regular-trash-pickup-does-the-bin-sanitizing-happen",
+  "name": "How soon after regular trash pickup does the bin sanitizing happen?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How soon after regular trash pickup does the bin sanitizing happen?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Cleanings are scheduled directly around your municipality or private waste hauler collection days. After your garbage truck empties the bin, our mobile cleaning unit visits your curb within regular service hours. Because we operate self-contained vehicles equipped with high-pressure wash bays, customers do not need to wait outside or take time off work. We send automated text and email notifications before arrival and immediately after your bins are sanitized and returned to your curb.",
+        "@type": "Answer",
+        "description": "Service occurs right at the curb on your scheduled collection day after waste is emptied. You receive text updates before and after, with no need to be home."
+      }
+    }
+  ],
+  "description": "Service occurs right at the curb on your scheduled collection day after waste is emptied. You receive text updates before and after, with no need to be home."
+}

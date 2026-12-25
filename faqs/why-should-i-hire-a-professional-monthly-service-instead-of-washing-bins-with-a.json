@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/why-should-i-hire-a-professional-monthly-service-instead-of-washing-bins-with-a",
+  "name": "Why should I hire a professional monthly service instead of washing bins with a garden hose?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why should I hire a professional monthly service instead of washing bins with a garden hose?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Cleaning a trash bin yourself with a garden hose typically spreads contaminated wastewater, grease, and bacteria onto your driveway, yard, or storm drains. In addition, cold tap water and common household detergents cannot match the sanitizing power of 200-degree high-pressure water. Professional monthly cleaning eliminates the chore and avoids health risks from aerosolized bacteria. Crucially, self-contained mobile cleaning equipment captures 100% of the filthy wastewater inside an onboard hopper, safely hauling it away for proper disposal to protect the local environment from contaminated runoff.",
+        "@type": "Answer",
+        "description": "A garden hose uses cold water and washes contaminated run-off into your yard or storm drain, while professional trucks use 200-degree water and capture all dirty wastewater."
+      }
+    }
+  ],
+  "description": "A garden hose uses cold water and washes contaminated run-off into your yard or storm drain, while professional trucks use 200-degree water and capture all dirt"
+}

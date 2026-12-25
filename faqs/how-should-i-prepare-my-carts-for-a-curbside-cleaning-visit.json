@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-should-i-prepare-my-carts-for-a-curbside-cleaning-visit",
+  "name": "How should I prepare my carts for a curbside cleaning visit?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How should I prepare my carts for a curbside cleaning visit?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Before your appointment, make sure your trash and recycling carts are completely emptied by your municipal waste hauler and left at the curb. If loose bags or bulk debris remain inside, the cleaning heads cannot reach the plastic surfaces effectively. You do not need to provide a water hookup, hose, or power source, as the specialized mobile cleaning truck carries its own heated water supply and equipment. Keeping your bins easily accessible ensures a quick, seamless wash.",
+        "@type": "Answer",
+        "description": "Ensure your carts are completely empty after trash collection and leave them at the curb. No water hookup or electrical supply from your home is needed."
+      }
+    }
+  ],
+  "description": "Ensure your carts are completely empty after trash collection and leave them at the curb. No water hookup or electrical supply from your home is needed."
+}

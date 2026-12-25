@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/can-i-clean-garage-stored-trash-bins-myself-or-should-i-hire-a-professional-curb",
+  "name": "Can I clean garage-stored trash bins myself, or should I hire a professional curbside service?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I clean garage-stored trash bins myself, or should I hire a professional curbside service?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A professional mobile cleaning service uses self-contained pressure systems that wash bins with 200-degree water right at your curb. In contrast, hosing out cans in your garage or driveway uses cold tap water, which spreads greasy sludge around, creates foul-smelling puddles, and allows dirty runoff to enter neighborhood storm drains. A dedicated service like Your Clean Bins captures 100% of the gray wastewater in an onboard collection hopper, leaving zero mess on your property while applying biodegradable deodorizers to keep garage storage fresh.",
+        "@type": "Answer",
+        "description": "Hosing bins yourself uses cold water that spreads bacteria and leaves dirty runoff on your driveway. Professional curbside washing uses 200-degree water and captures all wastewater safely."
+      }
+    }
+  ],
+  "description": "Hosing bins yourself uses cold water that spreads bacteria and leaves dirty runoff on your driveway. Professional curbside washing uses 200-degree water and cap"
+}

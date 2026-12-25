@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-often-should-a-recycling-cart-kept-in-the-garage-be-professionally-cleaned-a",
+  "name": "How often should a recycling cart kept in the garage be professionally cleaned and deodorized?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How often should a recycling cart kept in the garage be professionally cleaned and deodorized?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "To keep a garage smelling fresh, clean your recycling cart monthly or bi-monthly depending on your household habits and the season. Coastal North Carolina heat and humidity accelerate bacterial growth inside warm garages, making monthly service ideal during summer months for households that recycle heavily. Homes that generate less food packaging or rinse every container thoroughly can often maintain odor-free conditions with a bi-monthly plan. A one-time deep cleaning is also effective if a spilled container causes an immediate, severe odor spike.",
+        "@type": "Answer",
+        "description": "Most garage-stored carts need monthly cleaning during hot summer months, while bi-monthly visits work well for lower-volume households or cooler seasons."
+      }
+    }
+  ],
+  "description": "Most garage-stored carts need monthly cleaning during hot summer months, while bi-monthly visits work well for lower-volume households or cooler seasons."
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/what-factors-affect-the-cost-of-hot-water-trash-bin-sanitizing",
+  "name": "What factors affect the cost of hot-water trash bin sanitizing?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What factors affect the cost of hot-water trash bin sanitizing?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Pricing depends primarily on whether you choose an ongoing maintenance plan or a single visit, as well as the number of bins you need cleaned. One-time deep cleanings cost more per visit because heavily neglected carts require extra wash cycles to dissolve built-up sludge. Selecting a monthly or bi-monthly recurring plan lowers your cost per clean and prevents persistent buildup and odor. Adding multiple garbage or recycling carts to the same scheduled visit also provides better overall value than booking separate one-off appointments.",
+        "@type": "Answer",
+        "description": "Pricing varies based on your service frequency—such as monthly, bi-monthly, or one-time visits—and how many garbage or recycling carts you have cleaned."
+      }
+    }
+  ],
+  "description": "Pricing varies based on your service frequency—such as monthly, bi-monthly, or one-time visits—and how many garbage or recycling carts you have cleaned."
+}

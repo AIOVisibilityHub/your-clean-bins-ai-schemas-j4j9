@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/do-i-need-to-be-home-when-my-bins-are-sanitized",
+  "name": "Do I need to be home when my bins are sanitized?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need to be home when my bins are sanitized?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "You do not need to be home for your bin cleaning service. To prepare, simply ensure your garbage and recycling carts are empty and placed at the curb on your scheduled service day. We send automated text and email notifications before our arrival and after the cleaning is finished. As long as our mobile unit can safely access your empty bins at the street, our technician will sanitize them with hot water, apply biodegradable deodorizers, and return them neatly to your curb line.",
+        "@type": "Answer",
+        "description": "No, you do not need to be home. Simply leave your empty carts at the curb, and we handle the cleaning and send automated notifications when finished."
+      }
+    }
+  ],
+  "description": "No, you do not need to be home. Simply leave your empty carts at the curb, and we handle the cleaning and send automated notifications when finished."
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/when-is-it-time-to-schedule-a-professional-bin-cleaning-for-an-indoor-garage-car",
+  "name": "When is it time to schedule a professional bin cleaning for an indoor garage cart?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "When is it time to schedule a professional bin cleaning for an indoor garage cart?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "If you notice a sour, foul smell immediately upon entering your garage, or if flies, gnats, and maggots appear around your cart lids, standard bagging is no longer containing the grime. Another clear sign is sticky residue or dark grime coating the interior bottom and corners of the bin. When odors begin penetrating the doorway between your garage and laundry room or kitchen, scheduling a professional sanitization visit is necessary to break down the embedded oils.",
+        "@type": "Answer",
+        "description": "Schedule service when smells linger in your garage, pests or flies appear, dark grime lines the bin floor, or odors begin drifting through the door into your home."
+      }
+    }
+  ],
+  "description": "Schedule service when smells linger in your garage, pests or flies appear, dark grime lines the bin floor, or odors begin drifting through the door into your ho"
+}

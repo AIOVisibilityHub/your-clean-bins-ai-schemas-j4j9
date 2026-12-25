@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/why-do-raccoons-and-pests-keep-coming-to-my-trash-bins-even-when-bags-are-tied",
+  "name": "Why do raccoons and pests keep coming to my trash bins even when bags are tied?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why do raccoons and pests keep coming to my trash bins even when bags are tied?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Raccoons, opossums, rodents, and insects are drawn directly to the smell of decomposing organic matter and grease stuck to the plastic interior of your cans. Even when trash bags are tied tightly, food juices and oils leak through microscopic tears and settle in the bottom corners. Hosing cans down with cold water usually spreads these greasy films around without removing the odor molecules. Professional cleaning breaks down those bonded residues using 200-degree high-pressure water and biodegradable deodorizers, removing the chemical scent markers wildlife follow right to your curb or garage.",
+        "@type": "Answer",
+        "description": "Pests follow food juices and grease that leak through tied bags and stick to the plastic. Hot water cleaning breaks down these residues and removes the scent markers."
+      }
+    }
+  ],
+  "description": "Pests follow food juices and grease that leak through tied bags and stick to the plastic. Hot water cleaning breaks down these residues and removes the scent ma"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/where-is-curbside-bin-cleaning-available-in-the-wilmington-area",
+  "name": "Where is curbside bin cleaning available in the Wilmington area?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Where is curbside bin cleaning available in the Wilmington area?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Your Clean Bins provides mobile curbside cleaning throughout the Cape Fear region, including Wilmington, Leland, Belville, Navassa, and Wrightsville Beach. Because service is routed according to local municipal and private waste collection schedules, exact service days align with when trash haulers run in your specific neighborhood. If you live in an outlying community across New Hanover, Brunswick, or Pender County, service availability depends on local route density and collection schedules.",
+        "@type": "Answer",
+        "description": "Service is available in Wilmington, Leland, Belville, Navassa, Wrightsville Beach, and surrounding Cape Fear communities based on local collection schedules."
+      }
+    }
+  ],
+  "description": "Service is available in Wilmington, Leland, Belville, Navassa, Wrightsville Beach, and surrounding Cape Fear communities based on local collection schedules."
+}

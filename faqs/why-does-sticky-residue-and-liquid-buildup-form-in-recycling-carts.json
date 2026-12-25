@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/why-does-sticky-residue-and-liquid-buildup-form-in-recycling-carts",
+  "name": "Why does sticky residue and liquid buildup form in recycling carts?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why does sticky residue and liquid buildup form in recycling carts?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Recycling bins accumulate sticky sludge from unrinsed beverage containers, food jars, leaky condiment bottles, and broken containers. Even small amounts of remaining soda, syrup, beer, or cooking sauces leak to the bottom of the cart. Once inside, heat and sun cause the liquids to evaporate into a thick, glued-on film that traps dust, paper fibers, and bacteria. Because standard household recycling is tossed loose into the cart without plastic trash bags, drips land directly on the bare plastic surface rather than inside a liner, rapidly building up stubborn grime.",
+        "@type": "Answer",
+        "description": "Sticky residue forms when unrinsed bottles, cans, and jars leak liquids directly into the bare cart, which then dry into a thick, sugary film under outdoor heat."
+      }
+    }
+  ],
+  "description": "Sticky residue forms when unrinsed bottles, cans, and jars leak liquids directly into the bare cart, which then dry into a thick, sugary film under outdoor heat"
+}

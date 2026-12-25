@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/do-i-need-to-be-home-when-my-bi-monthly-bin-cleaning-occurs",
+  "name": "Do I need to be home when my bi-monthly bin cleaning occurs?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need to be home when my bi-monthly bin cleaning occurs?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "No, you do not need to be home when your bins are serviced. Our entire cleaning operation takes place at the curb where your cans are normally left for collection. We handle the positioning, washing, sanitizing, and return of the carts without requiring access to your private yard or home utilities. Automated notifications alert you when your service is upcoming and again once your cans are clean and deodorized, giving you complete visibility without disrupting your workday or weekend plans.",
+        "@type": "Answer",
+        "description": "No. As long as your empty bins are accessible at the curb on your scheduled service day, our technicians can perform the entire cleaning without you being present."
+      }
+    }
+  ],
+  "description": "No. As long as your empty bins are accessible at the curb on your scheduled service day, our technicians can perform the entire cleaning without you being prese"
+}

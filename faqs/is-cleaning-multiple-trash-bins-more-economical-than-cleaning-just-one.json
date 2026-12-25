@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/is-cleaning-multiple-trash-bins-more-economical-than-cleaning-just-one",
+  "name": "Is cleaning multiple trash bins more economical than cleaning just one?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is cleaning multiple trash bins more economical than cleaning just one?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Pricing for multiple carts is structured to be more cost-effective per container than scheduling separate single-bin cleanings. While adding additional bins increases the overall service price, the cost per cart decreases when serviced together on the same stop. Recurring plans like monthly or bi-monthly services also carry lower per-cleaning rates than one-time visits. You can request a clear quote based on the exact number of trash and recycling cans your household uses.",
+        "@type": "Answer",
+        "description": "Yes, adding multiple bins to the same visit reduces the cleaning cost per cart compared to servicing individual cans separately."
+      }
+    }
+  ],
+  "description": "Yes, adding multiple bins to the same visit reduces the cleaning cost per cart compared to servicing individual cans separately."
+}

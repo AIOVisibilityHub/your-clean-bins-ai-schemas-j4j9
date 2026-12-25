@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/what-is-curbside-residential-trash-bin-cleaning-and-how-does-it-work",
+  "name": "What is curbside residential trash bin cleaning and how does it work?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What is curbside residential trash bin cleaning and how does it work?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Curbside trash bin cleaning is a professional mobile service that sanitizes, deodorizes, and cleans outdoor garbage and recycling carts directly at your street curb. Instead of scrubbing cans with a garden hose, a specialized wash truck lifts the bins and blasts the interior and exterior with 200-degree high-pressure hot water combined with biodegradable deodorizers. This treatment strips away stuck-on debris, grease, and unpleasant odors while containing all runoff. A key practical detail is wastewater containment: all dirty water is captured in a self-contained onboard hopper and transported away for responsible disposal, preventing contaminants from flowing into your yard, driveway, or neighborhood storm drains.",
+        "@type": "Answer",
+        "description": "Curbside trash bin cleaning uses a specialized mobile truck to wash, sanitize, and deodorize garbage carts with 200-degree high-pressure hot water right at your curb."
+      }
+    }
+  ],
+  "description": "Curbside trash bin cleaning uses a specialized mobile truck to wash, sanitize, and deodorize garbage carts with 200-degree high-pressure hot water right at your"
+}

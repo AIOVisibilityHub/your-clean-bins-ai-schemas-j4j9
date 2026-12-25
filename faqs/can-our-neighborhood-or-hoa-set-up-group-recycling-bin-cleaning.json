@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/can-our-neighborhood-or-hoa-set-up-group-recycling-bin-cleaning",
+  "name": "Can our neighborhood or HOA set up group recycling bin cleaning?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can our neighborhood or HOA set up group recycling bin cleaning?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, group service plans are available for entire streets, residential subdivisions, and homeowners associations throughout the Wilmington and Cape Fear region. Group scheduling helps communities eliminate foul odors from alleyways and common areas while keeping shared spaces presentable. Booking as a neighborhood allows service routes to be consolidated efficiently on local trash collection days, which often unlocks discounted pricing for participating properties. Neighborhood coordinators or HOA boards can set up recurring seasonal visits or regular service days tailored to community collection schedules.",
+        "@type": "Answer",
+        "description": "Yes, group plans are available for neighborhoods and HOAs, allowing communities to coordinate shared cleaning days and maintain sanitary, odor-free common areas."
+      }
+    }
+  ],
+  "description": "Yes, group plans are available for neighborhoods and HOAs, allowing communities to coordinate shared cleaning days and maintain sanitary, odor-free common areas"
+}

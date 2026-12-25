@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-does-the-cost-of-a-bi-monthly-plan-compare-to-a-one-time-cleaning",
+  "name": "How does the cost of a bi-monthly plan compare to a one-time cleaning?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How does the cost of a bi-monthly plan compare to a one-time cleaning?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A bi-monthly curbside cleaning plan is generally priced as a recurring subscription with lower per-visit rates than a one-time deep clean. Single-visit cleanings require more intensive labor, fuel, and water to remove months or years of accumulated grime, making them cost more per appointment. Bi-monthly plans spread maintenance across six scheduled visits annually, preventing heavy sludge buildup and keeping costs predictable. Pricing is typically determined by the number of carts cleaned per visit (such as one trash bin versus a trash and recycling pair).",
+        "@type": "Answer",
+        "description": "Bi-monthly plans cost less per visit than one-time deep cleanings because regular maintenance prevents severe grime, keeping service quick and rates predictable."
+      }
+    }
+  ],
+  "description": "Bi-monthly plans cost less per visit than one-time deep cleanings because regular maintenance prevents severe grime, keeping service quick and rates predictable"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/what-happens-to-the-dirty-wash-water-during-coastal-bin-cleaning-in-the-wilmingt",
+  "name": "What happens to the dirty wash water during coastal bin cleaning in the Wilmington area?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What happens to the dirty wash water during coastal bin cleaning in the Wilmington area?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Your Clean Bins operates a fully self-contained cleaning system that collects every drop of dirty wash water in an onboard holding hopper. Protecting fragile coastal waterways and beaches around the Cape Fear region is critical. Instead of allowing greasy residue, food waste, and chemical residue to enter community storm drains, all wastewater is collected and transported away for safe, environmentally responsible disposal in compliance with local environmental standards.",
+        "@type": "Answer",
+        "description": "All dirty wastewater is collected in a self-contained onboard hopper and hauled away for safe disposal, keeping runoff out of local storm drains and coastal waters."
+      }
+    }
+  ],
+  "description": "All dirty wastewater is collected in a self-contained onboard hopper and hauled away for safe disposal, keeping runoff out of local storm drains and coastal wat"
+}

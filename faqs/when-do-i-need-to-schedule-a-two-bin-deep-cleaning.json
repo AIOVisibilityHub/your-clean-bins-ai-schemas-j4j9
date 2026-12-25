@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/when-do-i-need-to-schedule-a-two-bin-deep-cleaning",
+  "name": "When do I need to schedule a two-bin deep cleaning?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "When do I need to schedule a two-bin deep cleaning?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "You need professional two-bin cleaning when you notice persistent foul odors, insect infestations, maggot activity, or visible grime sticking to the bottom of either cart. If closing the lid no longer contains sour smells, grease and bacteria have likely bonded to the plastic pores. Immediate service is especially helpful after holidays, seasonal deep cleans, or seafood boils where organic waste accelerates decay. Regular cleanings reset both containers so you can store them inside a garage or alongside your home without attracting pests.",
+        "@type": "Answer",
+        "description": "Schedule service when your bins develop persistent odors, sticky interior sludge, flies, or maggots, or when you need a sanitary reset before storing carts in an enclosed garage."
+      }
+    }
+  ],
+  "description": "Schedule service when your bins develop persistent odors, sticky interior sludge, flies, or maggots, or when you need a sanitary reset before storing carts in a"
+}

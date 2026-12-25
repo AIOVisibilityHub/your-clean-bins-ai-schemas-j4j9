@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-does-pricing-work-for-a-monthly-trash-bin-cleaning-subscription",
+  "name": "How does pricing work for a monthly trash bin cleaning subscription?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How does pricing work for a monthly trash bin cleaning subscription?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Monthly pricing varies based on how many garbage and recycling carts you enroll in the plan. Enrolling multiple bins on a regular monthly recurring route typically yields a lower price per bin compared to booking one-time deep cleanings or servicing a single cart. Monthly plans also spread maintenance costs evenly throughout the year, ensuring your cans never build up heavy, baked-on grime that requires extra labor. You can also enroll both your garbage and recycling containers together for comprehensive, continuous sanitation.",
+        "@type": "Answer",
+        "description": "Pricing is structured as a regular recurring rate based on the number of carts cleaned each month, offering a lower per-wash rate than one-time cleanings."
+      }
+    }
+  ],
+  "description": "Pricing is structured as a regular recurring rate based on the number of carts cleaned each month, offering a lower per-wash rate than one-time cleanings."
+}

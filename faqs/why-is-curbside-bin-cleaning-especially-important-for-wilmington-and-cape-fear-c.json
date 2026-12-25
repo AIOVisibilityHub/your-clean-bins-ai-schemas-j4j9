@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/why-is-curbside-bin-cleaning-especially-important-for-wilmington-and-cape-fear-c",
+  "name": "Why is curbside bin cleaning especially important for Wilmington and Cape Fear coastal properties?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why is curbside bin cleaning especially important for Wilmington and Cape Fear coastal properties?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Trash bin cleaning is especially valuable in coastal North Carolina communities like Wilmington, Wrightsville Beach, and Leland because sustained coastal heat and humidity dramatically speed up food decomposition. High summer temperatures cause seafood scraps, household waste, and pet debris to bake inside plastic carts, creating severe odors and drawing coastal pests, gnats, and flies. Additionally, coastal areas face strict environmental concerns regarding stormwater runoff into sensitive local waterways and sounds. Curbside cleaning with full onboard wastewater containment ensures your carts stay sanitary while protecting local storm drains from polluted runoff.",
+        "@type": "Answer",
+        "description": "Coastal heat accelerates odor and pest problems from decomposing waste, while self-contained wash systems prevent polluted runoff from entering sensitive local waterways."
+      }
+    }
+  ],
+  "description": "Coastal heat accelerates odor and pest problems from decomposing waste, while self-contained wash systems prevent polluted runoff from entering sensitive local"
+}

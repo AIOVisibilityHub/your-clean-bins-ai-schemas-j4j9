@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-do-i-choose-the-right-eco-friendly-bin-deodorizing-service",
+  "name": "How do I choose the right eco-friendly bin deodorizing service?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I choose the right eco-friendly bin deodorizing service?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "When evaluating bin cleaning services, verify whether they use genuine high-heat wash equipment and self-contained wastewater reclamation systems. Some services merely pressure-wash bins over your grass using standard cold water and cover the smell with perfumed sprays, washing contaminated runoff into your lawn or street. A proper eco-friendly service uses 200-degree water to sanitize surfaces, applies non-toxic biodegradable deodorizers, and captures 100% of the wastewater onboard. Confirm that the company is local, provides automated service notifications, and offers flexible schedules without locking you into rigid contracts.",
+        "@type": "Answer",
+        "description": "Look for a service using 200-degree hot water, plant-based deodorizers, and self-contained wastewater capture so dirty wash water never runs onto your property or into storm drains."
+      }
+    }
+  ],
+  "description": "Look for a service using 200-degree hot water, plant-based deodorizers, and self-contained wastewater capture so dirty wash water never runs onto your property"
+}

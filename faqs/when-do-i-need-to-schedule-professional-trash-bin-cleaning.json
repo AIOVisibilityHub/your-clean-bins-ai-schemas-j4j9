@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/when-do-i-need-to-schedule-professional-trash-bin-cleaning",
+  "name": "When do I need to schedule professional trash bin cleaning?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "When do I need to schedule professional trash bin cleaning?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "You should arrange for a professional deep clean whenever your carts develop lingering foul odors, attract flies, maggots, or rodents, or show visible grime and sticky sludge lining the bottom. In coastal and warm climates, heat and humidity accelerate bacterial growth and decomposition, making garbage odors noticeably worse within days. If you notice a persistent smell even when your cans are completely empty, standard surface rinsing will not solve the issue. High-heat 200-degree washing is necessary to dissolve the stubborn organic film causing the odor and sanitize the cart surfaces completely.",
+        "@type": "Answer",
+        "description": "Schedule service when your bins smell bad even after being emptied, show sticky sludge at the bottom, or start attracting pests like flies and rodents."
+      }
+    }
+  ],
+  "description": "Schedule service when your bins smell bad even after being emptied, show sticky sludge at the bottom, or start attracting pests like flies and rodents."
+}

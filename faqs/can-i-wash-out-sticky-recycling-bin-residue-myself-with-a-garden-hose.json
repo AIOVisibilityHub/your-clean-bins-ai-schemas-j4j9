@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/can-i-wash-out-sticky-recycling-bin-residue-myself-with-a-garden-hose",
+  "name": "Can I wash out sticky recycling bin residue myself with a garden hose?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I wash out sticky recycling bin residue myself with a garden hose?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Hosing out sticky recycling carts in your driveway often creates more hassle than it solves. Cold tap water cannot easily break down hardened sugars or oils, leaving behind a gummy film and persistent odors. More importantly, rinsing carts on pavement washes contaminated runoff, bacteria, and residue straight down neighborhood storm drains, which lead directly into coastal waterways. Professional curbside cleaning avoids this tradeoff by using 200-degree water to sanitize the container while capturing every drop of dirty wastewater on board our service vehicle for proper disposal.",
+        "@type": "Answer",
+        "description": "A garden hose uses cold water that smears sticky syrup instead of lifting it, and it washes dirty runoff into street drains rather than capturing the waste safely."
+      }
+    }
+  ],
+  "description": "A garden hose uses cold water that smears sticky syrup instead of lifting it, and it washes dirty runoff into street drains rather than capturing the waste safe"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-does-professional-bin-disinfection-compare-to-rinsing-bins-out-with-a-garden",
+  "name": "How does professional bin disinfection compare to rinsing bins out with a garden hose?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How does professional bin disinfection compare to rinsing bins out with a garden hose?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Garden hose rinsing lacks the heat and pressure required to kill bacteria and instead creates an environmental hazard. Cold tap water merely loosens surface grime while splashing contaminated runoff across your driveway, lawn, and into local storm drains. Professional disinfection uses 200-degree high-pressure hot water combined with biodegradable sanitizing products to break down organic buildup and neutralize germs on contact. Furthermore, mobile cleaning trucks capture all contaminated wastewater in a self-contained hopper, preventing toxic runoff from polluting coastal waterways.",
+        "@type": "Answer",
+        "description": "Cold hose water cannot kill resilient bacteria and spreads contaminated runoff into your yard. Professional service uses 200-degree hot water and self-contains all dirty wastewater."
+      }
+    }
+  ],
+  "description": "Cold hose water cannot kill resilient bacteria and spreads contaminated runoff into your yard. Professional service uses 200-degree hot water and self-contains"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/where-does-the-dirty-wastewater-go-after-my-bins-are-cleaned",
+  "name": "Where does the dirty wastewater go after my bins are cleaned?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Where does the dirty wastewater go after my bins are cleaned?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Curbside bin cleaning uses a self-contained recovery system designed to safeguard local waterways and storm sewer systems. When you hose out a bin on your driveway, dirty rinse water containing bacteria, chemicals, and decomposing residue flows directly into neighborhood storm drains, which discharge straight into local creeks, rivers, and coastal sounds. Professional mobile units wash the bin within an enclosed hopper that traps all greywater. The collected wastewater is hauled away and disposed of through approved disposal facilities, keeping coastal runoffs clean and chemical-free.",
+        "@type": "Answer",
+        "description": "All wastewater is captured inside a self-contained mobile hopper on the truck and hauled away for safe disposal, keeping runoff out of storm drains."
+      }
+    }
+  ],
+  "description": "All wastewater is captured inside a self-contained mobile hopper on the truck and hauled away for safe disposal, keeping runoff out of storm drains."
+}

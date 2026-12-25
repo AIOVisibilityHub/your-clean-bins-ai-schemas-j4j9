@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-do-i-choose-between-monthly-bi-monthly-and-one-time-cleaning-for-multiple-bi",
+  "name": "How do I choose between monthly, bi-monthly, and one-time cleaning for multiple bins?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I choose between monthly, bi-monthly, and one-time cleaning for multiple bins?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Choosing between monthly, bi-monthly, and one-time service depends primarily on household size, how quickly your bins develop odors, and local weather. Coastal heat and humidity can speed up bacterial growth and food waste decomposition, making monthly service a practical choice for large families or households discarding frequent food scraps. Bi-monthly service works well for smaller households with moderate waste. A one-time deep clean is ideal for move-ins, seasonal cleanouts, or after major events, though recurring plans provide consistent protection against built-up grime and insect attraction.",
+        "@type": "Answer",
+        "description": "Select monthly visits for heavy household waste and hot coastal weather, bi-monthly for lighter usage, or a one-time clean for seasonal refreshes."
+      }
+    }
+  ],
+  "description": "Select monthly visits for heavy household waste and hot coastal weather, bi-monthly for lighter usage, or a one-time clean for seasonal refreshes."
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-does-professional-curbside-cleaning-compare-to-hosing-bins-out-myself",
+  "name": "How does professional curbside cleaning compare to hosing bins out myself?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How does professional curbside cleaning compare to hosing bins out myself?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Hosing bins out at home relies on cold water from a standard garden hose, which softens surface dirt but fails to kill harmful bacteria or remove oily residue. Doing it yourself also washes foul wastewater, food waste, and chemical residue directly onto your driveway, yard, or local storm drains. Professional curbside cleaning uses 200-degree water under extreme pressure to sanitize carts while capturing all contaminated water in a self-contained unit. You avoid personal contact with dirty water, eliminate lingering smells, and protect local waterways from untreated domestic runoff.",
+        "@type": "Answer",
+        "description": "Garden hoses use cold water that spreads grime and flushes dirty wastewater into storm drains. We use 200-degree high-pressure water and capture all dirty runoff on our truck."
+      }
+    }
+  ],
+  "description": "Garden hoses use cold water that spreads grime and flushes dirty wastewater into storm drains. We use 200-degree high-pressure water and capture all dirty runof"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/can-i-get-both-my-trash-and-recycling-carts-cleaned-at-the-same-time",
+  "name": "Can I get both my trash and recycling carts cleaned at the same time?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I get both my trash and recycling carts cleaned at the same time?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, you can have multiple trash and recycling carts serviced on the same visit. Your Clean Bins offers multi-bin plans tailored for homes that generate extra waste or maintain separate recycling containers. When signing up, you simply indicate how many garbage or recycling cans you want cleaned. All designated bins are washed sequentially at your curb on your scheduled service day using self-contained mobile washing equipment. Including every household bin under one plan ensures that bacteria and lingering odors do not migrate from an untreated cart back into a freshly cleaned one.",
+        "@type": "Answer",
+        "description": "Yes, Your Clean Bins can wash multiple trash and recycling carts together at your curb on the same scheduled visit."
+      }
+    }
+  ],
+  "description": "Yes, Your Clean Bins can wash multiple trash and recycling carts together at your curb on the same scheduled visit."
+}

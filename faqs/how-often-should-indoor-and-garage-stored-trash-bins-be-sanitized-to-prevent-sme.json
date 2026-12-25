@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-often-should-indoor-and-garage-stored-trash-bins-be-sanitized-to-prevent-sme",
+  "name": "How often should indoor and garage-stored trash bins be sanitized to prevent smells?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How often should indoor and garage-stored trash bins be sanitized to prevent smells?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "For bins parked inside attached garages, a monthly cleaning schedule is ideal to prevent foul smells from penetrating your home. If your household produces heavy food scraps, pet waste, or disposable diapers, bi-monthly visits might leave noticeable odor buildup during warmer months. Homes with light trash generation or bins that primarily hold dry, bagged packaging may only require every-other-month maintenance or a quarterly deep clean. During the hot coastal summer, keeping up a monthly rhythm prevents odors from seeping through garage drywall and access doors.",
+        "@type": "Answer",
+        "description": "Monthly cleanings provide consistent odor control for garage-stored bins, though households with pets, babies, or frequent seafood scraps benefit most from regular monthly visits."
+      }
+    }
+  ],
+  "description": "Monthly cleanings provide consistent odor control for garage-stored bins, though households with pets, babies, or frequent seafood scraps benefit most from regu"
+}

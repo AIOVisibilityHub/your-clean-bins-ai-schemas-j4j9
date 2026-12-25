@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/do-i-need-to-be-home-when-my-bins-are-cleaned-curbside",
+  "name": "Do I need to be home when my bins are cleaned curbside?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need to be home when my bins are cleaned curbside?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "No, you do not need to be home for your scheduled service. The mobile cleaning unit comes directly to your curb during standard operating hours, Monday through Friday from 8:00 AM to 4:00 PM or Saturday from 8:00 AM to 12:00 PM. You simply leave your empty bins out at the curb after your regular trash collection. To keep you informed, automated text and email notifications are sent before the truck arrives and once your bins have been cleaned, sanitized, and deodorized.",
+        "@type": "Answer",
+        "description": "No, you do not need to be home. Simply leave your empty carts at the curb, and you will receive text and email alerts before and after service."
+      }
+    }
+  ],
+  "description": "No, you do not need to be home. Simply leave your empty carts at the curb, and you will receive text and email alerts before and after service."
+}

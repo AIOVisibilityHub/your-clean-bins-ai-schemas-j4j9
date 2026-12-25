@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/are-the-treatments-used-for-larvae-and-fly-removal-safe-for-pets-and-lawns",
+  "name": "Are the treatments used for larvae and fly removal safe for pets and lawns?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Are the treatments used for larvae and fly removal safe for pets and lawns?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Our cleaning technicians use natural, biodegradable deodorizing products alongside 200-degree high-pressure water, avoiding toxic chemicals or harsh insecticides. The extreme water temperature alone is lethal to fly larvae and bacteria on contact, eliminating the need for poisons that could leave dangerous residues near children, pets, or outdoor living spaces. Furthermore, because all wash water is contained and held within our self-contained truck hopper, no harsh chemical runoff or sanitizing byproduct is released onto your property.",
+        "@type": "Answer",
+        "description": "Yes. We rely on 200-degree water and biodegradable deodorizers rather than harsh pesticides, and our truck captures all runoff to protect your yard and pets."
+      }
+    }
+  ],
+  "description": "Yes. We rely on 200-degree water and biodegradable deodorizers rather than harsh pesticides, and our truck captures all runoff to protect your yard and pets."
+}

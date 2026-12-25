@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-often-should-i-clean-my-trash-cans-to-permanently-prevent-pest-issues",
+  "name": "How often should I clean my trash cans to permanently prevent pest issues?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How often should I clean my trash cans to permanently prevent pest issues?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Most coastal and warm-weather households find that monthly cleanings are necessary to keep pest-attracting smells away, especially during warmer months. In areas like Wilmington and surrounding beach towns, high heat accelerates food decay, quickly regenerating odors from seafood, meats, and household scraps. If your bins are stored inside a closed garage or close to outdoor living spaces, monthly maintenance prevents scent buildup from starting. For households that compost food scraps or generate low organic waste, a bi-monthly schedule or occasional one-time deep cleaning after seafood boils may be sufficient.",
+        "@type": "Answer",
+        "description": "Monthly cleaning works best for warm coastal climates to stop odors before pests arrive. Lower-waste homes may opt for bi-monthly service or seasonal deep cleans."
+      }
+    }
+  ],
+  "description": "Monthly cleaning works best for warm coastal climates to stop odors before pests arrive. Lower-waste homes may opt for bi-monthly service or seasonal deep clean"
+}

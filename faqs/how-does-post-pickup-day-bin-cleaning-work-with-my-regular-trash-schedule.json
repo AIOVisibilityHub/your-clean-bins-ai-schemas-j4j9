@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-does-post-pickup-day-bin-cleaning-work-with-my-regular-trash-schedule",
+  "name": "How does post-pickup-day bin cleaning work with my regular trash schedule?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How does post-pickup-day bin cleaning work with my regular trash schedule?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Post-pickup-day bin cleaning is scheduled right after your local waste management service empties your trash and recycling containers. Because our mobile cleaning units sanitize bins while they are completely empty, our visits align with your regular collection calendar. You simply leave your emptied carts at the curb after your normal trash collection day, and we arrive to clean them before you roll them back up to your house. This ensures we are not washing bins that still contain household waste, allowing our high-pressure systems to clean the entire interior surface thoroughly.",
+        "@type": "Answer",
+        "description": "We schedule service immediately following your normal trash collection so your carts are completely empty when our mobile cleaning truck arrives at your curb."
+      }
+    }
+  ],
+  "description": "We schedule service immediately following your normal trash collection so your carts are completely empty when our mobile cleaning truck arrives at your curb."
+}

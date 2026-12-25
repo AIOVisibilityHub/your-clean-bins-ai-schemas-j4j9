@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/are-group-or-hoa-discounts-available-for-monthly-trash-bin-cleaning-in-the-cape",
+  "name": "Are group or HOA discounts available for monthly trash bin cleaning in the Cape Fear region?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Are group or HOA discounts available for monthly trash bin cleaning in the Cape Fear region?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Neighborhoods and HOAs across Wilmington, Leland, Belville, and nearby areas can coordinate group cleaning programs where multiple homes are serviced on the same scheduled collection day. Group plans offer practical community benefits, such as keeping neighborhood streets uniform, eliminating foul cart odors around shared driveways, and reducing mobile truck traffic to a single coordinated visit. Contacting Your Clean Bins with the number of participating homes and your community's waste collection schedule allows our team to set up a streamlined neighborhood service route.",
+        "@type": "Answer",
+        "description": "Yes, group plans are available for HOAs and neighborhoods, streamlining service dates and keeping whole communities clean and odor-free together."
+      }
+    }
+  ],
+  "description": "Yes, group plans are available for HOAs and neighborhoods, streamlining service dates and keeping whole communities clean and odor-free together."
+}

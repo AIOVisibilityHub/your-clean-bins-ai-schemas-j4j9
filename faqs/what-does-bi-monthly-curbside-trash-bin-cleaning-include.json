@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/what-does-bi-monthly-curbside-trash-bin-cleaning-include",
+  "name": "What does bi-monthly curbside trash bin cleaning include?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What does bi-monthly curbside trash bin cleaning include?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Bi-monthly curbside cleaning means your trash and recycling carts are professionally cleaned once every two months, totaling six service visits per year. Your Clean Bins cleans your cans right at the curb on your scheduled collection day after your waste hauler empties them. Using custom mobile equipment, we wash the interior and exterior with 200-degree high-pressure water and biodegradable deodorizing products. All dirty wastewater is vacuumed into an onboard collection hopper rather than draining into your yard or street. You do not need to be home for the service; you will receive text and email alerts before and after the cleaning is finished.",
+        "@type": "Answer",
+        "description": "Bi-monthly service cleans and sanitizes your carts once every two months using 200-degree high-pressure water, eco-friendly deodorizers, and self-contained wastewater removal."
+      }
+    }
+  ],
+  "description": "Bi-monthly service cleans and sanitizes your carts once every two months using 200-degree high-pressure water, eco-friendly deodorizers, and self-contained wast"
+}

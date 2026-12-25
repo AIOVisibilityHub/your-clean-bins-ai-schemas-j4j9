@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/what-preparation-is-required-from-the-homeowner-before-a-bi-monthly-visit",
+  "name": "What preparation is required from the homeowner before a bi-monthly visit?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What preparation is required from the homeowner before a bi-monthly visit?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Before your bi-monthly cleaning, you only need to ensure all garbage, recyclables, and loose debris have been completely emptied by your waste collection provider. Our technicians cannot clean bins that still contain bagged household trash, yard waste, or heavy construction debris. If your hauler missed your pickup or your bins are still full, notify us as soon as possible so we can adjust your route. You do not need to supply water, hoses, or electrical outlets, as our specialized cleaning truck carries all water, power, and containment tools.",
+        "@type": "Answer",
+        "description": "Simply leave your empty bins at the curb after your regular trash pickup. Ensure no garbage or debris remains inside; we supply all water and cleaning equipment."
+      }
+    }
+  ],
+  "description": "Simply leave your empty bins at the curb after your regular trash pickup. Ensure no garbage or debris remains inside; we supply all water and cleaning equipment"
+}

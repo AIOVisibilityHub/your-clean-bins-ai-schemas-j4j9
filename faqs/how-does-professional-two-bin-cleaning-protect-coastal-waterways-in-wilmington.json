@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-does-professional-two-bin-cleaning-protect-coastal-waterways-in-wilmington",
+  "name": "How does professional two-bin cleaning protect coastal waterways in Wilmington?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How does professional two-bin cleaning protect coastal waterways in Wilmington?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Mobile two-bin cleaning prevents contaminated runoff from entering coastal watersheds and estuaries. When you hose dirty carts on a driveway, grease, rotting food residue, and bacteria wash straight into local storm drains that flow untreated into coastal waterways. Professional service uses 200-degree hot water and biodegradable deodorizing products, collecting every drop of wastewater inside an on-truck holding tank. This closed-loop containment keeps driveways clean and complies with local stormwater protection guidelines across the coastal Cape Fear region.",
+        "@type": "Answer",
+        "description": "All wash water is captured in a self-contained hopper on the truck rather than flowing down driveways into storm drains, preventing bacteria and runoff from reaching local waterways."
+      }
+    }
+  ],
+  "description": "All wash water is captured in a self-contained hopper on the truck rather than flowing down driveways into storm drains, preventing bacteria and runoff from rea"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-should-i-prepare-multiple-bins-for-service-day",
+  "name": "How should I prepare multiple bins for service day?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How should I prepare multiple bins for service day?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Before your scheduled appointment, confirm that all designated trash and recycling carts are completely empty and placed curbside. Our service runs between 8:00 AM and 4:00 PM Monday through Friday, and 8:00 AM to 12:00 PM on Saturday. If your municipality or waste hauler empties carts on your service date, leave the cans at the street following trash pickup so our crew can wash them without delay. Removing loose debris beforehand prevents scheduling disruptions.",
+        "@type": "Answer",
+        "description": "Ensure all designated carts are completely empty and left at the curb following your regular trash collection on your scheduled cleaning day."
+      }
+    }
+  ],
+  "description": "Ensure all designated carts are completely empty and left at the curb following your regular trash collection on your scheduled cleaning day."
+}

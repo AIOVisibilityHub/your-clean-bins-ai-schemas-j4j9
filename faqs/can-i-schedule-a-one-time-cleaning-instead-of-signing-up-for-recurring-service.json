@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/can-i-schedule-a-one-time-cleaning-instead-of-signing-up-for-recurring-service",
+  "name": "Can I schedule a one-time cleaning instead of signing up for recurring service?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I schedule a one-time cleaning instead of signing up for recurring service?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, Your Clean Bins offers one-time deep cleanings alongside ongoing routine plans. If you are preparing for an event, moving into a new home, or dealing with severe seasonal odors, a single service call will completely sanitize your carts. However, ongoing options like monthly or bi-monthly plans provide better long-term odor control, particularly in warm coastal climates where heat accelerates bacterial growth inside closed bins. A one-time visit is an ideal way to evaluate the service before selecting a recurring plan.",
+        "@type": "Answer",
+        "description": "Yes, you can book a one-time deep cleaning or choose recurring options like monthly or bi-monthly maintenance plans depending on your needs."
+      }
+    }
+  ],
+  "description": "Yes, you can book a one-time deep cleaning or choose recurring options like monthly or bi-monthly maintenance plans depending on your needs."
+}

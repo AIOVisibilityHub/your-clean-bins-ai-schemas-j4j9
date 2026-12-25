@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/what-preparation-is-required-before-my-bins-are-cleaned",
+  "name": "What preparation is required before my bins are cleaned?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What preparation is required before my bins are cleaned?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Before your scheduled visit, make sure your garbage and recycling carts are completely empty of household waste, bags, and loose debris. Our high-pressure equipment is engineered to wash, sanitize, and deodorize bin surfaces, not haul away residual trash. If extra waste remains inside, technicians cannot access the interior walls with the 200-degree spray heads. Place the empty carts at the curb in an accessible spot where our mobile wash truck can safely reach them from the street.",
+        "@type": "Answer",
+        "description": "Ensure your bins are completely empty of all trash and yard waste, and leave them at the curb where our mobile truck can easily access them."
+      }
+    }
+  ],
+  "description": "Ensure your bins are completely empty of all trash and yard waste, and leave them at the curb where our mobile truck can easily access them."
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/what-is-the-process-for-eliminating-pest-attractant-odors-from-curbside-bins",
+  "name": "What is the process for eliminating pest-attractant odors from curbside bins?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What is the process for eliminating pest-attractant odors from curbside bins?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Your Clean Bins uses specialized mobile equipment that cleans your garbage and recycling carts right at your curb. The truck lifts each cart and uses 200-degree high-pressure hot water alongside biodegradable deodorizers to scour away stuck-on grime and odor-causing bacteria. Crucially for pest prevention, every drop of dirty wastewater is captured directly inside the truck's self-contained hopper rather than running down your driveway or street gutter, ensuring lingering food scents do not pool near your property. You receive text and email updates before and after service, and you do not need to be home.",
+        "@type": "Answer",
+        "description": "Trucks lift your bins at the curb, scour them with 200-degree water and biodegradable deodorizers, and collect all dirty wastewater inside a self-contained hopper."
+      }
+    }
+  ],
+  "description": "Trucks lift your bins at the curb, scour them with 200-degree water and biodegradable deodorizers, and collect all dirty wastewater inside a self-contained hopp"
+}

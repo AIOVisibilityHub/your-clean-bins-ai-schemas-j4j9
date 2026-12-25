@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-does-professional-curbside-recycling-bin-cleaning-work",
+  "name": "How does professional curbside recycling bin cleaning work?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How does professional curbside recycling bin cleaning work?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Professional curbside recycling bin cleaning uses mobile, truck-mounted equipment to sanitize and deodorize bins directly at your curb. Specialized wash heads spray 200-degree high-pressure hot water inside the cart to cut through sticky beverage residue, food residue, and built-up grime. An eco-friendly deodorizer is applied to neutralize remaining odors. Unlike cleaning bins manually, all dirty runoff is collected in a self-contained onboard hopper rather than draining into your yard or local storm drains. Once the wash cycle finishes, your clean, empty bin is returned to your curb.",
+        "@type": "Answer",
+        "description": "A mobile cleaning unit washes your empty bin at the curb using 200-degree high-pressure hot water and deodorizer, containing all dirty runoff in a self-contained tank."
+      }
+    }
+  ],
+  "description": "A mobile cleaning unit washes your empty bin at the curb using 200-degree high-pressure hot water and deodorizer, containing all dirty runoff in a self-containe"
+}

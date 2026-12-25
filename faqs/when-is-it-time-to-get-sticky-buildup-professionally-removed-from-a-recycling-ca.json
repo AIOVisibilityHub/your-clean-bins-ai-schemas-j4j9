@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/when-is-it-time-to-get-sticky-buildup-professionally-removed-from-a-recycling-ca",
+  "name": "When is it time to get sticky buildup professionally removed from a recycling cart?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "When is it time to get sticky buildup professionally removed from a recycling cart?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "You should schedule a professional cleaning whenever you notice foul odors, visible sticky buildup at the bottom, or swarming insects like flies and wasps. Sugary soda and juice puddles are primary attractants for pests and quickly develop mold in warm weather. If you manage vacation rentals in coastal areas like Wrightsville Beach or Carolina Beach, carts often collect sticky spills faster due to frequent guest turnover and unrinsed takeout containers. A thorough cleaning clears the sticky attractant before insects take over your storage area.",
+        "@type": "Answer",
+        "description": "Schedule service when you notice sour odors, flies, wasps, or a visible gummy layer at the bottom of the bin that ordinary rinsing will not budge."
+      }
+    }
+  ],
+  "description": "Schedule service when you notice sour odors, flies, wasps, or a visible gummy layer at the bottom of the bin that ordinary rinsing will not budge."
+}

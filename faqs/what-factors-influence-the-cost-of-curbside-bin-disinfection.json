@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/what-factors-influence-the-cost-of-curbside-bin-disinfection",
+  "name": "What factors influence the cost of curbside bin disinfection?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What factors influence the cost of curbside bin disinfection?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Disinfection costs depend on the service plan you select and the number of bins you need cleaned. Recurring scheduled options, such as monthly or bi-monthly plans, offer the lowest per-visit price because routine maintenance prevents heavy, baked-on grime from accumulating. One-time deep cleanings carry a higher standalone cost due to the additional time and water required to scour months or years of hardened organic waste. Customers can also sanitize both trash and recycling carts together on the same visit for streamlined service.",
+        "@type": "Answer",
+        "description": "Pricing is determined by whether you choose recurring maintenance (monthly or bi-monthly) or a one-time deep clean, along with how many trash and recycling carts are serviced."
+      }
+    }
+  ],
+  "description": "Pricing is determined by whether you choose recurring maintenance (monthly or bi-monthly) or a one-time deep clean, along with how many trash and recycling cart"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-does-professional-cleaning-remove-hardened-syrup-and-liquid-residue-from-rec",
+  "name": "How does professional cleaning remove hardened syrup and liquid residue from recycling carts?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How does professional cleaning remove hardened syrup and liquid residue from recycling carts?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Your Clean Bins uses specialized mobile equipment that cleans your recycling cart right at the curb using 200-degree high-pressure hot water. Standard garden hoses deliver cold water at low pressure, which only smears sugary syrup and grease. Our automated system blasts the interior surfaces to melt and lift hardened residues instantly, followed by biodegradable deodorizers. All the dirty wash water and melted solids drop directly into our self-contained collection hopper, ensuring none of the sticky sludge spills onto your property or local street drains.",
+        "@type": "Answer",
+        "description": "We use 200-degree high-pressure hot water to dissolve and lift hardened syrups and grease, catching all runoff in our self-contained mobile wash unit right at the curb."
+      }
+    }
+  ],
+  "description": "We use 200-degree high-pressure hot water to dissolve and lift hardened syrups and grease, catching all runoff in our self-contained mobile wash unit right at t"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/when-does-the-monthly-cleaning-occur-relative-to-my-trash-collection-day",
+  "name": "When does the monthly cleaning occur relative to my trash collection day?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "When does the monthly cleaning occur relative to my trash collection day?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Curbside bin cleaning visits are scheduled around your regular waste management collection calendar. The service takes place on or immediately following your scheduled trash pickup day once your waste haulers have emptied the carts. This ensures our mobile cleaning truck can access completely empty bins for a thorough high-pressure wash. Because municipal pickup routes occasionally experience collection delays, automated notifications keep you informed about our arrival window so you know exactly when to leave your bins curbside.",
+        "@type": "Answer",
+        "description": "Cleanings are scheduled on or right after your standard trash pickup day once the waste hauler has fully emptied your carts."
+      }
+    }
+  ],
+  "description": "Cleanings are scheduled on or right after your standard trash pickup day once the waste hauler has fully emptied your carts."
+}

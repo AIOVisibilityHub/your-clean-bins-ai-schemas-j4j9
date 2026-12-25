@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/what-is-the-process-for-curbside-odor-control-bin-cleaning",
+  "name": "What is the process for curbside odor-control bin cleaning?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What is the process for curbside odor-control bin cleaning?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "On your scheduled service day, leave your trash and recycling carts at the curb after your regular municipal waste collection runs. Our custom mobile wash truck arrives curbside, lifts the bins, and washes them with 360-degree rotating heads using 200-degree water and biodegradable deodorizers. All dirty water is vacuumed into an internal containment tank. We then place your fresh, dry carts back near your curb so you can roll them straight into your garage without tracking dirty water onto your clean concrete floor.",
+        "@type": "Answer",
+        "description": "Leave your empty bins at the curb on service day. Our truck washes and sanitizes them with 200-degree water, captures all wastewater, and applies a fresh deodorizer before returning them."
+      }
+    }
+  ],
+  "description": "Leave your empty bins at the curb on service day. Our truck washes and sanitizes them with 200-degree water, captures all wastewater, and applies a fresh deodor"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-does-service-scheduling-work-alongside-local-municipal-trash-collection-days",
+  "name": "How does service scheduling work alongside local municipal trash collection days?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How does service scheduling work alongside local municipal trash collection days?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Curbside bin cleaning visits are scheduled to follow your normal trash and recycling pickup days across local routes, including Wilmington, Wrightsville Beach, Leland, Belville, and Navassa. When booking your service plan, your cleaning window is aligned with your neighborhood's waste collection schedule so carts are empty when the truck arrives. Service runs Monday through Friday between 8:00 AM and 4:00 PM and Saturday mornings, with automated reminders sent so you know when to leave carts out.",
+        "@type": "Answer",
+        "description": "Visits are timed to follow your neighborhood's regular trash pickup day, ensuring bins are empty and curbside when the mobile cleaning truck arrives."
+      }
+    }
+  ],
+  "description": "Visits are timed to follow your neighborhood's regular trash pickup day, ensuring bins are empty and curbside when the mobile cleaning truck arrives."
+}

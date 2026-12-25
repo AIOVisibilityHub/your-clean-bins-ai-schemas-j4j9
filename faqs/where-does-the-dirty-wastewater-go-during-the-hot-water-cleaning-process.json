@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/where-does-the-dirty-wastewater-go-during-the-hot-water-cleaning-process",
+  "name": "Where does the dirty wastewater go during the hot-water cleaning process?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Where does the dirty wastewater go during the hot-water cleaning process?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Our curbside cleaning process is completely self-contained, meaning zero wastewater enters your property or local waterways. When our mobile unit lifts and washes your garbage and recycling carts, all wash water, grease, and debris collect directly inside an onboard wastewater hopper. It is held securely inside the truck and transported away for approved disposal. This setup prevents contaminated water from entering neighborhood storm drains, driveways, or coastal marshes, complying with responsible environmental practices without creating any mess for homeowners to sweep or rinse.",
+        "@type": "Answer",
+        "description": "All dirty wastewater collects directly inside a self-contained hopper on the service truck and is hauled away for proper disposal, keeping it out of your driveway and storm drains."
+      }
+    }
+  ],
+  "description": "All dirty wastewater collects directly inside a self-contained hopper on the service truck and is hauled away for proper disposal, keeping it out of your drivew"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/what-happens-if-my-trash-hauler-is-delayed-and-my-bins-are-still-full",
+  "name": "What happens if my trash hauler is delayed and my bins are still full?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What happens if my trash hauler is delayed and my bins are still full?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "If your trash hauler is delayed and your carts remain full, contact us as soon as you notice the delay. Because our mobile trucks sanitize empty containers, we cannot wash bins that are filled with trash. We will adjust your service time or shift your appointment to follow your rescheduled pickup day. Customers receive direct communication via text and email, making it easy to coordinate adjustments when holidays or weather disrupt municipal trash routes.",
+        "@type": "Answer",
+        "description": "We require empty bins to clean them. If your garbage collection is delayed, let us know and we will adjust your cleaning visit to match your rescheduled pickup."
+      }
+    }
+  ],
+  "description": "We require empty bins to clean them. If your garbage collection is delayed, let us know and we will adjust your cleaning visit to match your rescheduled pickup."
+}

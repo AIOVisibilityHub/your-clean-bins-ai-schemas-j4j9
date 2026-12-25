@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-do-i-choose-between-monthly-bi-monthly-or-one-time-service-plans",
+  "name": "How do I choose between monthly, bi-monthly, or one-time service plans?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I choose between monthly, bi-monthly, or one-time service plans?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "For average households, a monthly schedule delivers the most consistent protection against foul smells, sticky interior residue, and insects. Bi-monthly visits suit smaller households that produce minimal food waste or primarily dry garbage. If you host frequent outdoor gatherings, dispose of seafood or pet waste, or must keep bins stored inside a garage due to HOA rules, monthly or even more frequent visits prevent smells from penetrating indoor spaces. You can also start with a one-time clean to determine your baseline need.",
+        "@type": "Answer",
+        "description": "Choose monthly if you generate frequent food or pet waste, or store carts in your garage. Bi-monthly suits low-waste homes, while one-time service works well for seasonal cleanouts."
+      }
+    }
+  ],
+  "description": "Choose monthly if you generate frequent food or pet waste, or store carts in your garage. Bi-monthly suits low-waste homes, while one-time service works well fo"
+}

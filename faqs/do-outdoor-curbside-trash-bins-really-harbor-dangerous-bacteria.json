@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/do-outdoor-curbside-trash-bins-really-harbor-dangerous-bacteria",
+  "name": "Do outdoor curbside trash bins really harbor dangerous bacteria?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do outdoor curbside trash bins really harbor dangerous bacteria?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, curbside trash and recycling bins regularly harbor harmful bacteria such as Salmonella, E. coli, and Listeria, alongside fungal spores and viruses. These pathogens thrive when organic food scraps, raw meat juices, and pet waste decompose in warm, dark plastic containers. Every time you open the lid or touch the handle, germs can transfer to your hands and spread to kitchen surfaces or living areas. Regular disinfection stops these microbial colonies from multiplying and eliminates the source of bad odors rather than simply masking them.",
+        "@type": "Answer",
+        "description": "Yes, curbside bins collect harmful pathogens like E. coli and Salmonella from rotting food and pet waste, creating serious health hazards that easily transfer to hands and home surfaces."
+      }
+    }
+  ],
+  "description": "Yes, curbside bins collect harmful pathogens like E. coli and Salmonella from rotting food and pet waste, creating serious health hazards that easily transfer t"
+}

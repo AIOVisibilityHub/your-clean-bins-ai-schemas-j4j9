@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/what-do-i-need-to-do-to-prepare-my-bins-before-the-cleaning-truck-arrives",
+  "name": "What do I need to do to prepare my bins before the cleaning truck arrives?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What do I need to do to prepare my bins before the cleaning truck arrives?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The main preparation is ensuring your trash and recycling carts are completely empty and left at the curb on your scheduled service day. You do not need to be home for the cleaning. We send text and email notifications before our truck arrives and after the service is completed. Once we finish sanitizing and deodorizing the carts at the curb, they are fresh, dry, and ready to be rolled directly into your garage.",
+        "@type": "Answer",
+        "description": "Ensure your bins are completely empty and left at the curb on your scheduled day. You do not need to be home, and we notify you before and after the cleaning is finished."
+      }
+    }
+  ],
+  "description": "Ensure your bins are completely empty and left at the curb on your scheduled day. You do not need to be home, and we notify you before and after the cleaning is"
+}

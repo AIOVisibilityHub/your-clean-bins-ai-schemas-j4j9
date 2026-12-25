@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/is-biodegradable-bin-deodorizing-safe-around-pets-and-children",
+  "name": "Is biodegradable bin deodorizing safe around pets and children?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is biodegradable bin deodorizing safe around pets and children?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, eco-friendly biodegradable deodorizing is safe for households with pets and children because it relies on non-toxic, plant-based formulas free from harsh bleaches and synthetic chemicals. Traditional backyard cleaning with chemical sprays leaves hazardous puddles on driveways where pets or kids can step in or ingest toxic residue. With our mobile service, 200-degree high-pressure water handles the heavy sanitizing while biodegradable products leave a clean scent. Crucially, all dirty wash water is collected right at the curb inside our self-contained hopper, ensuring no chemicals or contaminated puddles remain on your driveway or lawn.",
+        "@type": "Answer",
+        "description": "Yes, biodegradable deodorizers use non-toxic, plant-based ingredients with zero bleach, and our self-contained equipment captures all wash water so no harmful puddles remain."
+      }
+    }
+  ],
+  "description": "Yes, biodegradable deodorizers use non-toxic, plant-based ingredients with zero bleach, and our self-contained equipment captures all wash water so no harmful p"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/why-hire-a-curbside-service-instead-of-hosing-out-bins-myself-every-two-months",
+  "name": "Why hire a curbside service instead of hosing out bins myself every two months?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why hire a curbside service instead of hosing out bins myself every two months?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Professional bi-monthly cleaning sanitizes at temperatures garden hoses cannot reach while capturing hazardous runoff that DIY cleaning washes into the environment. A standard outdoor hose uses cold tap water that merely rinses surface dirt, leaving odor-causing bacteria, mold, and stuck grime behind. Additionally, hosing cans on a driveway washes rancid grease, pet waste bacteria, and chemical residues directly into coastal storm drains. Your Clean Bins uses 200-degree hot water under extreme pressure to eliminate bacteria, and our self-contained collection hopper collects every drop of wastewater for safe disposal.",
+        "@type": "Answer",
+        "description": "Garden hoses lack the 200-degree heat needed to kill bacteria and odor, and manual washing sends contaminated grease and wastewater into local storm drains."
+      }
+    }
+  ],
+  "description": "Garden hoses lack the 200-degree heat needed to kill bacteria and odor, and manual washing sends contaminated grease and wastewater into local storm drains."
+}

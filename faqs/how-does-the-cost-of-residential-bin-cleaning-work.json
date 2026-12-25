@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-does-the-cost-of-residential-bin-cleaning-work",
+  "name": "How does the cost of residential bin cleaning work?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How does the cost of residential bin cleaning work?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Curbside bin cleaning pricing depends on the service frequency you choose and how many bins you need cleaned per visit. Ongoing recurring options, such as monthly or bi-monthly plans, offer the lowest price per visit because regular maintenance prevents heavy grime and makes each cleaning faster. A single one-time deep clean costs more per visit due to the extra time, water volume, and labor required to strip away months or years of hardened residue. Group cleaning arrangements for neighborhoods or HOAs can also provide shared cost benefits when multiple homes sign up together.",
+        "@type": "Answer",
+        "description": "Pricing is based on your visit frequency and bin count. Recurring plans have lower per-visit rates, while one-time cleanings cost more due to heavy initial buildup."
+      }
+    }
+  ],
+  "description": "Pricing is based on your visit frequency and bin count. Recurring plans have lower per-visit rates, while one-time cleanings cost more due to heavy initial buil"
+}

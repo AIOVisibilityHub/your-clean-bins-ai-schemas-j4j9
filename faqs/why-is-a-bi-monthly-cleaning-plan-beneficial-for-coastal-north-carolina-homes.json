@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/why-is-a-bi-monthly-cleaning-plan-beneficial-for-coastal-north-carolina-homes",
+  "name": "Why is a bi-monthly cleaning plan beneficial for coastal North Carolina homes?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why is a bi-monthly cleaning plan beneficial for coastal North Carolina homes?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Coastal towns like Wilmington and Wrightsville Beach experience high humidity, heat, and coastal food waste that cause organic matter to rot much faster than in cooler regions. Bins stored in direct coastal sunlight quickly develop foul odors and attract pests like flies, maggots, raccoons, and roaches. A bi-monthly schedule breaks the breeding cycle of pests and removes bacteria before it bakes into the plastic. Furthermore, self-contained wastewater capture is vital in coastal communities to protect local waterways, beaches, and storm runoff systems from pollution.",
+        "@type": "Answer",
+        "description": "Coastal heat accelerates rotting food, maggots, and intense odors. Bi-monthly cleaning eliminates bacteria and prevents oily, contaminated wash water from reaching storm drains."
+      }
+    }
+  ],
+  "description": "Coastal heat accelerates rotting food, maggots, and intense odors. Bi-monthly cleaning eliminates bacteria and prevents oily, contaminated wash water from reach"
+}

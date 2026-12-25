@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/can-i-deodorize-a-garage-recycling-cart-with-a-garden-hose-or-do-i-need-professi",
+  "name": "Can I deodorize a garage recycling cart with a garden hose, or do I need professional cleaning?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I deodorize a garage recycling cart with a garden hose, or do I need professional cleaning?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Hosing out a recycling bin at home typically spreads greasy food residues and contaminated water onto your garage floor or driveway. Because regular garden hoses only provide cold water at low pressure, they cannot dissolve baked-on residues or kill odor-causing bacteria. Furthermore, household runoff often carries contaminants directly into local storm drains. Professional curbside cleaning uses 200-degree high-pressure water and biodegradable deodorizers, capturing all dirty wastewater inside a self-contained mobile hopper to protect local coastal waterways and keep your driveway dry.",
+        "@type": "Answer",
+        "description": "A garden hose uses cold water that fails to kill bacteria or dissolve sugars, and it washes contaminated runoff into storm drains instead of capturing it."
+      }
+    }
+  ],
+  "description": "A garden hose uses cold water that fails to kill bacteria or dissolve sugars, and it washes contaminated runoff into storm drains instead of capturing it."
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/what-is-included-in-a-combined-trash-and-recycling-two-bin-cleaning-service",
+  "name": "What is included in a combined trash and recycling two-bin cleaning service?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What is included in a combined trash and recycling two-bin cleaning service?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Combined trash and recycling bin cleaning washes and sanitizes both of your residential carts in a single curbside appointment. Using specialized mobile equipment, high-pressure water heated to 200 degrees blasts away grease, sticky residue, food waste, and bacteria from both containers. Biodegradable deodorizers neutralize lingering smells without harsh chemicals. All dirty runoff is captured inside a self-contained hopper on the truck rather than flowing down your driveway or into municipal storm drains. Having both containers serviced together prevents cross-contamination and eliminates the chore of manual scrubbing.",
+        "@type": "Answer",
+        "description": "A two-bin service cleans and sanitizes both your trash and recycling carts curbside using 200-degree high-pressure hot water, biodegradable deodorizers, and self-contained wastewater recovery."
+      }
+    }
+  ],
+  "description": "A two-bin service cleans and sanitizes both your trash and recycling carts curbside using 200-degree high-pressure hot water, biodegradable deodorizers, and sel"
+}

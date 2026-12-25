@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/can-recycling-bins-be-included-in-the-bi-monthly-cleaning-plan",
+  "name": "Can recycling bins be included in the bi-monthly cleaning plan?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can recycling bins be included in the bi-monthly cleaning plan?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, recycling carts can be added to your bi-monthly schedule alongside your standard trash containers. Many homeowners assume recycling bins stay clean, but unrinsed milk jugs, beverage cans, condiment containers, and cardboard contaminated with grease regularly leak into the bottom of the cart. Over eight weeks, these residues sour, creating sticky spots that attract ants, wasps, and fruit flies. Cleaning both your trash and recycling carts on the same bi-monthly route ensures your complete waste station remains hygienic, fresh-smelling, and pest-free throughout the year.",
+        "@type": "Answer",
+        "description": "Yes. Recycling bins collect sticky residues and sour spills from food containers that attract pests, making routine bi-monthly cleaning just as valuable for recycling carts."
+      }
+    }
+  ],
+  "description": "Yes. Recycling bins collect sticky residues and sour spills from food containers that attract pests, making routine bi-monthly cleaning just as valuable for rec"
+}

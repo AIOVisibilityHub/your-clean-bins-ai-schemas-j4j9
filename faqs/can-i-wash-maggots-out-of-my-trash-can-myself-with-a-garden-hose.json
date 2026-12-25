@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/can-i-wash-maggots-out-of-my-trash-can-myself-with-a-garden-hose",
+  "name": "Can I wash maggots out of my trash can myself with a garden hose?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I wash maggots out of my trash can myself with a garden hose?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A standard garden hose lacks the heat and water pressure necessary to kill fly larvae and sanitize porous bin plastic. Hosing a can out by hand usually washes larvae, bacteria, and putrid runoff straight onto your driveway or lawn, creating a new breeding zone and contaminating local storm drains. Professional cleaning utilizes 200-degree water at high pressure to kill pests on contact, neutralizes odor-causing bacteria with biodegradable products, and collects 100 percent of the contaminated water inside an onboard containment tank for compliant disposal.",
+        "@type": "Answer",
+        "description": "Hosing bins by hand washes maggots onto your driveway and spreads runoff. Professional cleaning uses 200-degree water to eliminate larvae while capturing all dirty wastewater."
+      }
+    }
+  ],
+  "description": "Hosing bins by hand washes maggots onto your driveway and spreads runoff. Professional cleaning uses 200-degree water to eliminate larvae while capturing all di"
+}

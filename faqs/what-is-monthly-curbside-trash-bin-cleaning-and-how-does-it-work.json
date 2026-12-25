@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/what-is-monthly-curbside-trash-bin-cleaning-and-how-does-it-work",
+  "name": "What is monthly curbside trash bin cleaning and how does it work?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What is monthly curbside trash bin cleaning and how does it work?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Monthly curbside trash bin cleaning is a recurring service where specialized mobile trucks clean, sanitize, and deodorize your garbage and recycling carts right at your curb. Your Clean Bins uses 200-degree high-pressure hot water alongside biodegradable deodorizers to strip away caked-on debris, grease, and bacteria. The cleaning truck captures all dirty wastewater into a self-contained onboard hopper rather than letting run-off flow down your driveway or into municipal storm drains. Once the wash cycle is finished, carts are placed back neatly at your curb, odor-free and ready for use.",
+        "@type": "Answer",
+        "description": "It is a recurring service where mobile trucks clean, sanitize, and deodorize your curbside carts using 200-degree hot water while collecting all wastewater onboard."
+      }
+    }
+  ],
+  "description": "It is a recurring service where mobile trucks clean, sanitize, and deodorize your curbside carts using 200-degree hot water while collecting all wastewater onbo"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-does-professional-hot-water-bin-sanitizing-compare-to-cleaning-bins-with-a-g",
+  "name": "How does professional hot-water bin sanitizing compare to cleaning bins with a garden hose?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How does professional hot-water bin sanitizing compare to cleaning bins with a garden hose?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Using a garden hose typically moves grease and bacteria around rather than lifting it, and it leaves dirty runoff in your yard or driveway. Manual cleaning also requires bending into dirty carts, breathing foul vapors, and handling harsh chemicals. Professional 200-degree hot-water washing uses specialized mobile equipment that blasts high-pressure water inside the bin, sanitizes the container, and immediately captures the wastewater in an onboard hopper. Choosing a service saves physical effort, prevents neighborhood runoff, and avoids contaminating personal drainage areas or storm drains.",
+        "@type": "Answer",
+        "description": "Professional 200-degree hot-water washing lifts grease and captures all dirty wastewater, whereas hose cleaning spreads bacteria and washes dirty runoff across driveways."
+      }
+    }
+  ],
+  "description": "Professional 200-degree hot-water washing lifts grease and captures all dirty wastewater, whereas hose cleaning spreads bacteria and washes dirty runoff across"
+}

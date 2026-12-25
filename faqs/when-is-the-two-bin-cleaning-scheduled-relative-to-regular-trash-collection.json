@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/when-is-the-two-bin-cleaning-scheduled-relative-to-regular-trash-collection",
+  "name": "When is the two-bin cleaning scheduled relative to regular trash collection?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "When is the two-bin cleaning scheduled relative to regular trash collection?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Two-bin cleaning appointments are scheduled on or immediately following your local trash and recycling collection days. Operations run Monday through Friday from 8:00 AM to 4:00 PM and Saturday from 8:00 AM to 12:00 PM. Timing relies directly on your local waste haulers finishing their route first so that both carts are empty. Text and email alerts keep you informed about when the truck is heading to your street and confirm when both cans have been washed, deodorized, and returned to your curb.",
+        "@type": "Answer",
+        "description": "Service is coordinated on or just after your scheduled waste pickup day while bins are empty, between 8:00 AM and 4:00 PM on weekdays or 8:00 AM to 12:00 PM on Saturdays."
+      }
+    }
+  ],
+  "description": "Service is coordinated on or just after your scheduled waste pickup day while bins are empty, between 8:00 AM and 4:00 PM on weekdays or 8:00 AM to 12:00 PM on"
+}

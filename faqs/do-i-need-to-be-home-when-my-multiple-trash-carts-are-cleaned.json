@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/do-i-need-to-be-home-when-my-multiple-trash-carts-are-cleaned",
+  "name": "Do I need to be home when my multiple trash carts are cleaned?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need to be home when my multiple trash carts are cleaned?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "No, you do not need to be at home while your carts are being cleaned. All work takes place outside at your curb. You will receive automated text and email notifications letting you know when we are arriving and once your bins have been thoroughly sanitized. To ensure smooth service, simply leave your designated trash and recycling carts at the curb after your regular waste collection has occurred so our technicians can access them easily.",
+        "@type": "Answer",
+        "description": "No, you do not need to be home. Simply leave your empty bins at the curb, and we will notify you via text and email before and after service."
+      }
+    }
+  ],
+  "description": "No, you do not need to be home. Simply leave your empty bins at the curb, and we will notify you via text and email before and after service."
+}

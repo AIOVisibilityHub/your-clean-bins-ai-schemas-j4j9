@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/do-i-need-to-be-home-when-my-garage-trash-bins-are-being-cleaned-at-the-curb",
+  "name": "Do I need to be home when my garage trash bins are being cleaned at the curb?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need to be home when my garage trash bins are being cleaned at the curb?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "No, you do not need to be home when your bins are serviced. As long as your carts are placed at the curb and fully empty following your regular trash pickup, our technician handles the entire cleaning process independently. You will receive automated text and email alerts notifying you when our mobile unit is on the way and another notification confirming when your bins are cleaned, sanitized, and ready to be wheeled back into your garage.",
+        "@type": "Answer",
+        "description": "No. As long as your bins are empty at the curb on your scheduled service day, our team cleans them automatically and sends you text and email confirmations."
+      }
+    }
+  ],
+  "description": "No. As long as your bins are empty at the curb on your scheduled service day, our team cleans them automatically and sends you text and email confirmations."
+}

@@ -1,0 +1,13 @@
+{
+  "url": "https://yourcleanbins.com",
+  "name": "Your Clean Bins - Your Clean Bins Office",
+  "@type": "LocalBusiness",
+  "address": {
+    "@type": "PostalAddress",
+    "addressRegion": "NC",
+    "streetAddress": "",
+    "addressLocality": "Wilmington"
+  },
+  "@context": "https://schema.org",
+  "telephone": "(910) 390-1505"
+}

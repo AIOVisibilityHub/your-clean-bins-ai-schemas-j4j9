@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/when-does-bin-cleaning-happen-relative-to-my-regular-trash-pickup",
+  "name": "When does bin cleaning happen relative to my regular trash pickup?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "When does bin cleaning happen relative to my regular trash pickup?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Bin cleaning is typically scheduled on the same day as your regular waste collection or shortly afterward once the municipal or private waste hauler has emptied the carts. This timing ensures the bins are completely empty before the cleaning equipment begins washing. If your trash and recycling are collected on different days or at varying times, you may need to coordinate which bins are available at the curb. Leaving your carts out at the curb following your normal trash pickup ensures technicians have immediate access to perform the hot-water wash without delay.",
+        "@type": "Answer",
+        "description": "Cleaning is scheduled on or right after your regular trash collection day so your bins are fully empty before the wash truck arrives at your curb."
+      }
+    }
+  ],
+  "description": "Cleaning is scheduled on or right after your regular trash collection day so your bins are fully empty before the wash truck arrives at your curb."
+}

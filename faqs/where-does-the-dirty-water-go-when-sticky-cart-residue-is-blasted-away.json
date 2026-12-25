@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/where-does-the-dirty-water-go-when-sticky-cart-residue-is-blasted-away",
+  "name": "Where does the dirty water go when sticky cart residue is blasted away?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Where does the dirty water go when sticky cart residue is blasted away?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Your Clean Bins operates an environmentally responsible, self-contained mobile wash system. When hot water liquefies sticky residues and syrups, the resulting wastewater contains bacteria, grease, and rotting organic matter. Our trucks capture all of this wastewater directly into an onboard recovery tank. It is transported away and disposed of safely at an approved facility. This prevents contaminated wash water from running down gutters into local Cape Fear rivers, sounds, and coastal habitats.",
+        "@type": "Answer",
+        "description": "All runoff is captured inside our truck's self-contained hopper and safely hauled away for proper disposal, keeping toxic wastewater out of yards and storm drains."
+      }
+    }
+  ],
+  "description": "All runoff is captured inside our truck's self-contained hopper and safely hauled away for proper disposal, keeping toxic wastewater out of yards and storm drai"
+}

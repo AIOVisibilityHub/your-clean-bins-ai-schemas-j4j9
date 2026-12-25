@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/what-should-an-hoa-or-neighborhood-group-consider-before-setting-up-curbside-bin",
+  "name": "What should an HOA or neighborhood group consider before setting up curbside bin sanitizing?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should an HOA or neighborhood group consider before setting up curbside bin sanitizing?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Neighborhood and HOA group cleanings allow communities to synchronize bin cleaning on shared collection days, improving overall curb appeal and eliminating foul odors along entire streets. When planning a community service, coordinators should verify that homes share the same waste collection schedule and determine the total number of carts involved. Consolidating neighborhood service reduces truck visits, ensures consistent sanitation standards across shared alleys or curb areas, and frequently qualifies neighborhoods for grouped service scheduling.",
+        "@type": "Answer",
+        "description": "Organizers should confirm shared trash collection days and estimate the total number of carts to coordinate synchronized curbside visits across the community."
+      }
+    }
+  ],
+  "description": "Organizers should confirm shared trash collection days and estimate the total number of carts to coordinate synchronized curbside visits across the community."
+}

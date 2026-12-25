@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/can-i-disinfect-my-bins-just-as-well-using-household-bleach",
+  "name": "Can I disinfect my bins just as well using household bleach?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I disinfect my bins just as well using household bleach?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Bleach can kill surface bacteria, but using it in your driveway poses several practical and environmental risks. Household bleach requires extensive dwell time on clean surfaces to disinfect properly, and it becomes less effective when mixed with heavy organic grease and grime. Furthermore, rinsing bleach down your driveway damages concrete, kills surrounding lawn turf, and violates stormwater regulations if it washes into municipal storm sewers. Professional curbside disinfection relies on 200-degree high-pressure water and biodegradable sanitizers to sanitize bins safely without harsh runoff.",
+        "@type": "Answer",
+        "description": "Bleach struggles against heavy organic grease, damages driveway surfaces, kills grass, and pollutes storm drains. Hot-water mechanical washing sanitizes effectively without toxic runoff."
+      }
+    }
+  ],
+  "description": "Bleach struggles against heavy organic grease, damages driveway surfaces, kills grass, and pollutes storm drains. Hot-water mechanical washing sanitizes effecti"
+}

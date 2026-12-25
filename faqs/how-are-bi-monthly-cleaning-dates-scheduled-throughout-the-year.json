@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-are-bi-monthly-cleaning-dates-scheduled-throughout-the-year",
+  "name": "How are bi-monthly cleaning dates scheduled throughout the year?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How are bi-monthly cleaning dates scheduled throughout the year?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Bi-monthly service is scheduled around your local trash collection day, and we adjust visits whenever municipal holiday schedules shift your collection time. To ensure seamless service, you must leave your empty bins at the curb until our truck arrives. Because our mobile trucks visit specific neighborhoods on dedicated days, your bi-monthly appointment happens on the same day every other month. You receive automated text and email reminders the day before your appointment so you know to keep the empty carts out until our crew completes the job.",
+        "@type": "Answer",
+        "description": "Visits are set every other month on your normal trash pickup day. We send text and email alerts so you remember to leave your empty carts at the curb until serviced."
+      }
+    }
+  ],
+  "description": "Visits are set every other month on your normal trash pickup day. We send text and email alerts so you remember to leave your empty carts at the curb until serv"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/when-does-the-cleaning-take-place-and-do-i-need-to-be-home",
+  "name": "When does the cleaning take place, and do I need to be home?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "When does the cleaning take place, and do I need to be home?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "We typically schedule recycling bin cleaning on or shortly after your scheduled municipal recycling collection day, once your cart has been emptied. Our routes run Monday through Friday from 8:00 AM to 4:00 PM, and Saturday from 8:00 AM to 12:00 PM. Customers receive text and email notifications before our technician arrives and after the job is finished. Because cleaning takes place at the curb, you can leave for work or run errands without interrupting the process.",
+        "@type": "Answer",
+        "description": "Cleaning occurs curbside on or just after your scheduled collection day during regular service hours. You do not need to be home, and we send text updates."
+      }
+    }
+  ],
+  "description": "Cleaning occurs curbside on or just after your scheduled collection day during regular service hours. You do not need to be home, and we send text updates."
+}

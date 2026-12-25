@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/do-i-need-to-be-home-when-my-bins-are-cleaned-after-trash-day",
+  "name": "Do I need to be home when my bins are cleaned after trash day?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need to be home when my bins are cleaned after trash day?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "No, you do not need to be home for your scheduled cleaning. As long as your empty trash and recycling carts are left outside at the curb or in a clearly accessible driveway location, our team can complete the entire sanitization process. We send text and email alerts before our arrival and right after the service is completed so you know your bins are clean and ready to bring back up to your garage or home. This self-contained process ensures zero interruption to your work or daily routine.",
+        "@type": "Answer",
+        "description": "No, you do not need to be home. Simply leave your empty bins at the curb, and we will send you text and email notifications before and after we finish."
+      }
+    }
+  ],
+  "description": "No, you do not need to be home. Simply leave your empty bins at the curb, and we will send you text and email notifications before and after we finish."
+}

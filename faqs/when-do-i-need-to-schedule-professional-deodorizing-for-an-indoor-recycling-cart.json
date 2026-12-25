@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/when-do-i-need-to-schedule-professional-deodorizing-for-an-indoor-recycling-cart",
+  "name": "When do I need to schedule professional deodorizing for an indoor recycling cart?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "When do I need to schedule professional deodorizing for an indoor recycling cart?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "You should arrange professional deodorizing when standard rinsing stops working, when smells linger in your garage after collection day, or if you spot fruit flies, gnats, or maggots inside the bin. Liquid pooling at the bottom of the container or sticky film along the interior walls indicates established bacterial growth. Scheduling a deep clean resets the cart to a sanitary state, preventing pest infestations and stopping unpleasant odors from spreading into your vehicles or home through the garage entry door.",
+        "@type": "Answer",
+        "description": "Schedule service when odors persist after pickup, when sticky residues coat the interior, or if you notice flies, gnats, or pest activity inside your garage."
+      }
+    }
+  ],
+  "description": "Schedule service when odors persist after pickup, when sticky residues coat the interior, or if you notice flies, gnats, or pest activity inside your garage."
+}

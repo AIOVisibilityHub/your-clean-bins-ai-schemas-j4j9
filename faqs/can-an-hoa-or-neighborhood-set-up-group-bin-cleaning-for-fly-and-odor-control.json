@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/can-an-hoa-or-neighborhood-set-up-group-bin-cleaning-for-fly-and-odor-control",
+  "name": "Can an HOA or neighborhood set up group bin cleaning for fly and odor control?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can an HOA or neighborhood set up group bin cleaning for fly and odor control?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "HOAs frequently manage issues with flies, larvae, and putrid trash odors, especially in high-density subdivisions or communities where cart corrals sit near shared amenities. Your Clean Bins offers group service options for neighborhoods and homeowner associations across Wilmington and surrounding areas. Group cleanings streamline curbside visits across multiple streets on designated trash collection days, ensuring every cart is cleaned, wastewater is collected safely, and neighborhood pest complaints are resolved without runoff entering community drainage systems.",
+        "@type": "Answer",
+        "description": "Yes. Your Clean Bins provides group service options for neighborhoods and HOAs across the Wilmington area to eliminate community-wide odor and pest issues efficiently."
+      }
+    }
+  ],
+  "description": "Yes. Your Clean Bins provides group service options for neighborhoods and HOAs across the Wilmington area to eliminate community-wide odor and pest issues effic"
+}

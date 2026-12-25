@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-does-professional-two-bin-cleaning-compare-to-washing-carts-with-a-garden-ho",
+  "name": "How does professional two-bin cleaning compare to washing carts with a garden hose?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How does professional two-bin cleaning compare to washing carts with a garden hose?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Hosing out bins yourself uses cold garden-hose pressure, which cannot sanitize bacteria or dissolve hardened grease, and leaves a puddle of foul wastewater on your concrete. Manual scrubbing also requires personal contact with rotting residue, mold, and maggots. In contrast, automated curbside service uses 200-degree water delivered at high pressure through specialized rotating heads to blast away stuck material in minutes. The entire process is hands-off for the homeowner, and wastewater is contained and removed rather than pooling around your home.",
+        "@type": "Answer",
+        "description": "Garden hoses use cold water that spreads grime and contaminated runoff; professional equipment uses 200-degree high-pressure water and captures all wastewater inside a self-contained tank."
+      }
+    }
+  ],
+  "description": "Garden hoses use cold water that spreads grime and contaminated runoff; professional equipment uses 200-degree high-pressure water and captures all wastewater i"
+}

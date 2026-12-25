@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/when-should-i-leave-my-bins-out-for-curbside-cleaning",
+  "name": "When should I leave my bins out for curbside cleaning?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "When should I leave my bins out for curbside cleaning?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Contactless curbside cleaning is scheduled on or right after your regular trash collection day, once your local waste management provider has emptied the carts. If your garbage is picked up in the morning, our mobile unit arrives during our operating hours: Monday through Friday from 8:00 AM to 4:00 PM or Saturday from 8:00 AM to 12:00 PM. Automated text and email alerts notify you when service is underway and when your sanitized bins are ready to be brought back up to your garage or storage area.",
+        "@type": "Answer",
+        "description": "Leave your bins at the curb on your scheduled service day after your waste hauler empties them. We clean them during our regular operating hours."
+      }
+    }
+  ],
+  "description": "Leave your bins at the curb on your scheduled service day after your waste hauler empties them. We clean them during our regular operating hours."
+}

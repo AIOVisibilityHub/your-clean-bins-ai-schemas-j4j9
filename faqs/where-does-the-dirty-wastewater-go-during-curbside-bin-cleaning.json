@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/where-does-the-dirty-wastewater-go-during-curbside-bin-cleaning",
+  "name": "Where does the dirty wastewater go during curbside bin cleaning?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Where does the dirty wastewater go during curbside bin cleaning?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "All wastewater, grease, and food sludge blasted from your carts are captured inside a self-contained hopper built directly into our mobile cleaning truck. Not a single drop is allowed to run down your driveway, soak into your grass, or enter neighborhood storm drains. Once the cleaning route is finished, our team transports the contained greywater away and disposes of it safely at an authorized facility in compliance with environmental standards, safeguarding our shared coastal watersheds.",
+        "@type": "Answer",
+        "description": "Every drop of wastewater is captured in our truck’s self-contained hopper and transported away for proper disposal, keeping it entirely out of storm drains and yards."
+      }
+    }
+  ],
+  "description": "Every drop of wastewater is captured in our truck’s self-contained hopper and transported away for proper disposal, keeping it entirely out of storm drains and"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/what-do-i-need-to-do-to-prepare-my-bins-for-eco-friendly-deodorizing",
+  "name": "What do I need to do to prepare my bins for eco-friendly deodorizing?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What do I need to do to prepare my bins for eco-friendly deodorizing?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Very little preparation is required because Your Clean Bins handles the cleaning at the curb on your scheduled trash day. You simply leave your empty garbage and recycling carts at the street following your regular municipal waste pickup. Make sure all trash bags and loose debris have been emptied by your waste hauler before our arrival. You do not need to unlock gates, move carts to the backyard, or stay home during service. We send automated text and email alerts before we arrive and after your bins are sanitized, deodorized, and placed back at the curb.",
+        "@type": "Answer",
+        "description": "Just leave your empty bins at the curb on your normal trash collection day. You do not need to be home, and we send text and email alerts before and after service."
+      }
+    }
+  ],
+  "description": "Just leave your empty bins at the curb on your normal trash collection day. You do not need to be home, and we send text and email alerts before and after servi"
+}

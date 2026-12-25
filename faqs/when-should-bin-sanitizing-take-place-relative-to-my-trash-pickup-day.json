@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/when-should-bin-sanitizing-take-place-relative-to-my-trash-pickup-day",
+  "name": "When should bin sanitizing take place relative to my trash pickup day?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "When should bin sanitizing take place relative to my trash pickup day?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Hot-water bin sanitizing is scheduled right after your regular trash and recycling collection runs, so your carts are completely empty. If waste haulers run late or your bins still contain trash bags or loose waste, we cannot wash the interior of the carts. Before booking, confirm your municipality or waste provider pickup schedule. When our service truck arrives, empty bins allow our mechanical lift heads to reach every corner with high-pressure hot water, ensuring thorough coverage and clean results.",
+        "@type": "Answer",
+        "description": "Bin sanitizing occurs after your regular waste hauler empties your containers, ensuring carts are completely clear for interior high-pressure washing."
+      }
+    }
+  ],
+  "description": "Bin sanitizing occurs after your regular waste hauler empties your containers, ensuring carts are completely clear for interior high-pressure washing."
+}

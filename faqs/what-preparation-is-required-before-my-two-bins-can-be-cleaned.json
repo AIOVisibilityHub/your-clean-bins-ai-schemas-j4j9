@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/what-preparation-is-required-before-my-two-bins-can-be-cleaned",
+  "name": "What preparation is required before my two bins can be cleaned?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What preparation is required before my two bins can be cleaned?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Your bins must be completely empty of trash, bags, and loose recyclables before the cleaning process begins. Service visits are coordinated to take place right after your regular municipal or private waste collection has emptied the carts. If unexpected garbage or packing materials remain inside, the high-pressure cleaning heads cannot properly reach and wash the interior plastic surface. Simply leave both empty containers parked at the curb on your assigned service day until the washing process is completed.",
+        "@type": "Answer",
+        "description": "Both carts must be completely empty. Leave them parked at the curb following your regular trash and recycling collection day until our mobile cleaning unit arrives."
+      }
+    }
+  ],
+  "description": "Both carts must be completely empty. Leave them parked at the curb following your regular trash and recycling collection day until our mobile cleaning unit arri"
+}

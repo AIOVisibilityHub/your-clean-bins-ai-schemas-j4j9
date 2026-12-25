@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/does-curbside-bin-cleaning-actually-get-rid-of-maggots-and-fly-larvae",
+  "name": "Does curbside bin cleaning actually get rid of maggots and fly larvae?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Does curbside bin cleaning actually get rid of maggots and fly larvae?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, our curbside sanitizing process eliminates active maggots and fly eggs. We use specialized truck-mounted equipment that washes bin interiors with 200-degree high-pressure water, which immediately kills live larvae and breaks down sticky egg clusters. Following the wash, we apply biodegradable deodorizing products that remove the decaying food smells attracting adult flies in the first place. All wastewater, maggots, and organic debris are captured inside our vehicle hopper, preventing pests from scattering across your driveway or running into local stormwater drains.",
+        "@type": "Answer",
+        "description": "Yes. High-pressure water heated to 200 degrees instantly kills live maggots and fly larvae, while eliminating the organic residues that attract flies."
+      }
+    }
+  ],
+  "description": "Yes. High-pressure water heated to 200 degrees instantly kills live maggots and fly larvae, while eliminating the organic residues that attract flies."
+}

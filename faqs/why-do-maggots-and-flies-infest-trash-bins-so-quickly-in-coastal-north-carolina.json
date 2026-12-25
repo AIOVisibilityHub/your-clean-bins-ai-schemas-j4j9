@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/why-do-maggots-and-flies-infest-trash-bins-so-quickly-in-coastal-north-carolina",
+  "name": "Why do maggots and flies infest trash bins so quickly in coastal North Carolina?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why do maggots and flies infest trash bins so quickly in coastal North Carolina?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Warm, humid coastal climates accelerate the fly reproductive cycle, allowing houseflies to hatch from eggs into crawling larvae in less than 24 hours. When food scraps sit inside a dark, humid bin under summer temperatures, bacteria multiply rapidly and create the strong rotting scents that attract adult flies. Because coastal humidity traps moisture inside sealed garbage bins, the interior creates an ideal incubator for insects unless the food residue is regularly broken down and sanitized with high heat.",
+        "@type": "Answer",
+        "description": "Coastal summer heat and high humidity allow fly eggs to hatch into larvae within 24 hours, rapidly turning trapped food waste into an active breeding ground."
+      }
+    }
+  ],
+  "description": "Coastal summer heat and high humidity allow fly eggs to hatch into larvae within 24 hours, rapidly turning trapped food waste into an active breeding ground."
+}
