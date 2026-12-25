@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/what-information-should-an-hoa-board-gather-before-requesting-a-group-service-qu",
+  "name": "What information should an HOA board gather before requesting a group service quote?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What information should an HOA board gather before requesting a group service quote?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Before requesting a community proposal, organizers should gather the neighborhood name, physical location, total number of participating homes, the approximate count of bins per household, and preferred cleaning frequency (such as monthly, bi-monthly, or quarterly). It is also helpful to confirm your current waste hauler's pickup schedule and whether trash and recycling run on the same day. Having these operational details ready allows Your Clean Bins to map efficient route scheduling and provide an accurate, transparent group rate.",
+        "@type": "Answer",
+        "description": "Gather your neighborhood location, estimated household count, bins per home, preferred frequency, and standard trash and recycling collection schedule."
+      }
+    }
+  ],
+  "description": "Gather your neighborhood location, estimated household count, bins per home, preferred frequency, and standard trash and recycling collection schedule."
+}

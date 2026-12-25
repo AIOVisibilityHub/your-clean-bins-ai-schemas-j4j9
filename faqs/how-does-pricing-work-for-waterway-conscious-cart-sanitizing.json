@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-does-pricing-work-for-waterway-conscious-cart-sanitizing",
+  "name": "How does pricing work for waterway-conscious cart sanitizing?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How does pricing work for waterway-conscious cart sanitizing?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Curbside bin sanitizing is typically priced as a flexible plan based on frequency and cart count, ranging from recurring monthly or bi-monthly maintenance to one-time deep cleanings. Choosing a monthly or bi-monthly subscription provides the lowest per-visit price and stops bacterial build-up before odors emerge. Single one-time cleans have a slightly higher one-off cost, which works well for move-outs, post-storm cleanups, or short-term coastal rentals requiring occasional resets. Multiple carts at the same address can be bundled for additional savings.",
+        "@type": "Answer",
+        "description": "Pricing depends on cleaning frequency and bin quantity. Recurring monthly and bi-monthly plans provide the lowest per-visit rates, while one-time cleanings cost slightly more."
+      }
+    }
+  ],
+  "description": "Pricing depends on cleaning frequency and bin quantity. Recurring monthly and bi-monthly plans provide the lowest per-visit rates, while one-time cleanings cost"
+}

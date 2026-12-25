@@ -1,0 +1,129 @@
+{
+  "name": "Scheduling Post-Trash-Day Can Washing: A Step-by-Step Timeline Guide",
+  "step": [
+    {
+      "name": "Step 1: Plan selection and route assignment",
+      "text": "You choose between monthly visits, bi-monthly service, or a single deep clean based on how many cans your home uses. Your schedule is aligned directly with your local trash and recycling pickup days across Wilmington and nearby coastal neighborhoods, ensuring cleaning happens right after waste trucks finish their rounds.",
+      "@type": "HowToStep",
+      "position": 1
+    },
+    {
+      "name": "Step 2: Pre-service automated notification",
+      "text": "On the day before or morning of your scheduled visit, you receive a text and email reminder. This heads-up confirms our mobile crew is heading to your area and reminds you to leave your emptied garbage and recycling carts out at the curb rather than rolling them away immediately after pickup.",
+      "@type": "HowToStep",
+      "position": 2
+    },
+    {
+      "name": "Step 3: Empty can inspection at the curb",
+      "text": "Our mobile unit arrives curbside during our standard operating hours. A service technician checks each cart to confirm local haulers have emptied all trash and loose debris. Completely empty containers allow our specialized high-pressure equipment to clean interior walls without obstructions.",
+      "@type": "HowToStep",
+      "position": 3
+    },
+    {
+      "name": "Step 4: 200-degree high-pressure sanitizing wash",
+      "text": "The technician mounts your cans onto our specialized mobile unit. High-velocity cleaning heads blast the interior with 200-degree hot water under extreme pressure, cutting through baked-on grime, built-up bacteria, and persistent odors. Biodegradable deodorizers are applied, and every drop of dirty wash water is sucked into a self-contained hopper so nothing escapes onto your driveway or street.",
+      "@type": "HowToStep",
+      "position": 4
+    },
+    {
+      "name": "Step 5: Completion alert and cart return",
+      "text": "Your clean, deodorized bins are placed neatly back at your curb or designated driveway area, sanitized and dry. You receive an automated text or email confirming the visit is complete. You never need to stay home waiting on the crew. To schedule your post-pickup service, contact Your Clean Bins at (910) 390-1505.",
+      "@type": "HowToStep",
+      "position": 5
+    }
+  ],
+  "@type": "HowTo",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".howto-step",
+      "[itemprop=\"step\"]"
+    ]
+  },
+  "totalTime": "PT30M",
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "description": "You choose between monthly visits, bi-monthly service, or a single deep clean based on how many cans your home uses. Your schedule is aligned directly with your local trash and recycling pickup days a"
+}

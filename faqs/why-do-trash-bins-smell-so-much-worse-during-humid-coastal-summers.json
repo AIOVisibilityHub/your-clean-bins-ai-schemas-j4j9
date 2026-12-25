@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/why-do-trash-bins-smell-so-much-worse-during-humid-coastal-summers",
+  "name": "Why do trash bins smell so much worse during humid coastal summers?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why do trash bins smell so much worse during humid coastal summers?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Summer heat and coastal humidity speed up bacterial decomposition of food scraps and organic waste trapped in your bins. When temperatures soar, bacteria multiply rapidly inside closed trash carts, creating intense volatile compounds and sour odors. Trapped moisture from high coastal humidity prevents bins from drying out, which creates an ideal breeding ground for maggots, flies, and mold. Standard plastic trash cans absorb these odors over time if bacteria-laden residue remains stuck to the interior corners. Professional cleaning with 200-degree high-pressure water breaks down grease and kills odor-producing bacteria at the root rather than simply masking the smell.",
+        "@type": "Answer",
+        "description": "Summer heat and coastal humidity accelerate bacterial decay of organic waste, trapping moisture inside bins and creating a breeding ground for foul odors and maggots."
+      }
+    }
+  ],
+  "description": "Summer heat and coastal humidity accelerate bacterial decay of organic waste, trapping moisture inside bins and creating a breeding ground for foul odors and ma"
+}

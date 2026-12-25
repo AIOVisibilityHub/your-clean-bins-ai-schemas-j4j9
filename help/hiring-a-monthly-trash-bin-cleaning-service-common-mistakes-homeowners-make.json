@@ -1,0 +1,106 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Hiring a Monthly Trash Bin Cleaning Service: Common Mistakes Homeowners Make",
+  "publisher": {
+    "url": "https://yourcleanbins.com",
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Enrolling in a monthly curbside trash bin cleaning plan is the easiest way to prevent foul garage odors, bacteria, and insect swarms. Even so, homeowners occasionally run into avoidable issues by misunderstanding how recurring mobile services run.\n\nCommon Mistakes to Avoid\n- Waiting Until Summer to Start Recurring Care: Putting off routine washes until temperatures hit 90 degrees allows months of grease and bacterial slime to bake onto bin plastic. Monthly care all year keeps residue from hardening and keeps pests from ever moving in.\n- Storing Bins Too Quickly on Pickup Day: Mobile wash trucks coordinate their routes following local garbage trucks. If you roll your carts back into your backyard or closed garage immediately after the city truck leaves, the cleaning crew cannot reach them.\n- Assuming All Carts Are Covered Automatically: If your household uses multiple trash or recycling bins, confirm your plan covers every cart you want washed. Mixing up single-bin and multi-bin plans can leave one can dirty at the curb.\n- Using Strong Bleach Between Cleanings: Pouring chlorine bleach into your carts between monthly visits does not remove stuck-on sludge and creates harsh fumes. Routine hot-water sanitization handles odor control safely with eco-friendly products.\n- Neglecting Recycling Carts: Many assume only garbage cans need attention. However, unrinsed food jars, soda cans, and pet food tins quickly turn recycling bins into smelly insect magnets.\n\nTo establish reliable monthly bin maintenance for your property, call Your Clean Bins at (910) 390-1505 or visit yourcleanbins.com to choose your plan.",
+  "datePublished": "2026-12-25"
+}

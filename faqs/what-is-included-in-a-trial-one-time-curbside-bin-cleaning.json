@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/what-is-included-in-a-trial-one-time-curbside-bin-cleaning",
+  "name": "What is included in a trial one-time curbside bin cleaning?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What is included in a trial one-time curbside bin cleaning?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A trial one-time curbside bin cleaning is a single visit where specialized mobile equipment washes, sanitizes, and deodorizes your trash or recycling cans right at the curb. We lift the bins into a self-contained hopper and spray the interior with 200-degree high-pressure hot water alongside biodegradable deodorizers. This process eliminates stuck-on debris, bacteria, and strong odors without requiring you to spray out the containers by hand. Once cleaned, the cans are set back at your curb. All dirty runoff is captured in our mobile unit, keeping wastewater off your driveway and away from coastal storm drains.",
+        "@type": "Answer",
+        "description": "A trial one-time cleaning is a single curbside visit using 200-degree high-pressure water and biodegradable products to sanitize, deodorize, and clean your bins with full wastewater containment."
+      }
+    }
+  ],
+  "description": "A trial one-time cleaning is a single curbside visit using 200-degree high-pressure water and biodegradable products to sanitize, deodorize, and clean your bins"
+}

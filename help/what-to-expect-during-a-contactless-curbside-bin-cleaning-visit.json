@@ -1,0 +1,129 @@
+{
+  "name": "What to Expect During a Contactless Curbside Bin Cleaning Visit",
+  "step": [
+    {
+      "name": "Step 1: Scheduling and Service Notification",
+      "text": "You choose a monthly, bi-monthly, or one-time cleaning plan online or over the phone. Ahead of your service date, you receive automated text and email notifications confirming the arrival window so you know exactly when our mobile wash unit will be in your neighborhood. This stage takes just a couple of minutes to set up.",
+      "@type": "HowToStep",
+      "position": 1
+    },
+    {
+      "name": "Step 2: Curbside Waste Collection",
+      "text": "On your regular municipal pickup day, your waste management company empties your trash and recycling carts as usual. You simply leave your emptied cans out at the curb where they sit waiting for our cleaning crew, meaning you do not need to alter your morning routine or stay home.",
+      "@type": "HowToStep",
+      "position": 2
+    },
+    {
+      "name": "Step 3: 200-Degree Curbside Wash Cycle",
+      "text": "Our mobile cleaning vehicle pulls up alongside your curb shortly after your bins have been emptied. A technician places your cans onto specialized lifting equipment, lifting them over a self-contained hopper. High-pressure wash heads blast the interior and exterior using 200-degree hot water and biodegradable deodorizing solutions, dissolving grime in just a few minutes per bin.",
+      "@type": "HowToStep",
+      "position": 3
+    },
+    {
+      "name": "Step 4: Self-Contained Wastewater Collection",
+      "text": "While the wash heads scour away built-up gunk and bacteria, every drop of dirty wastewater drains directly into our onboard storage tank. Not a single gallon of greasy residue touches your driveway, yard, or local storm drains, keeping coastal waterways safe. This containment happens simultaneously during the wash cycle.",
+      "@type": "HowToStep",
+      "position": 4
+    },
+    {
+      "name": "Step 5: Completion Alert and Clean Return",
+      "text": "Once the cans are sparkling clean, sanitized, and deodorized, our technician places them securely back on your curb or designated apron. You receive an instant completion message letting you know the job is done, allowing you to wheel fresh, clean bins back into your garage at your convenience. Ready to take bin cleaning off your weekend chore list? Visit yourcleanbins.com or call (910) 390-1505 to book your contactless curbside service with Your Clean Bins today.",
+      "@type": "HowToStep",
+      "position": 5
+    }
+  ],
+  "@type": "HowTo",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".howto-step",
+      "[itemprop=\"step\"]"
+    ]
+  },
+  "totalTime": "PT30M",
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "description": "You choose a monthly, bi-monthly, or one-time cleaning plan online or over the phone. Ahead of your service date, you receive automated text and email notifications confirming the arrival window so yo"
+}

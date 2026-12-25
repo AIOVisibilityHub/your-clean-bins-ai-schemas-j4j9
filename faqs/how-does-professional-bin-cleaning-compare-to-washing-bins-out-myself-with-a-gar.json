@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-does-professional-bin-cleaning-compare-to-washing-bins-out-myself-with-a-gar",
+  "name": "How does professional bin cleaning compare to washing bins out myself with a garden hose?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How does professional bin cleaning compare to washing bins out myself with a garden hose?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Hosing bins out on a driveway washes dirty, contaminated runoff into local storm drains or your lawn, and cold tap water cannot melt sticky grime or kill odor-causing bacteria. Your Clean Bins uses specialized mobile equipment that cleans with 200-degree hot water under high pressure. All dirty wastewater is fully contained inside a built-in hopper on the truck and hauled away for safe disposal, keeping your property clean and protecting coastal waterways.",
+        "@type": "Answer",
+        "description": "Garden hoses use cold water that leaves bacteria behind and washes dirty runoff into storm drains. Professional service uses 200-degree water and captures all wastewater safely."
+      }
+    }
+  ],
+  "description": "Garden hoses use cold water that leaves bacteria behind and washes dirty runoff into storm drains. Professional service uses 200-degree water and captures all w"
+}

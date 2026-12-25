@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-does-mobile-bin-cleaning-capture-wastewater-so-it-does-not-enter-storm-drain",
+  "name": "How does mobile bin cleaning capture wastewater so it does not enter storm drains?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How does mobile bin cleaning capture wastewater so it does not enter storm drains?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Your Clean Bins uses specialized mobile wash trucks equipped with self-contained collection hoppers. When your trash or recycling cart is lifted and blasted with 200-degree high-pressure hot water, the dirty water falls directly into the onboard holding tank rather than spilling onto the ground. This closed-loop system captures all slurry, grease, bacteria, and residue inside the truck. Once cleaning is complete, the stored wastewater is hauled away and discharged at an approved disposal facility, leaving your driveway clean and dry without any runoff entering local storm drains.",
+        "@type": "Answer",
+        "description": "Specialized mobile wash trucks lift bins over an onboard hopper that catches all wastewater and debris, containing it completely for off-site disposal."
+      }
+    }
+  ],
+  "description": "Specialized mobile wash trucks lift bins over an onboard hopper that catches all wastewater and debris, containing it completely for off-site disposal."
+}

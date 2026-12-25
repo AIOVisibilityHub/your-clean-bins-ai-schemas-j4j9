@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/when-do-i-need-to-schedule-professional-cart-sanitizing",
+  "name": "When do I need to schedule professional cart sanitizing?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "When do I need to schedule professional cart sanitizing?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "You should consider professional waterway-conscious cleaning when you notice foul odors, sticky residues, fly swarms, or maggots, especially during humid summer months when heat accelerates bacterial growth. Routine cleanings are also helpful after seafood boils or raw meat packaging has sat inside carts. If your property is situated near retention ponds, coastal marshes, or storm drains, scheduling service ensures you eliminate pests and health hazards without accidentally flushing biological waste into the surrounding ecosystem.",
+        "@type": "Answer",
+        "description": "Schedule service when bins develop bad odors, sticky residue, or flies, or whenever you want to clean them without sending dirty runoff into nearby storm drains."
+      }
+    }
+  ],
+  "description": "Schedule service when bins develop bad odors, sticky residue, or flies, or whenever you want to clean them without sending dirty runoff into nearby storm drains"
+}

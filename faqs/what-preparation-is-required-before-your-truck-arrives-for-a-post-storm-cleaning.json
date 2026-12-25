@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/what-preparation-is-required-before-your-truck-arrives-for-a-post-storm-cleaning",
+  "name": "What preparation is required before your truck arrives for a post-storm cleaning?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What preparation is required before your truck arrives for a post-storm cleaning?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "You must confirm that your local waste collector has fully emptied both trash and recycling carts before our arrival. Our curbside wash system utilizes automated lifting mechanisms that require completely empty containers. If floodwater, spoiled freezer contents, or storm debris remain inside when our mobile unit arrives, we cannot wash the carts. If you notice remaining yard debris or heavy silt at the bottom, remove it prior to service so our 200-degree high-pressure wash heads can sanitize all interior walls effectively.",
+        "@type": "Answer",
+        "description": "Ensure all trash, spoiled food, and flood debris are completely emptied by your waste hauler before our truck arrives, as our equipment requires empty bins to wash them."
+      }
+    }
+  ],
+  "description": "Ensure all trash, spoiled food, and flood debris are completely emptied by your waste hauler before our truck arrives, as our equipment requires empty bins to w"
+}

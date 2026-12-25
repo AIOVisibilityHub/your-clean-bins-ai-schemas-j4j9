@@ -1,0 +1,106 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Year-Round Coastal Bin Care: Mistakes to Avoid When Managing Coastal Can Odors",
+  "publisher": {
+    "url": "https://yourcleanbins.com",
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Coastal North Carolina communities face intense sunlight, heavy humidity, and marsh moisture, which make outdoor waste bins notoriously difficult to keep fresh. Homeowners who try to tackle can maintenance on their own often run into recurring problems by relying on methods that backfire in a coastal environment.\n\nCommon Mistakes to Avoid:\n- Stopping service during cooler months: While summer heat intensifies smells, coastal dampness and fall rain keep bacterial grime thriving in dark plastic bins all winter long.\n- Flooding cans with garden hose water: Filling carts with garden hose water without heat leaves standing moisture behind, encouraging mildew and sour smells while failing to sanitize grease.\n- Discharging dirty runoff toward storm drains: Allowing rinse water to escape down driveways sends contaminants directly into sensitive coastal waterways and local wetlands.\n- Masking odors with chemical sprays: Scented household sprays only cover surface odors temporarily without removing the underlying bacterial film stuck to plastic corners.\n- Storing unwashed bins in closed garages: Trapping uncleaned bins inside hot garages during warm coastal afternoons allows odors and airborne bacteria to seep into indoor entryways.\n\nWhat Can Change the Right Choice:\nSelecting an ongoing bi-monthly or monthly curbside plan prevents grime from hardening against plastic liners season after season. Using 200-degree water and contained wastewater capture protects local waterways while preserving your home's curb appeal. For reliable year-round coastal bin care, reach out to Your Clean Bins at (910) 390-1505 to discuss your property's needs.",
+  "datePublished": "2026-12-25"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-should-a-townhome-resident-choose-between-monthly-bi-monthly-and-one-time-bi",
+  "name": "How should a townhome resident choose between monthly, bi-monthly, and one-time bin cleaning?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How should a townhome resident choose between monthly, bi-monthly, and one-time bin cleaning?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Choosing the right frequency depends on household size, how frequently you cook, and community storage rules. Monthly service is recommended for coastal North Carolina communities where summer heat and humidity quickly accelerate odors, bacteria, and pest attraction inside attached garages. Bi-monthly service works well for smaller townhome households with lower waste volumes who still want proactive maintenance. One-time deep cleanings are ideal for move-ins, move-outs, or after major events when carts have developed heavy, stubborn buildup.",
+        "@type": "Answer",
+        "description": "Monthly plans are best for preventing heat-driven odors and pests in attached garages; bi-monthly suits lighter waste; one-time works for deep cleanups."
+      }
+    }
+  ],
+  "description": "Monthly plans are best for preventing heat-driven odors and pests in attached garages; bi-monthly suits lighter waste; one-time works for deep cleanups."
+}

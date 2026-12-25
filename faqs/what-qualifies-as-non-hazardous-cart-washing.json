@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/what-qualifies-as-non-hazardous-cart-washing",
+  "name": "What qualifies as non-hazardous cart washing?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What qualifies as non-hazardous cart washing?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Non-hazardous cart washing cleans residential trash and recycling bins soiled with everyday organic debris, food residues, liquids, and grime. It specifically excludes containers with hazardous waste, wet paint, motor oil, chemical solvents, or medical refuse, which require regulated disposal. Your Clean Bins treats non-hazardous household waste buildup using 200-degree high-pressure hot water and biodegradable deodorizing products. This system breaks down sticky organic residues and eliminates odors while keeping your carts and surrounding property free of toxic chemical runoff.",
+        "@type": "Answer",
+        "description": "Non-hazardous cart washing cleans everyday household trash and recycling grime, excluding toxic materials like paint, motor oil, or hazardous industrial chemicals."
+      }
+    }
+  ],
+  "description": "Non-hazardous cart washing cleans everyday household trash and recycling grime, excluding toxic materials like paint, motor oil, or hazardous industrial chemica"
+}

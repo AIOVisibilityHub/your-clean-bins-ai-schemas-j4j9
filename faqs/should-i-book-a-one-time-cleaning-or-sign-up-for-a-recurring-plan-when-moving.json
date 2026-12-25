@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/should-i-book-a-one-time-cleaning-or-sign-up-for-a-recurring-plan-when-moving",
+  "name": "Should I book a one-time cleaning or sign up for a recurring plan when moving?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Should I book a one-time cleaning or sign up for a recurring plan when moving?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A one-time move-out service removes existing grime, whereas a recurring subscription maintains cleanliness and prevents smells from rebuilding. If your goal is simply to return rental property bins in pristine condition or satisfy a closing checklist, a one-time visit is typically all you need. However, if you are settling into a new home, moving to an ongoing monthly or bi-monthly plan helps control pests and coastal humidity odors year-round. Choosing a recurring plan lowers the cost per visit compared to booking individual one-off appointments.",
+        "@type": "Answer",
+        "description": "Book a one-time clean to prepare bins for move-out or immediate move-in. Choose a recurring monthly or bi-monthly plan if you want to keep bins odor-free in your new home year-round."
+      }
+    }
+  ],
+  "description": "Book a one-time clean to prepare bins for move-out or immediate move-in. Choose a recurring monthly or bi-monthly plan if you want to keep bins odor-free in you"
+}

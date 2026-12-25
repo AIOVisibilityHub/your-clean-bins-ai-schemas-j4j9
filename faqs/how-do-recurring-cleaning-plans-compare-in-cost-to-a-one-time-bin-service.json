@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-do-recurring-cleaning-plans-compare-in-cost-to-a-one-time-bin-service",
+  "name": "How do recurring cleaning plans compare in cost to a one-time bin service?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do recurring cleaning plans compare in cost to a one-time bin service?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Pricing depends on the number of bins you need washed and whether you select a recurring service plan or a single visit. Recurring options, such as monthly or bi-monthly cleanings, provide the lowest cost per visit because consistent maintenance prevents heavy build-up and speeds up cleaning cycles. A one-time deep cleaning requires more water and time to break down months of compacted residue, making it a higher single cost. Choosing a recurring plan also ensures your bins receive steady deodorizing throughout warm summer months.",
+        "@type": "Answer",
+        "description": "Recurring monthly or bi-monthly plans offer a lower per-cleaning rate than a one-time deep clean, which requires more time and intensive washing to clear heavy residue."
+      }
+    }
+  ],
+  "description": "Recurring monthly or bi-monthly plans offer a lower per-cleaning rate than a one-time deep clean, which requires more time and intensive washing to clear heavy"
+}

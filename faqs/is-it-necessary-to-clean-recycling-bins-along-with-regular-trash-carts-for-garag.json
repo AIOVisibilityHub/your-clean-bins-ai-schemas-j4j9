@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/is-it-necessary-to-clean-recycling-bins-along-with-regular-trash-carts-for-garag",
+  "name": "Is it necessary to clean recycling bins along with regular trash carts for garage compliance?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is it necessary to clean recycling bins along with regular trash carts for garage compliance?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, Your Clean Bins cleans both residential trash carts and recycling bins. Even though recycling bins are meant for dry goods, unrinsed soda cans, milk jugs, food containers, and cardboard absorb moisture and spoil quickly in warm garages. Sanitizing both bins at the curb ensures that sticky syrups and mold spores are washed away, keeping your entire garage storage area odor-free and compliant with community rules.",
+        "@type": "Answer",
+        "description": "Yes. Residue from unrinsed cans, bottles, and food containers attracts pests and creates stubborn odors in recycling bins when stored inside enclosed garages."
+      }
+    }
+  ],
+  "description": "Yes. Residue from unrinsed cans, bottles, and food containers attracts pests and creates stubborn odors in recycling bins when stored inside enclosed garages."
+}

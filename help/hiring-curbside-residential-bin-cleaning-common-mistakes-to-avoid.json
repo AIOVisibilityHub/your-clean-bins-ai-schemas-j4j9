@@ -1,0 +1,106 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Hiring Curbside Residential Bin Cleaning: Common Mistakes to Avoid",
+  "publisher": {
+    "url": "https://yourcleanbins.com",
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Hiring a curbside residential bin cleaning service seems straightforward, but choosing the wrong provider or mishandling the service day can lead to poor results or wasted money. Steering clear of common pitfalls helps you get clean, sanitized carts with zero hassle.\n\nCommon Mistakes to Avoid\n- Hosing Bins Out With Cold Garden Hoses: Many homeowners attempt a quick rinse themselves, but cold water merely spreads bacteria around and creates foul-smelling puddles on your driveway. A professional service uses 200-degree high-pressure hot water to strip away grime and sanitize properly.\n- Overlooking Wastewater Containment: Letting grease, rotting food residue, and chemical cleaners drain into your lawn or street storm drains harms local coastal waterways. Always choose a provider that captures all wastewater inside a self-contained system.\n- Forgetting to Leave Bins Curbside After Trash Pickup: The cleaning crew arrives after your waste hauler empties the carts. Pulling your cans into the garage right away prevents the mobile wash truck from servicing them.\n- Leaving Loose Trash Bags in the Carts: Technicians need empty bins to lift and wash them effectively. Make sure your bins are fully tipped and emptied by your local waste collector beforehand.\n- Choosing Harsh Chemical Treatments: Blasting plastic cans with heavy bleach or synthetic fragrances masks odors temporarily and leaves harsh chemical residue behind. Look for eco-safe, biodegradable deodorizing products instead.\n\nIf you are ready for dependable, eco-friendly curbside cleaning across Wilmington and nearby coastal neighborhoods, contact Your Clean Bins at (910) 390-1505 or visit yourcleanbins.com to set up service.",
+  "datePublished": "2026-12-25"
+}

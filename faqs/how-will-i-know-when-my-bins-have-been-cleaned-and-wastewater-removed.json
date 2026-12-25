@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-will-i-know-when-my-bins-have-been-cleaned-and-wastewater-removed",
+  "name": "How will I know when my bins have been cleaned and wastewater removed?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How will I know when my bins have been cleaned and wastewater removed?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, automated text and email notifications keep you informed before and after each service visit. You will receive an alert letting you know your scheduled service window so you remember to leave your empty bins at the curb. Once our technician finishes pressure-washing, sanitizing, and deodorizing your carts, you receive a completion notification. This lets you know your bins are ready to be rolled back up to your garage or side yard without having to wait around or monitor the street.",
+        "@type": "Answer",
+        "description": "You receive automated text and email notifications both before our truck arrives and immediately after your bins are cleaned and sanitized."
+      }
+    }
+  ],
+  "description": "You receive automated text and email notifications both before our truck arrives and immediately after your bins are cleaned and sanitized."
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/why-should-i-hire-a-professional-bin-cleaner-instead-of-hosing-out-the-cans-myse",
+  "name": "Why should I hire a professional bin cleaner instead of hosing out the cans myself?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why should I hire a professional bin cleaner instead of hosing out the cans myself?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Emptying bins yourself with a garden hose only moves cold water and pushes greasy sludge, bacteria, and foul runoff straight into your driveway, yard, or local storm drains. Professional sanitizing uses 200-degree hot water under extreme pressure to break down stuck-on residue and kill odor-causing bacteria efficiently. Furthermore, Your Clean Bins captures all contaminated wash water inside an on-truck holding tank for safe disposal, protecting coastal waterways while saving you the time and mess of scrubbing bins during a move.",
+        "@type": "Answer",
+        "description": "Professional cleaning uses 200-degree water to eliminate bacteria and traps all dirty wastewater on-truck, preventing foul runoff from entering driveways or coastal storm drains."
+      }
+    }
+  ],
+  "description": "Professional cleaning uses 200-degree water to eliminate bacteria and traps all dirty wastewater on-truck, preventing foul runoff from entering driveways or coa"
+}

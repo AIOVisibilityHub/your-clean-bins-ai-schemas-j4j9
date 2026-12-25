@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/will-your-clean-bins-haul-away-extra-storm-debris-or-uncollected-trash-bags",
+  "name": "Will Your Clean Bins haul away extra storm debris or uncollected trash bags?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Will Your Clean Bins haul away extra storm debris or uncollected trash bags?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Our post-storm service focuses exclusively on cleaning, sanitizing, and deodorizing the carts themselves; we cannot haul away household trash, yard waste, or building debris. Your municipal or private utility provider must collect and empty all contents before we can wash the container. If tree limbs, construction materials, or bags of spoiled groceries remain packed inside your carts, our mechanical lift cannot cycle them into the wash bay. Call us as soon as your hauler completes pickup.",
+        "@type": "Answer",
+        "description": "No, we do not haul away trash or storm debris. Your bins must be completely emptied by your local waste collector before our mobile truck can wash and sanitize them."
+      }
+    }
+  ],
+  "description": "No, we do not haul away trash or storm debris. Your bins must be completely emptied by your local waste collector before our mobile truck can wash and sanitize"
+}

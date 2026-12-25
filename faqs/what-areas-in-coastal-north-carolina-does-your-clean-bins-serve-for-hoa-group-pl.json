@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/what-areas-in-coastal-north-carolina-does-your-clean-bins-serve-for-hoa-group-pl",
+  "name": "What areas in coastal North Carolina does Your Clean Bins serve for HOA group plans?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What areas in coastal North Carolina does Your Clean Bins serve for HOA group plans?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Your Clean Bins provides group and HOA curbside bin cleaning across Wilmington and nearby coastal communities, including Leland, Belville, Navassa, and Wrightsville Beach. We also accommodate neighborhood programs across the broader Cape Fear region, such as Carolina Beach, Kure Beach, Hampstead, Southport, and Oak Island. Service availability for community-wide plans depends on route logistics and scheduled trash pickup days in each municipality, so boards should reach out to verify specific neighborhood route scheduling.",
+        "@type": "Answer",
+        "description": "We serve HOAs across Wilmington, Leland, Belville, Navassa, Wrightsville Beach, and surrounding coastal towns throughout the greater Cape Fear area."
+      }
+    }
+  ],
+  "description": "We serve HOAs across Wilmington, Leland, Belville, Navassa, Wrightsville Beach, and surrounding coastal towns throughout the greater Cape Fear area."
+}

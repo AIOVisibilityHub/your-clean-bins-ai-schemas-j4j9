@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/when-do-i-need-a-one-time-bin-cleaning-instead-of-a-recurring-plan",
+  "name": "When do I need a one-time bin cleaning instead of a recurring plan?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "When do I need a one-time bin cleaning instead of a recurring plan?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A one-time deep clean is ideal when preparing for a move, clearing out severe maggots or pest activity, after holiday gatherings, or as an annual reset. It is also common for coastal rental properties that see heavy turnover during peak summer months. If your bins only become unbearable occasionally, a single service gives you an immediate sanitary reset. However, if your household generates consistent food scraps or yard waste that attracts coastal flies and persistent odors, you may find that scheduling recurring monthly or bi-monthly service offers better long-term odor control and lower cost per visit.",
+        "@type": "Answer",
+        "description": "Choose a one-time cleaning for move-outs, severe odor or pest flare-ups, or seasonal resets. Ongoing odor issues are usually better handled by monthly or bi-monthly plans."
+      }
+    }
+  ],
+  "description": "Choose a one-time cleaning for move-outs, severe odor or pest flare-ups, or seasonal resets. Ongoing odor issues are usually better handled by monthly or bi-mon"
+}

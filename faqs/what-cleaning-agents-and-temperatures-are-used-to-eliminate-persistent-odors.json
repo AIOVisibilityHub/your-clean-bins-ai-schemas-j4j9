@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/what-cleaning-agents-and-temperatures-are-used-to-eliminate-persistent-odors",
+  "name": "What cleaning agents and temperatures are used to eliminate persistent odors?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What cleaning agents and temperatures are used to eliminate persistent odors?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "High-pressure hot water heated to 200 degrees breaks down grease, residue, and organic sludge while killing foul-smelling bacteria without harsh synthetic pollutants. Your Clean Bins pairs this thermal sanitizing with biodegradable deodorizing products that leave bins fresh without creating chemical hazards for guests, pets, or coastal surroundings. Using hot water also eliminates the need for bleach or toxic chemicals that could damage carts or seep into local soil during traditional manual washing.",
+        "@type": "Answer",
+        "description": "Bins are sanitized using 200-degree high-pressure hot water and eco-friendly biodegradable deodorizers that kill odor-causing bacteria without harsh chemicals."
+      }
+    }
+  ],
+  "description": "Bins are sanitized using 200-degree high-pressure hot water and eco-friendly biodegradable deodorizers that kill odor-causing bacteria without harsh chemicals."
+}

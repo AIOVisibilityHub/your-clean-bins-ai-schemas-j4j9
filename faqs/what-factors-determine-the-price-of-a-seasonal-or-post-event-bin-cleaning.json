@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/what-factors-determine-the-price-of-a-seasonal-or-post-event-bin-cleaning",
+  "name": "What factors determine the price of a seasonal or post-event bin cleaning?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What factors determine the price of a seasonal or post-event bin cleaning?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Pricing depends on whether you book a standalone one-time deep clean or enroll in a recurring monthly or bi-monthly plan, as well as how many trash and recycling bins you need serviced. One-time visits provide maximum flexibility when dealing with short-term messes from events, move-outs, or spring cleaning. In contrast, recurring plans spread maintenance out at a lower cost per visit. You can also take advantage of neighborhood group options if several nearby homes schedule post-event cleanings together.",
+        "@type": "Answer",
+        "description": "Cost depends on whether you choose a single deep clean or a recurring plan, the total number of bins, and whether you book individually or through neighborhood group rates."
+      }
+    }
+  ],
+  "description": "Cost depends on whether you choose a single deep clean or a recurring plan, the total number of bins, and whether you book individually or through neighborhood"
+}

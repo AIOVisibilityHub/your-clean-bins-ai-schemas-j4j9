@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-is-move-in-and-move-out-bin-sanitizing-priced",
+  "name": "How is move-in and move-out bin sanitizing priced?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How is move-in and move-out bin sanitizing priced?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The cost depends on the number of carts being sanitized and whether you choose a one-time service or an ongoing plan. Customers can clean single or multiple garbage and recycling carts in a single visit. A one-time move-in or move-out deep cleaning carries a single flat fee, while enrolling in recurring monthly or bi-monthly service offers a discounted rate per cleaning. Because pricing depends on bin count and cleaning frequency, reviewing your options when booking ensures you pick the best fit.",
+        "@type": "Answer",
+        "description": "Pricing is based on the total number of bins cleaned and whether you select a one-time deep clean or enroll in a recurring monthly or bi-monthly service plan."
+      }
+    }
+  ],
+  "description": "Pricing is based on the total number of bins cleaned and whether you select a one-time deep clean or enroll in a recurring monthly or bi-monthly service plan."
+}

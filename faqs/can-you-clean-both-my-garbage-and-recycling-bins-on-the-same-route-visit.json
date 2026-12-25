@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/can-you-clean-both-my-garbage-and-recycling-bins-on-the-same-route-visit",
+  "name": "Can you clean both my garbage and recycling bins on the same route visit?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can you clean both my garbage and recycling bins on the same route visit?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Our trucks clean both standard residential trash carts and municipal recycling bins on scheduled route days. You can select service for a single trash cart or bundle multiple garbage and recycling containers. While trash bins typically accumulate food waste, grease, and bacteria, recycling bins frequently suffer from sticky beverage residues, milk spills, and foul odors that attract pests. Cleaning all household bins together ensures that insect breeding cycles and unpleasant smells are stopped completely across your entire curbside setup.",
+        "@type": "Answer",
+        "description": "Yes, our mobile units can sanitize both household trash and recycling carts during the same curbside service stop."
+      }
+    }
+  ],
+  "description": "Yes, our mobile units can sanitize both household trash and recycling carts during the same curbside service stop."
+}

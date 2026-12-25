@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/can-hoas-or-neighborhood-groups-in-wilmington-and-leland-schedule-group-bin-resc",
+  "name": "Can HOAs or neighborhood groups in Wilmington and Leland schedule group bin rescues?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can HOAs or neighborhood groups in Wilmington and Leland schedule group bin rescues?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, HOAs, property managers, and neighborhood groups in Wilmington and Leland can coordinate multi-home bin rescue after storm delays. Group scheduling streamlines cleanup across entire subdivisions after county waste trucks finish their catch-up routes. Coordinating a neighborhood service day ensures curbs are cleared of foul odors and pest attractions all at once. Because our truck operates curbside with self-contained water capture, streets remain tidy and free of wash water runoff, making it an attractive option for communities with strict environmental guidelines.",
+        "@type": "Answer",
+        "description": "Yes, HOAs and neighborhood groups in Wilmington and Leland can schedule coordinated service to sanitize bins across entire streets once municipal collection resumes."
+      }
+    }
+  ],
+  "description": "Yes, HOAs and neighborhood groups in Wilmington and Leland can schedule coordinated service to sanitize bins across entire streets once municipal collection res"
+}

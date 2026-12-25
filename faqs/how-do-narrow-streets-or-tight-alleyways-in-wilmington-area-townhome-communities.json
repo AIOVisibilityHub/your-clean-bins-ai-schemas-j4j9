@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-do-narrow-streets-or-tight-alleyways-in-wilmington-area-townhome-communities",
+  "name": "How do narrow streets or tight alleyways in Wilmington-area townhome communities affect service?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do narrow streets or tight alleyways in Wilmington-area townhome communities affect service?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Townhome developments with narrow private lanes or limited turning radiuses are evaluated to confirm safe access for our mobile cleaning vehicle. We routinely serve communities across Wilmington, Leland, Wrightsville Beach, and Belville, accommodating diverse street layouts. When planning community-wide visits, our team reviews street widths, on-street parking congestion, and designated collection points. In developments with tight alleyways, scheduling on days with clear curb access or designated group staging pads ensures smooth, efficient sanitizing for every resident.",
+        "@type": "Answer",
+        "description": "We evaluate private roads and alleyways for vehicle clearance, coordinating staging areas or specific curb placements if lanes have limited access."
+      }
+    }
+  ],
+  "description": "We evaluate private roads and alleyways for vehicle clearance, coordinating staging areas or specific curb placements if lanes have limited access."
+}

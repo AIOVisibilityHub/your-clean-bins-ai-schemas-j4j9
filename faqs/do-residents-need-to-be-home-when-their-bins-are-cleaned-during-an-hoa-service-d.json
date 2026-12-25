@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/do-residents-need-to-be-home-when-their-bins-are-cleaned-during-an-hoa-service-d",
+  "name": "Do residents need to be home when their bins are cleaned during an HOA service day?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do residents need to be home when their bins are cleaned during an HOA service day?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "No, individual residents do not need to stay home for community cleaning days. All bin cleaning takes place curbside using mobile cleaning trucks. Homeowners only need to follow their normal schedule of placing trash and recycling carts at the street before garbage collection and leaving them out until our cleaning crew finishes. Your Clean Bins sends automated text and email notifications before and after each service visit, making it easy for residents to track when carts are ready to be rolled back to their garages.",
+        "@type": "Answer",
+        "description": "No, residents do not need to be home. They simply leave their emptied bins at the curb, and we send automated text and email notifications when the work is done."
+      }
+    }
+  ],
+  "description": "No, residents do not need to be home. They simply leave their emptied bins at the curb, and we send automated text and email notifications when the work is done"
+}

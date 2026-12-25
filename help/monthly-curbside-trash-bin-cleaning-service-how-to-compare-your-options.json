@@ -1,0 +1,106 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Monthly Curbside Trash Bin Cleaning Service: How to Compare Your Options",
+  "publisher": {
+    "url": "https://yourcleanbins.com",
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "When your household produces steady garbage every week, a one-off wash may not be enough to prevent bacteria buildup and recurring smells. Signing up for regular visits keeps your garage and curb sanitary, but evaluating service options requires weighing several practical factors.\n\nHow to Compare Your Options\n- Service Frequency and Household Size: A monthly plan delivers 12 cleanings a year, making it the ideal fit for busy families, pet owners, and households that store carts in attached garages. Lighter waste producers might weigh whether a bi-monthly schedule (6 visits a year) or occasional deep cleanings provide enough coverage.\n- Cleaning Temperature and Equipment: Verify whether the service uses commercial equipment capable of reaching 200-degree high-pressure water. High heat sanitizes and lifts grease naturally, whereas cold-water pressure washing often leaves bacterial film behind.\n- Environmental and Wastewater Safeguards: Coastal communities require careful water management. Make sure the provider collects every gallon of dirty wash water on their truck rather than letting toxic runoff flow into street gutters and storm drains.\n- Communication and Convenience: Look for providers that send automated text or email notifications before arrival and once the job is finished. You should never have to take time off work or wait around for technicians to finish.\n\nChoosing the right plan keeps your home smelling fresh all year long without any guesswork. To review monthly curbside plans in the Wilmington area, call Your Clean Bins at (910) 390-1505 or visit yourcleanbins.com.",
+  "datePublished": "2026-12-25"
+}

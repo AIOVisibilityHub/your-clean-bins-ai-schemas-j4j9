@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/what-preparation-is-needed-before-our-bins-are-sanitized-at-the-curb",
+  "name": "What preparation is needed before our bins are sanitized at the curb?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What preparation is needed before our bins are sanitized at the curb?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Before your scheduled cleaning visit, ensure your trash and recycling carts have been completely emptied by your local municipal waste hauler. Our mobile truck washes your bins right at the curb, so you do not need to be home or prepare hoses, water hookups, or power cords. Simply leave your empty carts at the street edge after garbage pickup. You will receive automated text and email notifications before the team arrives and right after your carts are fully sanitized.",
+        "@type": "Answer",
+        "description": "Make sure your bins are empty and leave them at the curb after trash collection. We bring our own water and equipment, so you do not need to be home."
+      }
+    }
+  ],
+  "description": "Make sure your bins are empty and leave them at the curb after trash collection. We bring our own water and equipment, so you do not need to be home."
+}

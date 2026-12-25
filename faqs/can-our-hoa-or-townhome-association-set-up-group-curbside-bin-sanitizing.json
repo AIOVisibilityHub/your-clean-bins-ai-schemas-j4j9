@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/can-our-hoa-or-townhome-association-set-up-group-curbside-bin-sanitizing",
+  "name": "Can our HOA or townhome association set up group curbside bin sanitizing?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can our HOA or townhome association set up group curbside bin sanitizing?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, Your Clean Bins offers group service options designed specifically for townhome communities, planned subdivisions, and HOAs across the Wilmington and Cape Fear region. Neighborhood coordinators or HOA boards can arrange community-wide cleanings for garbage and recycling carts. When communities coordinate service on shared trash collection days, it minimizes street traffic and simplifies scheduling for residents. To explore group options, reach out with your neighborhood size, bin count, and typical pickup schedules so our team can outline the most efficient route plan for your community.",
+        "@type": "Answer",
+        "description": "Yes, Your Clean Bins provides group service options for townhome neighborhoods and HOAs across the Wilmington and Cape Fear region."
+      }
+    }
+  ],
+  "description": "Yes, Your Clean Bins provides group service options for townhome neighborhoods and HOAs across the Wilmington and Cape Fear region."
+}

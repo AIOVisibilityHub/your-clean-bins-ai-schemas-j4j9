@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-does-same-day-neighborhood-pickup-route-bin-cleaning-work",
+  "name": "How does same-day neighborhood pickup-route bin cleaning work?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How does same-day neighborhood pickup-route bin cleaning work?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Same-day neighborhood route cleaning means our mobile truck arrives at your curb on the very same day your local waste hauler empties your trash or recycling bins. This schedule ensures your bins are completely empty before washing begins. You simply leave your empty carts out by the street after your normal morning collection. Our mobile unit lifts and sanitizes them right at the curb with 200-degree high-pressure water, and you receive text notifications before and after we finish, eliminating the hassle of coordinating separate service days.",
+        "@type": "Answer",
+        "description": "We clean your trash and recycling bins at the curb on your regular trash collection day, right after your local hauler empties them."
+      }
+    }
+  ],
+  "description": "We clean your trash and recycling bins at the curb on your regular trash collection day, right after your local hauler empties them."
+}

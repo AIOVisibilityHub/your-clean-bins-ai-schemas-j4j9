@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/what-is-the-process-for-curbside-bin-sanitizing-on-service-day",
+  "name": "What is the process for curbside bin sanitizing on service day?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What is the process for curbside bin sanitizing on service day?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Curbside cleaning occurs right at your curb on your scheduled service day after your trash or recycling has been emptied. A specialized mobile truck lifts the carts over an enclosed wash bay, blasting the interior with 200-degree water at high pressure alongside biodegradable deodorizers. All dirty runoff is captured directly in a self-contained hopper on the truck so nothing touches your driveway or street. You do not need to be home for the service; you will receive text and email notifications before and after each visit confirming your bins are clean and sanitized.",
+        "@type": "Answer",
+        "description": "Mobile trucks lift empty bins at your curb, cleaning them with 200-degree water and catching all wastewater inside a self-contained hopper. You do not need to be home."
+      }
+    }
+  ],
+  "description": "Mobile trucks lift empty bins at your curb, cleaning them with 200-degree water and catching all wastewater inside a self-contained hopper. You do not need to b"
+}

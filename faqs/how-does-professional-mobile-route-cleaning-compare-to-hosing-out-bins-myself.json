@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-does-professional-mobile-route-cleaning-compare-to-hosing-out-bins-myself",
+  "name": "How does professional mobile route cleaning compare to hosing out bins myself?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How does professional mobile route cleaning compare to hosing out bins myself?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Professional curbside cleaning is far more sanitary, powerful, and environmentally responsible than using a garden hose. Cold garden hose pressure merely spreads bacteria, sticky residues, and odors around without sterilizing surfaces. Your Clean Bins uses specialized mobile equipment spraying 200-degree high-pressure hot water alongside biodegradable deodorizers to kill stubborn germs. Additionally, home washing sends foul wastewater down your driveway and directly into neighborhood storm drains, whereas our self-contained mobile hopper captures every drop of dirty water for safe, compliant disposal.",
+        "@type": "Answer",
+        "description": "We sanitize carts with 200-degree hot water and capture all dirty runoff, whereas a cold garden hose only moves grime around and pollutes storm drains."
+      }
+    }
+  ],
+  "description": "We sanitize carts with 200-degree hot water and capture all dirty runoff, whereas a cold garden hose only moves grime around and pollutes storm drains."
+}

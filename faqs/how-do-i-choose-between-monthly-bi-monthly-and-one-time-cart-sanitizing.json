@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-do-i-choose-between-monthly-bi-monthly-and-one-time-cart-sanitizing",
+  "name": "How do I choose between monthly, bi-monthly, and one-time cart sanitizing?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I choose between monthly, bi-monthly, and one-time cart sanitizing?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "To pick the right plan, evaluate your household size, trash volume, and whether you frequently dispose of pet waste, seafood, or food scraps. Monthly plans work best for families, pet owners, and coastal properties where heat rapidly amplifies odors and bacteria. A bi-monthly plan provides a practical balance for lighter waste producers who want consistent cleanliness. If you only deal with seasonal muck or need an annual spring refresh, a one-time deep clean is the most sensible starting point.",
+        "@type": "Answer",
+        "description": "Choose monthly if you have high trash volume, pets, or food waste in warm weather. Choose bi-monthly for lighter maintenance, or a one-time deep clean for an occasional reset."
+      }
+    }
+  ],
+  "description": "Choose monthly if you have high trash volume, pets, or food waste in warm weather. Choose bi-monthly for lighter maintenance, or a one-time deep clean for an oc"
+}

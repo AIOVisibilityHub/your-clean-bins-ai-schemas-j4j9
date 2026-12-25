@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-is-the-cost-of-a-one-time-bin-cleaning-determined",
+  "name": "How is the cost of a one-time bin cleaning determined?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How is the cost of a one-time bin cleaning determined?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Pricing for a one-time deep clean depends on how many bins you want serviced during the visit. Customers can book a single trash can or add recycling and yard waste bins for an adjusted rate during the same stop. Because a one-time visit addresses months or years of accumulated grime, it involves a longer wash cycle and more intensive treatment than maintenance cleanings on a recurring schedule. You can select your exact bin count on our booking portal to see immediate, transparent pricing before scheduling your service.",
+        "@type": "Answer",
+        "description": "Cost is determined primarily by the number of bins scheduled for cleaning during the visit, with options to clean single or multiple household carts."
+      }
+    }
+  ],
+  "description": "Cost is determined primarily by the number of bins scheduled for cleaning during the visit, with options to clean single or multiple household carts."
+}

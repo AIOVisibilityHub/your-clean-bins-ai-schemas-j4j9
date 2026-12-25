@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/when-should-i-leave-my-bins-out-for-a-wastewater-capture-cleaning-visit",
+  "name": "When should I leave my bins out for a wastewater-capture cleaning visit?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "When should I leave my bins out for a wastewater-capture cleaning visit?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Curbside bin cleaning routes are scheduled around your regular trash and recycling pickup days. Simply leave your empty bins by the curb after your municipal waste hauler empties them. The mobile cleaning truck visits during business hours to wash, sanitize, deodorize, and capture all wastewater right at the street. You will receive automated text and email notifications before the truck arrives and once the job is finished, meaning you do not need to be home or wait outside while your bins are serviced.",
+        "@type": "Answer",
+        "description": "Leave your bins at the curb on your scheduled collection day after they have been emptied. You will receive text and email alerts before and after the visit."
+      }
+    }
+  ],
+  "description": "Leave your bins at the curb on your scheduled collection day after they have been emptied. You will receive text and email alerts before and after the visit."
+}

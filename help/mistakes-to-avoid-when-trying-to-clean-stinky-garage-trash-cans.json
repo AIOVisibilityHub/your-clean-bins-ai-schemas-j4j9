@@ -1,0 +1,106 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Mistakes to Avoid When Trying to Clean Stinky Garage Trash Cans",
+  "publisher": {
+    "url": "https://yourcleanbins.com",
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Keeping your garbage cans tucked neatly inside your garage protects your curb appeal and satisfies local neighborhood rules. But once warm coastal Carolina weather hits, trapped trash odors can seep right into your living space, making your mudroom and hallways unbearable. \n\nCommon Mistakes to Avoid\n- Hosing bins inside the garage or down the driveway: Garden hoses lack the heat needed to lift stuck grease, and rinsing them simply washes rancid grime and bacteria across your driveway or into municipal storm drains.\n- Relying on aerosol sprays or powdered baking soda: Surface deodorizers only mask sour odors for a few hours without stripping away the stubborn bacterial biofilm clinging to plastic corners.\n- Delaying sanitizing until maggots appear: Waiting until pest infestations take hold makes odor recovery far harder and risks bringing flies directly into your living quarters.\n- Closing the garage door without airflow: Confining hot, dirty plastic cans creates an oven effect that bakes trapped spills into porous materials.\n\nWhen you want your garage back without scrubbing filthy sludge yourself, calling in professional help makes all the difference. Your Clean Bins uses 200-degree hot water under high pressure to blast away stuck grime and sanitize bins curbside, capturing all dirty runoff safely. Call (910) 390-1505 or visit yourcleanbins.com to set up a regular visit.",
+  "datePublished": "2026-12-25"
+}

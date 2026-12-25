@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-should-sellers-prepare-their-carts-before-the-cleaning-truck-arrives",
+  "name": "How should sellers prepare their carts before the cleaning truck arrives?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How should sellers prepare their carts before the cleaning truck arrives?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Prior to service, confirm that your trash and recycling carts are completely empty of all debris, household waste, and bagged garbage. Bins cannot be cleaned if trash remains inside. Place the carts at the curb or the designated street pickup area by 8:00 AM on your service date. You do not need to supply garden hoses, water connections, or electrical cords, as the mobile cleaning vehicle carries its own water supply and collects all run-off automatically.",
+        "@type": "Answer",
+        "description": "Ensure all bins are completely empty of garbage and left curbside by 8:00 AM on your scheduled service day. No water or power hookups are required."
+      }
+    }
+  ],
+  "description": "Ensure all bins are completely empty of garbage and left curbside by 8:00 AM on your scheduled service day. No water or power hookups are required."
+}

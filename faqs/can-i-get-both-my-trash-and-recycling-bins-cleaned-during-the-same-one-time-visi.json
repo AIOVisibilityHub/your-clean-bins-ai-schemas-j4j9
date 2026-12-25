@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/can-i-get-both-my-trash-and-recycling-bins-cleaned-during-the-same-one-time-visi",
+  "name": "Can I get both my trash and recycling bins cleaned during the same one-time visit?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I get both my trash and recycling bins cleaned during the same one-time visit?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, you can schedule a one-time deep clean for multiple bins at once, including standard garbage carts, recycling bins, and yard waste containers. When booking, select the total count of bins you want cleaned so our crew allocates sufficient water and service time at your curb. Choosing to wash all household bins during a single appointment is often more practical, as bacteria and insects readily migrate between adjacent trash and recycling cans when stored together in driveways, garages, or side yards.",
+        "@type": "Answer",
+        "description": "Yes, you can schedule trash, recycling, and additional bins together in one appointment so all your carts are sanitized and deodorized at the same time."
+      }
+    }
+  ],
+  "description": "Yes, you can schedule trash, recycling, and additional bins together in one appointment so all your carts are sanitized and deodorized at the same time."
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/what-factors-determine-the-cost-of-interior-and-exterior-cart-washing",
+  "name": "What factors determine the cost of interior and exterior cart washing?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What factors determine the cost of interior and exterior cart washing?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Cost depends on the service frequency you select and the number of bins you want cleaned at your property. Recurring options, like monthly or bi-monthly plans, provide a lower cost per visit compared to scheduling standalone one-time deep cleans. Additionally, bundling both your trash and recycling carts on the same visit offers better overall value than cleaning a single cart alone. You can request exact pricing through our website based on your specific bin count.",
+        "@type": "Answer",
+        "description": "Pricing is determined by the number of bins serviced and whether you book a one-time deep clean or a recurring monthly or bi-monthly plan."
+      }
+    }
+  ],
+  "description": "Pricing is determined by the number of bins serviced and whether you book a one-time deep clean or a recurring monthly or bi-monthly plan."
+}

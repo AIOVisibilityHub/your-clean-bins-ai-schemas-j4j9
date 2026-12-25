@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/what-happens-to-the-dirty-wastewater-during-the-curbside-cleaning-process",
+  "name": "What happens to the dirty wastewater during the curbside cleaning process?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What happens to the dirty wastewater during the curbside cleaning process?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Our specialized mobile cleaning system contains all wastewater within an internal holding hopper on the truck. As we lift and pressure-wash your cans with 200-degree water, the dirty runoff drains directly into our self-contained recovery tank rather than hitting the ground. This closed-loop process protects your driveway surfaces and prevents oil, rotten food grease, and bacteria from entering local coastal storm drains or street gutters. Once the route is complete, we dispose of the graywater safely in accordance with environmental guidelines.",
+        "@type": "Answer",
+        "description": "All dirty wastewater is collected in a self-contained tank inside our mobile cleaning truck, keeping runoff out of your driveway and local storm drains."
+      }
+    }
+  ],
+  "description": "All dirty wastewater is collected in a self-contained tank inside our mobile cleaning truck, keeping runoff out of your driveway and local storm drains."
+}

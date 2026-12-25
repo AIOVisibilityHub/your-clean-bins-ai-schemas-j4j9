@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/what-do-i-need-to-prepare-before-my-move-in-or-move-out-bin-cleaning",
+  "name": "What do I need to prepare before my move-in or move-out bin cleaning?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What do I need to prepare before my move-in or move-out bin cleaning?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Schedule your cleaning service for your regular trash collection day or immediately after your bins have been fully emptied. Before our mobile unit arrives, ensure all personal items, moving boxes, packing materials, and household trash are removed from the carts. Carts must be empty for the 200-degree high-pressure wash system to reach every interior surface. Place the empty bins at the curb as you normally would, and ensure our wash truck has clear physical access to the street frontage.",
+        "@type": "Answer",
+        "description": "Empty all trash, packing debris, and personal items from the bins, then leave them curbside on your scheduled day with clear street access for the mobile cleaning truck."
+      }
+    }
+  ],
+  "description": "Empty all trash, packing debris, and personal items from the bins, then leave them curbside on your scheduled day with clear street access for the mobile cleani"
+}

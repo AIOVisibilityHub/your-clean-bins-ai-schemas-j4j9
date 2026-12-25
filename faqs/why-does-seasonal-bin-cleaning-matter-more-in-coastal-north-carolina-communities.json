@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/why-does-seasonal-bin-cleaning-matter-more-in-coastal-north-carolina-communities",
+  "name": "Why does seasonal bin cleaning matter more in coastal North Carolina communities?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why does seasonal bin cleaning matter more in coastal North Carolina communities?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Coastal heat, humidity, and coastal wildlife in areas like Wilmington and Wrightsville Beach accelerate bacterial growth and intensify odors, especially after events involving seafood boils or outdoor barbecues. Unwashed bins quickly attract raccoons, flies, and maggots in warm coastal weather. While inland bins may tolerate seasonal gaps, coastal properties often require prompt deep cleans or bi-monthly upkeep to keep organic matter from sticking to plastic interiors and creating persistent smells under high humidity.",
+        "@type": "Answer",
+        "description": "High coastal heat and humidity cause food waste, like seafood boil remnants, to spoil rapidly, creating intense odors and pest issues that require 200-degree sanitization."
+      }
+    }
+  ],
+  "description": "High coastal heat and humidity cause food waste, like seafood boil remnants, to spoil rapidly, creating intense odors and pest issues that require 200-degree sa"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/can-neighborhoods-or-hoas-set-up-group-bin-cleaning-plans-in-the-wilmington-area",
+  "name": "Can neighborhoods or HOAs set up group bin cleaning plans in the Wilmington area?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can neighborhoods or HOAs set up group bin cleaning plans in the Wilmington area?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, Your Clean Bins coordinates service routes with local neighborhood associations and HOAs across Wilmington, Leland, and surrounding Cape Fear communities. Group plans allow communities to streamline service days and keep shared streets and community dumpster areas free of foul odors and pest attractions. If your board or property management group wants to organize cart washing for multiple homes or common areas, we offer tailored group scheduling options.",
+        "@type": "Answer",
+        "description": "Yes, Your Clean Bins offers group service plans for neighborhoods and HOAs throughout Wilmington, Leland, and nearby Cape Fear coastal communities."
+      }
+    }
+  ],
+  "description": "Yes, Your Clean Bins offers group service plans for neighborhoods and HOAs throughout Wilmington, Leland, and nearby Cape Fear coastal communities."
+}

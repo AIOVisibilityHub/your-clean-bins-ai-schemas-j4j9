@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/what-preparation-is-required-before-our-townhome-bins-can-be-cleaned",
+  "name": "What preparation is required before our townhome bins can be cleaned?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What preparation is required before our townhome bins can be cleaned?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "To ensure successful service, bins must be completely empty of all bagged trash, loose debris, yard waste, and pet droppings prior to our arrival. Our 200-degree wash heads require clear access to interior surfaces to blast away bacteria and residue. If your townhome association uses shared collection corrals or alleys, ensure your cart is clearly placed along the accessible curbside where our mobile cleaning vehicle operates. We handle all sanitizing and deodorizing right inside our specialized hopper.",
+        "@type": "Answer",
+        "description": "Ensure carts are completely empty of all waste and left along the accessible curbside where collection trucks run on your scheduled service date."
+      }
+    }
+  ],
+  "description": "Ensure carts are completely empty of all waste and left along the accessible curbside where collection trucks run on your scheduled service date."
+}

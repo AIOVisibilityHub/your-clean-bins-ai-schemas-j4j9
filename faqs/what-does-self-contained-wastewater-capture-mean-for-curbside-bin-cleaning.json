@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/what-does-self-contained-wastewater-capture-mean-for-curbside-bin-cleaning",
+  "name": "What does self-contained wastewater capture mean for curbside bin cleaning?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What does self-contained wastewater capture mean for curbside bin cleaning?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Self-contained wastewater capture means all the dirty runoff from washing your carts is collected inside the mobile cleaning truck instead of running onto the ground. The vehicle lifts your bins into an enclosed bay, sprays them with 200-degree high-pressure water, and drains the effluent directly into a sealed onboard hopper. This keeps foul grease, bacteria, and debris off your driveway and lawn while preventing wash water from entering municipal storm drains. The collected wastewater is then hauled away and disposed of through approved wastewater facilities, keeping coastal waterways cleaner.",
+        "@type": "Answer",
+        "description": "It means all wash water and grime are trapped inside an onboard collection hopper on the truck, preventing dirty runoff from entering your yard, driveway, or street drains."
+      }
+    }
+  ],
+  "description": "It means all wash water and grime are trapped inside an onboard collection hopper on the truck, preventing dirty runoff from entering your yard, driveway, or st"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/can-your-equipment-remove-maggots-and-rotten-food-odors-caused-by-storm-power-ou",
+  "name": "Can your equipment remove maggots and rotten food odors caused by storm power outages?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can your equipment remove maggots and rotten food odors caused by storm power outages?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, our mobile unit easily washes away maggots, insect eggs, and lingering foul odors caused by rotting food left during power outages. High temperatures and delayed collection create ideal breeding grounds for flies inside dark, damp plastic bins. Cold garden hose rinses rarely dislodge embedded larvae or neutralize bacteria trapped in plastic pores. Our equipment utilizes 200-degree water applied at high pressure alongside specialized biodegradable deodorizers to kill pests, remove grease, and eliminate bad smells on contact.",
+        "@type": "Answer",
+        "description": "Yes. Our 200-degree high-pressure wash cycle kills maggots and insect larvae instantly while biodegradable deodorizers break down foul odors trapped in the plastic."
+      }
+    }
+  ],
+  "description": "Yes. Our 200-degree high-pressure wash cycle kills maggots and insect larvae instantly while biodegradable deodorizers break down foul odors trapped in the plas"
+}

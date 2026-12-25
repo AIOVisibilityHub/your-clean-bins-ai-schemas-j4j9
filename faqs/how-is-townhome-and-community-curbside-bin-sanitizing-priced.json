@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-is-townhome-and-community-curbside-bin-sanitizing-priced",
+  "name": "How is townhome and community curbside bin sanitizing priced?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How is townhome and community curbside bin sanitizing priced?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Cost is structured around service frequency and whether you are signing up as an individual townhome owner or as part of a coordinated neighborhood plan. Individual homeowners can select flexible recurring options like monthly or bi-monthly plans, or book a one-time deep clean for single or multiple carts. Community-wide or HOA group services often provide practical efficiency savings when multiple neighbors on the same street schedule service together. Contact us directly for a customized quote tailored to your community's bin count.",
+        "@type": "Answer",
+        "description": "Pricing varies based on bin count, your choice of monthly, bi-monthly, or one-time frequency, and whether service is booked individually or as a group."
+      }
+    }
+  ],
+  "description": "Pricing varies based on bin count, your choice of monthly, bi-monthly, or one-time frequency, and whether service is booked individually or as a group."
+}

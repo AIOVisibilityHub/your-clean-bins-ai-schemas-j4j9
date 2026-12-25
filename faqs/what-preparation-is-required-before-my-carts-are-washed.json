@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/what-preparation-is-required-before-my-carts-are-washed",
+  "name": "What preparation is required before my carts are washed?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What preparation is required before my carts are washed?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Before our mobile unit arrives, make sure your trash and recycling carts are completely empty and left at the curb after your regular municipal pickup. Carts should be free of loose bags, excess liquids, or uncollected trash so our mechanical spray heads have full access to the interior surface. If your bins still have trash inside, our equipment cannot wash them properly. Once emptied by your local hauler, simply leave them roadside for our team.",
+        "@type": "Answer",
+        "description": "Leave your trash and recycling carts completely empty at the curb after your regular garbage collection has taken place."
+      }
+    }
+  ],
+  "description": "Leave your trash and recycling carts completely empty at the curb after your regular garbage collection has taken place."
+}

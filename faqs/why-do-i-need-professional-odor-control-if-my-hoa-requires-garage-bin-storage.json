@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/why-do-i-need-professional-odor-control-if-my-hoa-requires-garage-bin-storage",
+  "name": "Why do I need professional odor control if my HOA requires garage bin storage?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why do I need professional odor control if my HOA requires garage bin storage?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Many HOAs require trash and recycling bins to be stored out of sight inside garages, which quickly traps foul odors and attracts pests indoors. Professional curbside bin cleaning eliminates the organic residue and bacteria causing those smells. Your Clean Bins uses 200-degree high-pressure hot water and biodegradable deodorizing products right at the curb. This process neutralizes lingering odors at the source, allowing you to meet your community storage guidelines comfortably without foul smells seeping into your garage or home.",
+        "@type": "Answer",
+        "description": "HOAs often require bins to stay inside garages, trapping foul odors indoors. Curbside sanitization eliminates bacteria and odors so bins can be stored inside without stink."
+      }
+    }
+  ],
+  "description": "HOAs often require bins to stay inside garages, trapping foul odors indoors. Curbside sanitization eliminates bacteria and odors so bins can be stored inside wi"
+}

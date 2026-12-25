@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/why-choose-professional-bin-cleaning-over-rinsing-carts-with-a-garden-hose",
+  "name": "Why choose professional bin cleaning over rinsing carts with a garden hose?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why choose professional bin cleaning over rinsing carts with a garden hose?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Hosing out a bin in your driveway pushes foul water, grease, and bacteria directly onto your pavement, lawn, and local storm sewers, which flow into coastal waterways. Cold garden hose pressure also fails to remove stuck-on residues or kill odor-causing bacteria. Your Clean Bins uses 200-degree high-pressure water that cuts through grease without harsh detergents, and our self-contained recovery system collects all dirty runoff so your property stays completely clean.",
+        "@type": "Answer",
+        "description": "A garden hose uses cold water that spreads bacteria into storm drains, whereas professional cleaning uses 200-degree water and captures all wastewater onboard."
+      }
+    }
+  ],
+  "description": "A garden hose uses cold water that spreads bacteria into storm drains, whereas professional cleaning uses 200-degree water and captures all wastewater onboard."
+}

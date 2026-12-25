@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/what-are-your-route-operating-hours-for-wilmington-and-cape-fear-communities",
+  "name": "What are your route operating hours for Wilmington and Cape Fear communities?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What are your route operating hours for Wilmington and Cape Fear communities?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Your Clean Bins operates designated neighborhood routes across Wilmington and surrounding communities from Monday through Friday, 8:00 AM to 4:00 PM, and Saturday from 8:00 AM to 12:00 PM. We are closed on Sundays. Specific arrival times depend on your local waste hauler's morning completion time and your street's position along our daily truck route. Automated text notifications keep you informed when our crew is approaching your block so you always know your carts are being handled promptly.",
+        "@type": "Answer",
+        "description": "We operate Monday through Friday from 8:00 AM to 4:00 PM and Saturday from 8:00 AM to 12:00 PM, following local curbside trash schedules."
+      }
+    }
+  ],
+  "description": "We operate Monday through Friday from 8:00 AM to 4:00 PM and Saturday from 8:00 AM to 12:00 PM, following local curbside trash schedules."
+}

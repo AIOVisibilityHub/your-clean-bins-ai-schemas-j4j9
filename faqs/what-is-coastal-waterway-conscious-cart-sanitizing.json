@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/what-is-coastal-waterway-conscious-cart-sanitizing",
+  "name": "What is coastal waterway-conscious cart sanitizing?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What is coastal waterway-conscious cart sanitizing?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Coastal waterway-conscious cart sanitizing is a mobile bin cleaning method designed to keep contaminated runoff out of coastal ecosystems. Instead of using a garden hose that washes dirty grease and bacteria into driveways and gutters, our specialized curbside truck lifts your trash and recycling carts into an enclosed wash bay. The interior is sanitized using 200-degree high-pressure hot water and biodegradable deodorizers. All dirty water, food residue, and chemicals are sucked into an onboard holding tank, ensuring no runoff enters local storm drains or nearby coastal marshes.",
+        "@type": "Answer",
+        "description": "It is a curbside bin cleaning method that washes carts inside an enclosed truck, capturing all wastewater so bacteria and grime do not wash into coastal storm drains."
+      }
+    }
+  ],
+  "description": "It is a curbside bin cleaning method that washes carts inside an enclosed truck, capturing all wastewater so bacteria and grime do not wash into coastal storm d"
+}

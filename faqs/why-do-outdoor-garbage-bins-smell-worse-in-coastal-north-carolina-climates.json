@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/why-do-outdoor-garbage-bins-smell-worse-in-coastal-north-carolina-climates",
+  "name": "Why do outdoor garbage bins smell worse in coastal North Carolina climates?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why do outdoor garbage bins smell worse in coastal North Carolina climates?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Coastal heat and humidity cause bacteria and organic waste to ferment rapidly, creating intense odors, sticky residue, and fly or maggot infestations inside outdoor bins. Warm weather also accelerates mold and mildew growth along cart lids and handles. Professional cleaning with 200-degree hot water and biodegradable deodorizers neutralizes these bacteria-driven smells and removes grease, making regular washing especially beneficial for coastal properties throughout the warmer months.",
+        "@type": "Answer",
+        "description": "Coastal heat and humidity accelerate bacterial growth and organic decomposition, causing severe odors and pest issues that hot-water washing resolves."
+      }
+    }
+  ],
+  "description": "Coastal heat and humidity accelerate bacterial growth and organic decomposition, causing severe odors and pest issues that hot-water washing resolves."
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-are-residents-notified-about-neighborhood-bin-cleaning-days",
+  "name": "How are residents notified about neighborhood bin cleaning days?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How are residents notified about neighborhood bin cleaning days?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Our automated notification system eliminates the administrative burden on property managers and HOA volunteers. When group cleanings are scheduled, residents receive automated text and email alerts reminding them to leave empty carts at the curb after waste collection. Once our crew washes, sanitizes, deodorizes, and replaces the bins, a completion notice is sent automatically. This provides residents with real-time updates and ensures board members do not have to manage day-of inquiries or verify service progress home by home.",
+        "@type": "Answer",
+        "description": "Residents receive automated text and email notifications before cleaning starts as a reminder to leave bins out, followed by a confirmation message once service is complete."
+      }
+    }
+  ],
+  "description": "Residents receive automated text and email notifications before cleaning starts as a reminder to leave bins out, followed by a confirmation message once service"
+}

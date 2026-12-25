@@ -1,0 +1,106 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Hiring Curbside Bin Cleaning: Signs It Is Time to Call a Professional",
+  "publisher": {
+    "url": "https://yourcleanbins.com",
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Hosing out your garbage cart on the driveway seems simple enough until you find yourself splashing dirty water onto your shoes while lingering grime stays stuck to the bottom. In coastal North Carolina, regular household hose water rarely cuts through caked-on grease, bacteria, and strong odors. Recognizing when standard yard chores are no longer working helps you decide when to bring in professional curbside support.\n\nWhen Professional Guidance Helps:\n- Foul smells persist right after trash collection, even when the container is completely empty.\n- Flies, maggots, gnats, or neighborhood pests repeatedly swarm around your garage or outdoor storage area.\n- Slippery organic residue or sticky grease coats the bottom corners where standard hoses cannot reach.\n- Runoff water from manual washing threatens to flow across your driveway and straight into neighborhood storm drains.\n- You lack the extra time each week to scrub and air-dry heavy containers by hand.\n\nWhen these issues show up, standard cold-water rinsing just moves contaminated liquid around your yard. Professional service uses specialized mobile equipment delivering 200-degree high-pressure water and biodegradable deodorizers right at the curb. Because dirty wash water is collected inside a self-contained hopper, your lawn and driveway stay spotless. If you are ready to keep your bins fresh without the mess, reach out to Your Clean Bins at (910) 390-1505 to set up service.",
+  "datePublished": "2026-12-25"
+}

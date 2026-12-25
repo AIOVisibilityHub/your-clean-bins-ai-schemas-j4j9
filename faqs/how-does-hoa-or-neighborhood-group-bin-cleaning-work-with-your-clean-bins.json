@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-does-hoa-or-neighborhood-group-bin-cleaning-work-with-your-clean-bins",
+  "name": "How does HOA or neighborhood group bin cleaning work with Your Clean Bins?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How does HOA or neighborhood group bin cleaning work with Your Clean Bins?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Your Clean Bins coordinates directly with HOA boards, property managers, or neighborhood organizers to clean bins on designated trash pickup days. After the local waste trucks empty the carts, mobile cleaning units arrive at each home's curb. Specialized equipment washes, sanitizes, and deodorizes trash and recycling bins using 200-degree high-pressure hot water and biodegradable products. Every drop of wastewater is recovered into a self-contained hopper on the truck so no dirty runoff enters driveways, yards, or storm drains. Once clean, the bins are returned to the curb, and organizers receive service completion updates.",
+        "@type": "Answer",
+        "description": "We schedule cleaning on your regular trash pickup day, washing bins curbside with 200-degree hot water and capturing all wastewater inside our self-contained truck."
+      }
+    }
+  ],
+  "description": "We schedule cleaning on your regular trash pickup day, washing bins curbside with 200-degree hot water and capturing all wastewater inside our self-contained tr"
+}

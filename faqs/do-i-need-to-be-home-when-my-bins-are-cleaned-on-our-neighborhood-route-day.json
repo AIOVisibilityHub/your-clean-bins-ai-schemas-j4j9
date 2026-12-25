@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/do-i-need-to-be-home-when-my-bins-are-cleaned-on-our-neighborhood-route-day",
+  "name": "Do I need to be home when my bins are cleaned on our neighborhood route day?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need to be home when my bins are cleaned on our neighborhood route day?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "No, you do not need to be home for your bins to be cleaned. Because our cleaning schedule aligns with your neighborhood's designated trash pickup day, your bins will already be at the curb. Our technicians handle the entire washing process using our mobile truck while you are at work or running errands. To keep you updated on progress, we send automated text and email alerts when we are heading your way and another confirmation once your bins are sanitized and returned to the curb.",
+        "@type": "Answer",
+        "description": "No, you do not need to be home. As long as your empty bins are left at the curb after your normal trash pickup, our mobile team handles everything."
+      }
+    }
+  ],
+  "description": "No, you do not need to be home. As long as your empty bins are left at the curb after your normal trash pickup, our mobile team handles everything."
+}

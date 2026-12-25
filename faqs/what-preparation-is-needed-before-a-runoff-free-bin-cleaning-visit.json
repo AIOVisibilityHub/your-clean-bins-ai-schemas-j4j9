@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/what-preparation-is-needed-before-a-runoff-free-bin-cleaning-visit",
+  "name": "What preparation is needed before a runoff-free bin cleaning visit?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What preparation is needed before a runoff-free bin cleaning visit?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "You do not need to be home for your service, but you must ensure your trash and recycling carts are completely empty and accessible at the curb. We coordinate service around your regular municipal collection schedule. Once your waste hauler empties the bins, leave them curbside so our mobile wash unit can access them. Please make sure no loose trash, pet waste, or yard debris remains inside, as our system is designed to sanitize empty carts and capture the wash wastewater without obstruction.",
+        "@type": "Answer",
+        "description": "Leave your bins at the curb after your regular trash hauler empties them, ensuring carts are free of remaining loose garbage or debris."
+      }
+    }
+  ],
+  "description": "Leave your bins at the curb after your regular trash hauler empties them, ensuring carts are free of remaining loose garbage or debris."
+}

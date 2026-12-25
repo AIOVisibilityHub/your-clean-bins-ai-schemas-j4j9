@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-does-professional-cart-sanitizing-compare-to-rinsing-bins-with-a-garden-hose",
+  "name": "How does professional cart sanitizing compare to rinsing bins with a garden hose?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How does professional cart sanitizing compare to rinsing bins with a garden hose?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Hosing out bins on your driveway pushes raw grease, rotten food, and chemical residues straight down street curbs into local storm sewers, which flow untreated into coastal sounds, rivers, and the ocean. Choosing an eco-friendly curbside cleaning service eliminates this toxic runoff completely. The trade-off for homeowners is relying on a scheduled mobile truck visit rather than doing a quick DIY rinse, but you avoid touching contaminated wastewater, eliminate pest-attracting odors, and gain the sanitizing power of 200-degree commercial hot water that standard home hose nozzles cannot produce.",
+        "@type": "Answer",
+        "description": "Hosing bins washes contaminants directly into storm drains. Our mobile truck captures 100% of dirty water inside a self-contained tank while using 200-degree water to kill bacteria."
+      }
+    }
+  ],
+  "description": "Hosing bins washes contaminants directly into storm drains. Our mobile truck captures 100% of dirty water inside a self-contained tank while using 200-degree wa"
+}

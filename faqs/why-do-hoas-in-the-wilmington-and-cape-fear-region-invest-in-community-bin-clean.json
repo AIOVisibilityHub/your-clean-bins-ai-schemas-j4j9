@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/why-do-hoas-in-the-wilmington-and-cape-fear-region-invest-in-community-bin-clean",
+  "name": "Why do HOAs in the Wilmington and Cape Fear region invest in community bin cleaning?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why do HOAs in the Wilmington and Cape Fear region invest in community bin cleaning?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Coastal humidity, warmth, and frequent seafood refuse in coastal North Carolina quickly accelerate bacterial growth, foul odors, and fly infestations in outdoor waste carts. In addition, hand-washing bins with a garden hose washes grease, rotting food residue, and harsh chemical cleansers straight into neighborhood storm drains that lead directly to coastal waterways. Professional curbside cleaning solves this by using 200-degree hot water and self-contained recovery systems that capture all wastewater on the truck, protecting local water quality while keeping neighborhood streets uniform and odor-free.",
+        "@type": "Answer",
+        "description": "Coastal heat and humidity cause severe odors and pests, while our self-contained wastewater recovery protects local storm drains from polluted runoff."
+      }
+    }
+  ],
+  "description": "Coastal heat and humidity cause severe odors and pests, while our self-contained wastewater recovery protects local storm drains from polluted runoff."
+}

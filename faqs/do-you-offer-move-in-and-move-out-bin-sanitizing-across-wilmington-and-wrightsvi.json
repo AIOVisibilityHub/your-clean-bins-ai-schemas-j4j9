@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/do-you-offer-move-in-and-move-out-bin-sanitizing-across-wilmington-and-wrightsvi",
+  "name": "Do you offer move-in and move-out bin sanitizing across Wilmington and Wrightsville Beach?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do you offer move-in and move-out bin sanitizing across Wilmington and Wrightsville Beach?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, move-in and move-out bin sanitizing is available for properties throughout Wilmington, Leland, Belville, Navassa, and Wrightsville Beach. In coastal environments like Wrightsville Beach and Wilmington, summer heat and humidity accelerate bacterial growth and trap stubborn odors from seafood or organic waste inside plastic bins. Our mobile wash trucks travel directly to residential addresses across these communities, sanitizing carts curbside and ensuring no greasy residue runs into sensitive local coastal storm drainage systems.",
+        "@type": "Answer",
+        "description": "Yes, we serve Wilmington, Leland, Belville, Navassa, and Wrightsville Beach, providing curbside hot-water sanitization that prevents waste runoff into coastal drainage."
+      }
+    }
+  ],
+  "description": "Yes, we serve Wilmington, Leland, Belville, Navassa, and Wrightsville Beach, providing curbside hot-water sanitization that prevents waste runoff into coastal d"
+}

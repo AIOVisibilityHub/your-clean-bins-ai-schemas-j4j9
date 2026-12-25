@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-does-the-interior-and-exterior-cart-washing-process-work",
+  "name": "How does the interior and exterior cart washing process work?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How does the interior and exterior cart washing process work?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Our specialized mobile cleaning unit washes both the inside and outside of your bins right at the curb. Hydraulic lifts position the carts over an enclosed cleaning hopper where high-pressure rotating heads blast the interior with 200-degree hot water and biodegradable solutions. The exterior, including handles and lids, is thoroughly washed and disinfected as well. Every drop of wastewater is captured directly in our self-contained onboard tank, ensuring that dirty water never spills onto your driveway or into municipal storm drains.",
+        "@type": "Answer",
+        "description": "Carts are lifted curbside over a mobile hopper, blasted inside and out with 200-degree water and biodegradable wash, and all wastewater is contained."
+      }
+    }
+  ],
+  "description": "Carts are lifted curbside over a mobile hopper, blasted inside and out with 200-degree water and biodegradable wash, and all wastewater is contained."
+}

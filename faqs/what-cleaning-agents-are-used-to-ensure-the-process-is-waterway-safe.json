@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/what-cleaning-agents-are-used-to-ensure-the-process-is-waterway-safe",
+  "name": "What cleaning agents are used to ensure the process is waterway safe?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What cleaning agents are used to ensure the process is waterway safe?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Waterway-safe bin cleaning relies on high-pressure water heated to 200 degrees to break down grime, dissolve hardened residues, and eradicate bacteria naturally without harsh commercial bleaches. When sanitizing and refreshing the bins, we pair this extreme heat with biodegradable deodorizing products that neutralize putrid smells. This targeted combination achieves deep sanitation while ensuring that the collected wastewater remains environmentally friendly and safe for municipal processing facilities.",
+        "@type": "Answer",
+        "description": "We sanitize bins using 200-degree high-pressure hot water paired with biodegradable deodorizers, avoiding harsh synthetic chemicals that can damage aquatic habitats."
+      }
+    }
+  ],
+  "description": "We sanitize bins using 200-degree high-pressure hot water paired with biodegradable deodorizers, avoiding harsh synthetic chemicals that can damage aquatic habi"
+}

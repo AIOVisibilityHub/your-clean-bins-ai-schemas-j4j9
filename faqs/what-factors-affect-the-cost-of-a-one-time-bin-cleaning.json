@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/what-factors-affect-the-cost-of-a-one-time-bin-cleaning",
+  "name": "What factors affect the cost of a one-time bin cleaning?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What factors affect the cost of a one-time bin cleaning?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The cost of a one-time trial cleaning depends primarily on the number of bins you need cleaned during the visit. Customers can book service for single or multiple trash and recycling carts. Because a one-time visit acts as an intensive deep clean tackling months of accumulated buildup, it carries a higher single-visit price than recurring monthly or bi-monthly maintenance subscriptions. We provide upfront pricing before you confirm, with no long-term contracts required for a single service visit.",
+        "@type": "Answer",
+        "description": "Pricing depends primarily on how many bins are serviced during the visit. A one-time deep clean costs slightly more per visit than recurring maintenance plans."
+      }
+    }
+  ],
+  "description": "Pricing depends primarily on how many bins are serviced during the visit. A one-time deep clean costs slightly more per visit than recurring maintenance plans."
+}

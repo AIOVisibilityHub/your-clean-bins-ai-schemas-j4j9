@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-does-professional-curbside-bin-cleaning-compare-to-hosing-out-cans-with-dish",
+  "name": "How does professional curbside bin cleaning compare to hosing out cans with dish soap?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How does professional curbside bin cleaning compare to hosing out cans with dish soap?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Hosing bins out with garden hoses and household soap uses cold water, which merely loosens surface grime without killing odor-causing bacteria. That leftover runoff also carries grease, chemicals, and contaminants directly into driveways, yards, or local storm drains. In contrast, professional curbside cleaning uses 200-degree high-pressure water and biodegradable deodorizing products to sanitize the cart and neutralize stubborn odors. Additionally, specialized mobile equipment captures every drop of dirty wastewater inside a self-contained hopper for safe disposal, preventing messy and hazardous runoff on your property.",
+        "@type": "Answer",
+        "description": "Cold garden hoses cannot kill odor-causing bacteria and leave dirty runoff. Professional service uses 200-degree water, sanitizers, and full wastewater recovery."
+      }
+    }
+  ],
+  "description": "Cold garden hoses cannot kill odor-causing bacteria and leave dirty runoff. Professional service uses 200-degree water, sanitizers, and full wastewater recovery"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/what-is-the-difference-between-washing-bins-at-home-and-using-a-runoff-free-curb",
+  "name": "What is the difference between washing bins at home and using a runoff-free curbside service?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What is the difference between washing bins at home and using a runoff-free curbside service?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Cleaning bins yourself with a garden hose inevitably washes rotting food particles, grease, household chemicals, and bacteria down your driveway and directly into neighborhood storm sewers. Because storm drains do not lead to water treatment plants, that contaminated wash water discharges straight into local waterways. In addition, cold garden hose water lacks the sanitizing heat needed to eliminate bacteria without heavy chemical detergents. Professional curbside service relies on 200-degree high-pressure water inside a sealed collection unit, eliminating environmental runoff while effectively removing built-up grime and odors.",
+        "@type": "Answer",
+        "description": "Hosing bins at home washes grease and bacteria straight into storm drains, while professional service catches all dirty wash water inside an onboard tank."
+      }
+    }
+  ],
+  "description": "Hosing bins at home washes grease and bacteria straight into storm drains, while professional service catches all dirty wash water inside an onboard tank."
+}

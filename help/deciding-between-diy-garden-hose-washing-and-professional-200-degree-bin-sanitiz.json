@@ -1,0 +1,106 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Deciding Between DIY Garden Hose Washing and Professional 200-Degree Bin Sanitizing",
+  "publisher": {
+    "url": "https://yourcleanbins.com",
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "When sticky residue and bad smells take over your garbage carts, you might consider tackling the chore yourself on the weekend. Before you grab dish soap, a scrub brush, and a garden hose, it helps to look at the practical tradeoffs between a do-it-yourself wash and commercial high-heat sanitizing.\n\nHow to Compare Your Options:\n- Cleaning power: A standard garden hose sprays cold tap water around 50 to 60 degrees. It cannot cut through baked-on cooking grease or sludge. Professional mobile units heat water to 200 degrees, cutting grease instantly and sanitizing surfaces.\n- Time and mess: Washing a bin by hand takes 20 to 30 minutes of bending, scrubbing, and inhaling foul odors. A curbside service handles the entire task at your street with zero effort on your part.\n- Environmental impact: Hosing cans out on the driveway sends greasy, foul water straight into coastal storm drains. Professional mobile units capture every ounce of wastewater into an onboard tank for proper disposal.\n- Odor elimination: Household sprays mask smells temporarily. 200-degree water combined with biodegradable deodorizers removes the biological residue causing the stench.\n\nWhen Professional Guidance Helps:\nIf your bins smell bad even when empty, or if you prefer keeping messy runoff off your driveway, hiring a service is the cleaner, faster choice. Your Clean Bins provides curbside washing across Wilmington and nearby beach towns. Call (910) 390-1505 or sign up online at yourcleanbins.com.",
+  "datePublished": "2026-12-25"
+}

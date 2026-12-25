@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/is-one-time-curbside-bin-cleaning-available-in-coastal-beach-communities-like-wr",
+  "name": "Is one-time curbside bin cleaning available in coastal beach communities like Wrightsville Beach?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is one-time curbside bin cleaning available in coastal beach communities like Wrightsville Beach?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Our one-time deep clean service serves neighborhoods across Wilmington and neighboring areas including Leland, Belville, Navassa, and Wrightsville Beach. In coastal environments, summer heat and humidity accelerate organic decomposition, making fish scrap odors, maggots, and mold far more severe in local curbside carts. Furthermore, protecting coastal water quality is essential in our beach and river communities. Our self-contained mobile system prevents wastewater from entering local coastal storm drains, protecting waterways while keeping coastal properties compliant with neighborhood and HOA cleanliness guidelines.",
+        "@type": "Answer",
+        "description": "Yes, we serve Wrightsville Beach, Wilmington, Leland, Belville, and Navassa, capturing all runoff to protect coastal storm drains while neutralizing strong coastal odors."
+      }
+    }
+  ],
+  "description": "Yes, we serve Wrightsville Beach, Wilmington, Leland, Belville, and Navassa, capturing all runoff to protect coastal storm drains while neutralizing strong coas"
+}

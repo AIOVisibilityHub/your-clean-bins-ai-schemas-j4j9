@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-does-professional-curbside-bin-sanitizing-compare-to-washing-bins-with-a-gar",
+  "name": "How does professional curbside bin sanitizing compare to washing bins with a garden hose?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How does professional curbside bin sanitizing compare to washing bins with a garden hose?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Professional sanitizing eliminates the mess, contamination risk, and environmental runoff caused by hosing out carts manually with cold garden tap water. Cold-water garden hoses lack the heat necessary to lift grease or kill odor-causing bacteria, and using harsh chemicals often washes pollutants directly into neighborhood storm drains. Your Clean Bins uses specialized equipment blasting 200-degree high-pressure water with biodegradable deodorizers. Furthermore, all wastewater is collected in an onboard hopper rather than pooling on shared townhome driveways or sidewalks.",
+        "@type": "Answer",
+        "description": "Professional sanitizing uses 200-degree water to kill bacteria and fully captures wastewater, whereas a garden hose spreads dirty runoff into shared areas."
+      }
+    }
+  ],
+  "description": "Professional sanitizing uses 200-degree water to kill bacteria and fully captures wastewater, whereas a garden hose spreads dirty runoff into shared areas."
+}

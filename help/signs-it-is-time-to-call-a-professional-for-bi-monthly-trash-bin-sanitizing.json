@@ -1,0 +1,106 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Signs It Is Time to Call a Professional for Bi-Monthly Trash Bin Sanitizing",
+  "publisher": {
+    "url": "https://yourcleanbins.com",
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Living near the coast means warm weather and humidity can turn ordinary household trash cans into foul-smelling breeding grounds for bacteria and pests. When you want clean carts year-round without wasting weekend time dragging garden hoses across your lawn, a scheduled routine makes all the difference. Our bi-monthly plan provides six professional cleanings across the year at $179.70, giving you a steady rhythm of hygiene without paying for visits you might not need during cooler stretches.\n\nWhen Professional Guidance Helps:\n- Persistent foul odors linger around your garage, side yard, or patio even after trash pickup has emptied your cans.\n- Visible residue, sludge, or sticky liquids cling to the interior bottom and resist quick garden hose rinses.\n- Flies, maggots, gnats, or neighborhood critters keep returning because decomposing organic matter is stuck inside.\n- You want to protect local waterways and stormwater drains from toxic grease and soap runoff caused by driveway rinsing.\n- Your household generates steady kitchen waste or pet debris that demands regular, scheduled sanitization every eight weeks.\n\nInstead of scrubbing filthy bins by hand, professional service arrives right at your curb on your regular collection day. Using 200-degree high-pressure water and biodegradable deodorizers, mobile equipment cleans and sanitizes your cans while capturing all dirty runoff inside an onboard hopper. To set up bi-monthly curbside cleaning for your home, visit yourcleanbins.com or call (910) 390-1505.",
+  "datePublished": "2026-12-25"
+}

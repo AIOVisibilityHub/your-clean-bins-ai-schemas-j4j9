@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/why-not-just-hose-out-my-storm-soaked-garbage-can-in-the-driveway",
+  "name": "Why not just hose out my storm-soaked garbage can in the driveway?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why not just hose out my storm-soaked garbage can in the driveway?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Hosing bins by hand uses cold tap water that cannot kill dangerous bacteria or dissolve set-in organic oils, and it washes contaminated runoff across your driveway and into municipal storm drains. In coastal communities like Wrightsville Beach and Wilmington, street runoff flows directly into sensitive local waterways. Your Clean Bins uses 200-degree high-pressure hot water and biodegradable deodorizers that sanitize surfaces on contact. Crucially, our mobile unit captures every gallon of wastewater inside an onboard hopper for safe disposal, protecting your yard and local watersheds.",
+        "@type": "Answer",
+        "description": "Driveway hoses use cold water that fails to kill bacteria, and they wash hazardous runoff into local storm drains. Our mobile truck sanitizes with 200-degree water and captures all wastewater."
+      }
+    }
+  ],
+  "description": "Driveway hoses use cold water that fails to kill bacteria, and they wash hazardous runoff into local storm drains. Our mobile truck sanitizes with 200-degree wa"
+}

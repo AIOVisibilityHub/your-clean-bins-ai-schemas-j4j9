@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/when-do-i-need-professional-bin-sanitizing-instead-of-just-using-store-bought-de",
+  "name": "When do I need professional bin sanitizing instead of just using store-bought deodorizers?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "When do I need professional bin sanitizing instead of just using store-bought deodorizers?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "DIY deodorizers, baking soda, and scented trash bags only mask surface smells temporarily without removing the sticky, bacteria-laden film lining the bottom of the plastic cart. When kept in a closed garage, heat breaks through those masking agents within a day or two. If odors persist after routine trash pickups, or if you notice flies or maggots, high-pressure 200-degree water is needed to sanitize the plastic pores and eliminate the odor source completely.",
+        "@type": "Answer",
+        "description": "Store-bought sprays only mask smells temporarily. Professional sanitization is needed when sticky residue, persistent smells, or insects survive regular trash pickups in your garage."
+      }
+    }
+  ],
+  "description": "Store-bought sprays only mask smells temporarily. Professional sanitization is needed when sticky residue, persistent smells, or insects survive regular trash p"
+}

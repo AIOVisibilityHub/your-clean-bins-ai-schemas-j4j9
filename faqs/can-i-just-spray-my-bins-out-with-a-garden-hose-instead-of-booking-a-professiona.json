@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/can-i-just-spray-my-bins-out-with-a-garden-hose-instead-of-booking-a-professiona",
+  "name": "Can I just spray my bins out with a garden hose instead of booking a professional service?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I just spray my bins out with a garden hose instead of booking a professional service?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "DIY hose cleaning uses cold tap water that spreads bacteria, leaves stagnant grease, and washes dirty chemical runoff into your driveway and neighborhood storm drains. This can stain paved surfaces right before buyer walkthroughs. Your Clean Bins uses specialized mobile equipment blasting 200-degree hot water under high pressure alongside biodegradable deodorizers. Crucially, all dirty wash water is collected inside an onboard self-contained hopper and hauled away, keeping driveways clean and protecting coastal waterways from contamination.",
+        "@type": "Answer",
+        "description": "Garden hoses use cold water that spreads bacteria and washes dirty water across your driveway. Professional cleaning uses 200-degree water and captures all runoff."
+      }
+    }
+  ],
+  "description": "Garden hoses use cold water that spreads bacteria and washes dirty water across your driveway. Professional cleaning uses 200-degree water and captures all runo"
+}

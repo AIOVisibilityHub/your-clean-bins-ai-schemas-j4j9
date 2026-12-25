@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/why-do-coastal-vacation-rentals-need-professional-bin-sanitizing-instead-of-gard",
+  "name": "Why do coastal vacation rentals need professional bin sanitizing instead of garden hose rinsing?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why do coastal vacation rentals need professional bin sanitizing instead of garden hose rinsing?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Vacation rental bins fill quickly with seafood scraps, leftover food, and beach trash, creating extreme odors and bacteria in humid coastal heat. Cleaning bins yourself with a garden hose merely rinses residue onto your driveway and washes untreated grease and bacteria into local coastal storm drains. Your Clean Bins uses a specialized mobile system that cleans with 200-degree high-pressure water and biodegradable deodorizers at the curb. Crucially for rental properties, all dirty wastewater is collected in an onboard self-contained hopper, preventing foul runoff and protecting nearby waterways.",
+        "@type": "Answer",
+        "description": "Coastal heat turns seafood scraps and trash into severe odors. Professional sanitizing uses 200-degree water and self-contained wastewater capture, preventing dirty runoff into local storm drains."
+      }
+    }
+  ],
+  "description": "Coastal heat turns seafood scraps and trash into severe odors. Professional sanitizing uses 200-degree water and self-contained wastewater capture, preventing d"
+}

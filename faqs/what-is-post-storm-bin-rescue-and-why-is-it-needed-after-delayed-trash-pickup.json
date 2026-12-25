@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/what-is-post-storm-bin-rescue-and-why-is-it-needed-after-delayed-trash-pickup",
+  "name": "What is post-storm bin rescue and why is it needed after delayed trash pickup?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What is post-storm bin rescue and why is it needed after delayed trash pickup?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Post-storm bin rescue cleans and sanitizes trash and recycling carts left sitting full after hurricanes or tropical storms delay municipal waste collection. Extended delays cause spoiled food, stagnant floodwater, and heat to breed maggots, mold, and severe odors. Your Clean Bins uses mobile curbside equipment that blasts interior surfaces with 200-degree high-pressure hot water and biodegradable deodorizers. All dirty wash water is collected into a self-contained onboard hopper rather than washing into your yard, ensuring waste residue and bacteria are removed without contaminating your property.",
+        "@type": "Answer",
+        "description": "Post-storm bin rescue deeply cleans and sanitizes carts that sat full during weather-related pickup delays, eliminating maggots, rot, and bacteria with 200-degree hot water."
+      }
+    }
+  ],
+  "description": "Post-storm bin rescue deeply cleans and sanitizes carts that sat full during weather-related pickup delays, eliminating maggots, rot, and bacteria with 200-degr"
+}

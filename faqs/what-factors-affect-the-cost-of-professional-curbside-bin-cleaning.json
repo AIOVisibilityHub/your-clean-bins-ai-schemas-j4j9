@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/what-factors-affect-the-cost-of-professional-curbside-bin-cleaning",
+  "name": "What factors affect the cost of professional curbside bin cleaning?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What factors affect the cost of professional curbside bin cleaning?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Pricing depends on the service frequency you select and the number of garbage or recycling carts cleaned per visit. Ongoing plans, such as monthly or bi-monthly maintenance, offer lower per-cleaning rates compared to one-time deep cleans because regular visits prevent heavy grease and sludge buildup that takes longer to blast clean. Customers can also choose to include both trash and recycling bins or add extra household carts to their plan, which provides better value per container than cleaning a single bin.",
+        "@type": "Answer",
+        "description": "Costs vary based on how many bins you have and whether you choose an ongoing maintenance plan or an individual one-time deep clean."
+      }
+    }
+  ],
+  "description": "Costs vary based on how many bins you have and whether you choose an ongoing maintenance plan or an individual one-time deep clean."
+}

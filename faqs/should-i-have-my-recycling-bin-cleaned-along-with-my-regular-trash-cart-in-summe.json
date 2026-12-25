@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/should-i-have-my-recycling-bin-cleaned-along-with-my-regular-trash-cart-in-summe",
+  "name": "Should I have my recycling bin cleaned along with my regular trash cart in summer?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Should I have my recycling bin cleaned along with my regular trash cart in summer?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Recycling bins frequently collect sticky residue from unrinsed soda cans, beer bottles, dairy cartons, and food packaging. In high summer temperatures and coastal humidity, those trapped sugars and liquids ferment, creating sour odors and attracting ants, wasps, and fruit flies. Even without raw garbage, unwashed recycling carts harbor bacteria that spread smells throughout your driveway or garage. Adding your recycling bin to your regular curbside cleaning schedule ensures it receives the same 200-degree sanitizing wash and deodorizing treatment.",
+        "@type": "Answer",
+        "description": "Yes. Fermenting beverage residues and food packaging in recycling carts rot quickly in summer heat, attracting pests and creating sour smells."
+      }
+    }
+  ],
+  "description": "Yes. Fermenting beverage residues and food packaging in recycling carts rot quickly in summer heat, attracting pests and creating sour smells."
+}

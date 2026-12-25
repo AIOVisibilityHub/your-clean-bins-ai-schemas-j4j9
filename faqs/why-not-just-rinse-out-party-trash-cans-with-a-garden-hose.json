@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/why-not-just-rinse-out-party-trash-cans-with-a-garden-hose",
+  "name": "Why not just rinse out party trash cans with a garden hose?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why not just rinse out party trash cans with a garden hose?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Hosing bins out on your driveway uses cold water that simply smears grease and pushes bacteria, food scraps, and chemical detergents directly into yards and coastal storm drains. It also leaves standing dirty water inside the cart that continues to smell. Our professional service uses 200-degree high-pressure water to sanitize and break down sticky residues instantly. Crucially, all contaminated wash water is captured inside our self-contained truck hopper, keeping your property clean and protecting local watersheds.",
+        "@type": "Answer",
+        "description": "Garden hoses use cold water that smears grease and washes bacteria into storm drains. Our mobile truck sanitizes with 200-degree water and captures all wastewater safely onboard."
+      }
+    }
+  ],
+  "description": "Garden hoses use cold water that smears grease and washes bacteria into storm drains. Our mobile truck sanitizes with 200-degree water and captures all wastewat"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/why-choose-professional-curbside-cleaning-over-hosing-out-bins-myself",
+  "name": "Why choose professional curbside cleaning over hosing out bins myself?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why choose professional curbside cleaning over hosing out bins myself?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Hosing out a bin with cold tap water generally spreads bacteria and pushes foul odors around without breaking down oils or caked-on grime. Garden hoses operate at low pressure and cool temperatures, which fail to sanitize surfaces or kill odor-causing pathogens. More importantly, DIY rinsing washes grease, bacteria, and harsh household chemicals straight down your driveway and into local storm drains. Professional one-time cleaning uses 200-degree high-pressure water to sanitize surfaces, combined with a closed-loop collection hopper on our truck that traps all wastewater for legal, responsible disposal.",
+        "@type": "Answer",
+        "description": "Garden hoses lack the 200-degree water needed to sanitize, and they wash dirty, contaminated runoff into driveways and storm drains instead of capturing it safely."
+      }
+    }
+  ],
+  "description": "Garden hoses lack the 200-degree water needed to sanitize, and they wash dirty, contaminated runoff into driveways and storm drains instead of capturing it safe"
+}

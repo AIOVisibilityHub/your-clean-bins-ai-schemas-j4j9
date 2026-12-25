@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-do-i-decide-between-a-one-time-deep-clean-and-ongoing-scheduled-service",
+  "name": "How do I decide between a one-time deep clean and ongoing scheduled service?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I decide between a one-time deep clean and ongoing scheduled service?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A one-time deep cleaning is ideal if you are moving into a new home, clearing out built-up odors after a major cleanup, or preparing a seasonal rental property. However, if your bins regularly hold food scraps, diapers, or pet waste, monthly or bi-monthly recurring service is usually the better choice. In warm coastal climates, bacteria and flies multiply quickly inside enclosed carts. Ongoing maintenance prevents strong smells from returning and keeps grease from baking onto interior walls between visits.",
+        "@type": "Answer",
+        "description": "Choose a one-time clean for move-ins or occasional refreshes; choose recurring monthly or bi-monthly service to manage frequent organic waste, flies, and summer odors."
+      }
+    }
+  ],
+  "description": "Choose a one-time clean for move-ins or occasional refreshes; choose recurring monthly or bi-monthly service to manage frequent organic waste, flies, and summer"
+}

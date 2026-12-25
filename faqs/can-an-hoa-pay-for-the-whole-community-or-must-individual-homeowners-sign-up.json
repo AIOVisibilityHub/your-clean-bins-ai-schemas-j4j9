@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/can-an-hoa-pay-for-the-whole-community-or-must-individual-homeowners-sign-up",
+  "name": "Can an HOA pay for the whole community, or must individual homeowners sign up?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can an HOA pay for the whole community, or must individual homeowners sign up?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "HOAs typically choose between centralized community billing or decentralized individual sign-ups. With community-wide coverage, the HOA or management company contracts service for all homes and pays through standard association dues, securing the lowest per-home group rate and ensuring neighborhood-wide participation. Alternatively, neighborhoods can coordinate a group sign-up window where individual homeowners opt in and pay directly while still unlocking tiered neighborhood discounts once a minimum participant threshold is met. Both options include automated service notifications for participating residents.",
+        "@type": "Answer",
+        "description": "Communities can contract service through the HOA budget for all homes or organize an opt-in group program where individual homeowners sign up and pay separately."
+      }
+    }
+  ],
+  "description": "Communities can contract service through the HOA budget for all homes or organize an opt-in group program where individual homeowners sign up and pay separately"
+}

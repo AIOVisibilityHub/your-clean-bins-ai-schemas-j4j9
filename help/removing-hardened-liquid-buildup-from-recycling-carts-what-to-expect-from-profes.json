@@ -1,0 +1,135 @@
+{
+  "name": "Removing Hardened Liquid Buildup from Recycling Carts: What to Expect from Professional Cleaning",
+  "step": [
+    {
+      "name": "Step 1: Inspecting the interior residue and debris",
+      "text": "The technician checks inside the empty recycling cart at the curb to confirm there are no loose items or non-recyclable obstructions sticking to the hardened sludge layer. This inspection takes less than a minute.",
+      "@type": "HowToStep",
+      "position": 1
+    },
+    {
+      "name": "Step 2: Securing the cart onto hydraulic mobile lift equipment",
+      "text": "The cart is wheeled to the rear of the specialized service truck and locked onto hydraulic lifting arms. The equipment positions the bin upside down directly over a sealed wash hopper.",
+      "@type": "HowToStep",
+      "position": 2
+    },
+    {
+      "name": "Step 3: Blasting hardened buildup with 200-degree water",
+      "text": "High-velocity, 360-degree rotating spray heads deliver 200-degree hot water under high pressure. The intense thermal energy melts tough syrups, dried liquids, and greasy adhesives from the cart's bottom and corners.",
+      "@type": "HowToStep",
+      "position": 3
+    },
+    {
+      "name": "Step 4: Sanitizing and deodorizing the plastic walls",
+      "text": "Eco-friendly, biodegradable cleaning agents are applied during the wash cycle to neutralize odor-causing bacteria and break down any lingering sticky film clinging to the interior ribs and corners.",
+      "@type": "HowToStep",
+      "position": 4
+    },
+    {
+      "name": "Step 5: Capturing all liquid runoff in a self-contained hopper",
+      "text": "Every drop of dirty water, dissolved sugar, and dislodged gunk drains straight into the truck's self-contained wastewater tank. Nothing splashes onto your driveway or enters local coastal storm drains.",
+      "@type": "HowToStep",
+      "position": 5
+    },
+    {
+      "name": "Step 6: Final inspection and return to your curbside",
+      "text": "The technician lowers the clean bin, inspects the interior to ensure all residue is gone, and rolls the fresh, dry cart back to its designated spot on your curb. Do not spend your weekend scraping dried sludge out of recycling bins. Call Your Clean Bins at (910) 390-1505 or visit our website to set up professional curbside cleaning today.",
+      "@type": "HowToStep",
+      "position": 6
+    }
+  ],
+  "@type": "HowTo",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".howto-step",
+      "[itemprop=\"step\"]"
+    ]
+  },
+  "totalTime": "PT30M",
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "description": "The technician checks inside the empty recycling cart at the curb to confirm there are no loose items or non-recyclable obstructions sticking to the hardened sludge layer. This inspection takes less t"
+}

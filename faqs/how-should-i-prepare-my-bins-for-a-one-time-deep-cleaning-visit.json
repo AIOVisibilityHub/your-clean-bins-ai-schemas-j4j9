@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-should-i-prepare-my-bins-for-a-one-time-deep-cleaning-visit",
+  "name": "How should I prepare my bins for a one-time deep cleaning visit?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How should I prepare my bins for a one-time deep cleaning visit?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "To prepare for a one-time deep clean, ensure your trash and recycling carts are completely empty and left visible at the curb on your scheduled service day. Our equipment requires bins to be free of loose garbage, pet waste bags, yard debris, or construction remnants before the wash cycle begins. If your regular waste hauler runs late or delays pickup, letting us know helps us adjust arrival timing. You do not need to provide water hookups or hoses, as our mobile wash trucks carry their own water and take all wastewater away.",
+        "@type": "Answer",
+        "description": "Leave your completely empty bins out at the curb after trash collection. Make sure no loose bags, yard waste, or construction debris remain inside."
+      }
+    }
+  ],
+  "description": "Leave your completely empty bins out at the curb after trash collection. Make sure no loose bags, yard waste, or construction debris remain inside."
+}

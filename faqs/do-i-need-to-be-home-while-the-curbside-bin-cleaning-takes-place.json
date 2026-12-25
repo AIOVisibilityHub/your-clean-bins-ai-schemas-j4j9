@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/do-i-need-to-be-home-while-the-curbside-bin-cleaning-takes-place",
+  "name": "Do I need to be home while the curbside bin cleaning takes place?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need to be home while the curbside bin cleaning takes place?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "No, you do not need to be home when your bins are cleaned. Because the cleaning vehicle performs the entire process at the street, our technician handles the lifting, washing, deodorizing, and wastewater capture independently. We send you automated text and email alerts prior to the service window and immediately after completion to confirm the carts are sanitized. Once you get the completion notice, you can roll your clean, fresh-smelling cans back to your garage or storage area at your convenience.",
+        "@type": "Answer",
+        "description": "No, you do not need to be home. The truck services your bins right at the curb, and you receive automated text and email alerts when the cleaning is finished."
+      }
+    }
+  ],
+  "description": "No, you do not need to be home. The truck services your bins right at the curb, and you receive automated text and email alerts when the cleaning is finished."
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/what-preparation-is-needed-before-the-cleaning-truck-arrives-on-our-route",
+  "name": "What preparation is needed before the cleaning truck arrives on our route?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What preparation is needed before the cleaning truck arrives on our route?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The main requirement is ensuring your cans are completely empty and left at the curbside following your waste provider's collection. Any remaining bagged or loose garbage inside prevents our high-pressure wash heads from reaching interior surfaces. If your municipal hauler runs behind schedule, simply leave the carts at the street; our automated text messages help you track our route arrival. Making sure cans are accessible and not blocked by parked cars guarantees our mobile lift mechanism can securely grab and clean each container.",
+        "@type": "Answer",
+        "description": "Simply leave your empty trash and recycling carts at the curb after your hauler empties them, ensuring they are free of remaining trash and accessible."
+      }
+    }
+  ],
+  "description": "Simply leave your empty trash and recycling carts at the curb after your hauler empties them, ensuring they are free of remaining trash and accessible."
+}

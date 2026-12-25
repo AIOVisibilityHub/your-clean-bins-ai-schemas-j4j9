@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/do-i-need-to-be-home-during-my-trial-bin-cleaning-appointment",
+  "name": "Do I need to be home during my trial bin cleaning appointment?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need to be home during my trial bin cleaning appointment?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "You do not need to be home for your one-time bin cleaning. Our mobile unit performs the entire process curbside on your scheduled service day. We send automated text and email notifications before our technician arrives and after the visit is complete so you know when the cans are finished. To prepare, make sure your bins are empty of trash and left accessible at the street or curb where our truck can reach them. After service, you can move your clean, sanitized bins back to your garage or side yard at your convenience.",
+        "@type": "Answer",
+        "description": "No, you do not need to be home. Simply leave your empty bins at the curb. We send text and email notifications before and after the service is completed."
+      }
+    }
+  ],
+  "description": "No, you do not need to be home. Simply leave your empty bins at the curb. We send text and email notifications before and after the service is completed."
+}

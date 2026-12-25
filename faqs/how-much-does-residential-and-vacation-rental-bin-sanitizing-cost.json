@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-much-does-residential-and-vacation-rental-bin-sanitizing-cost",
+  "name": "How much does residential and vacation-rental bin sanitizing cost?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How much does residential and vacation-rental bin sanitizing cost?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Rental property pricing depends on the number of trash and recycling cans you need cleaned and your chosen schedule. Your Clean Bins offers flexible plans, including single-visit deep cleanings, bi-monthly service, and monthly recurring visits for single or multiple carts. Servicing multiple bins on the same visit or setting up recurring maintenance reduces the cost per cleaning compared to ordering standalone one-time treatments whenever an odor problem arises. Neighborhoods and rental communities can also arrange group or HOA service options.",
+        "@type": "Answer",
+        "description": "Pricing depends on the number of bins and whether you book a one-time deep clean or a monthly/bi-monthly plan. Recurring multi-bin plans offer lower per-clean rates."
+      }
+    }
+  ],
+  "description": "Pricing depends on the number of bins and whether you book a one-time deep clean or a monthly/bi-monthly plan. Recurring multi-bin plans offer lower per-clean r"
+}

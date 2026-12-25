@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/what-happens-during-the-curbside-cleaning-process-to-ensure-bins-are-safe-for-in",
+  "name": "What happens during the curbside cleaning process to ensure bins are safe for indoor garage storage?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What happens during the curbside cleaning process to ensure bins are safe for indoor garage storage?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Our system cleans and deodorizes the bins using high-pressure hot water and biodegradable deodorizers, leaving the interior fresh rather than masking grime with heavy chemical fragrances. Once the bins are cleaned, you can roll them right back inside your garage. Because our equipment captures the wastewater immediately, there is no wet, smelly puddling left on your driveway or garage floor to track inside.",
+        "@type": "Answer",
+        "description": "We blast bins with 200-degree water and biodegradable deodorizer, capture all dirty runoff inside the truck, and leave carts clean, sanitized, and ready for garage storage."
+      }
+    }
+  ],
+  "description": "We blast bins with 200-degree water and biodegradable deodorizer, capture all dirty runoff inside the truck, and leave carts clean, sanitized, and ready for gar"
+}

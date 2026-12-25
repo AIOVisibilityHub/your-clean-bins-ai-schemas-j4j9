@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/can-our-hoa-or-neighborhood-coordinate-group-bin-cleaning-to-help-residents-main",
+  "name": "Can our HOA or neighborhood coordinate group bin cleaning to help residents maintain compliance?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can our HOA or neighborhood coordinate group bin cleaning to help residents maintain compliance?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Group service options are available for neighborhoods, property managers, and HOAs across the Wilmington and Cape Fear region. When multiple neighbors coordinate service on the same schedule, it streamlines truck routing and ensures entire streets maintain odor-free garage storage compliance. Communities interested in neighborhood-wide or multi-home bin sanitizing can contact us directly to set up scheduled group visits that align with local trash pickup days.",
+        "@type": "Answer",
+        "description": "Yes. We provide group service options for neighborhoods and HOAs across the Cape Fear region, making it simple to coordinate recurring sanitization for multiple homes."
+      }
+    }
+  ],
+  "description": "Yes. We provide group service options for neighborhoods and HOAs across the Cape Fear region, making it simple to coordinate recurring sanitization for multiple"
+}

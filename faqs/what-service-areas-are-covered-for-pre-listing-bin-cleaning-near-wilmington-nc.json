@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/what-service-areas-are-covered-for-pre-listing-bin-cleaning-near-wilmington-nc",
+  "name": "What service areas are covered for pre-listing bin cleaning near Wilmington, NC?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What service areas are covered for pre-listing bin cleaning near Wilmington, NC?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Your Clean Bins serves homeowners and listings throughout Wilmington, Leland, Belville, Navassa, and Wrightsville Beach. If your listing is situated in a neighborhood or HOA community across the Cape Fear area, you can schedule service directly through online booking or by phone during normal business hours. Service runs Monday through Friday from 8:00 AM to 4:00 PM and Saturday from 8:00 AM to 12:00 PM, making it easy to fit into your home preparation timeline.",
+        "@type": "Answer",
+        "description": "Service is available across Wilmington, Leland, Belville, Navassa, and Wrightsville Beach, with flexible scheduling available Monday through Saturday morning."
+      }
+    }
+  ],
+  "description": "Service is available across Wilmington, Leland, Belville, Navassa, and Wrightsville Beach, with flexible scheduling available Monday through Saturday morning."
+}

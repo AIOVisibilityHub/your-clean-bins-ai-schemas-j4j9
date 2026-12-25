@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/why-should-i-get-my-trash-bins-professionally-cleaned-before-listing-my-home-for",
+  "name": "Why should I get my trash bins professionally cleaned before listing my home for sale?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why should I get my trash bins professionally cleaned before listing my home for sale?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A pre-listing bin refresh eliminates odors, flies, and visible grime from trash and recycling carts before prospective buyers arrive. Buyers frequently check the garage, side yards, and alleys where bins are stored, and foul smells or stained plastic can hurt curb appeal. Your Clean Bins sanitizes carts right at the curb using 200-degree high-pressure water and biodegradable deodorizers. Because all wash water is captured in a self-contained hopper, you avoid grease streaks on your driveway right before open houses or listing photos.",
+        "@type": "Answer",
+        "description": "A pre-listing bin cleaning eliminates foul smells and stains in garages and side yards, boosting curb appeal and leaving a clean impression for buyer walkthroughs."
+      }
+    }
+  ],
+  "description": "A pre-listing bin cleaning eliminates foul smells and stains in garages and side yards, boosting curb appeal and leaving a clean impression for buyer walkthroug"
+}

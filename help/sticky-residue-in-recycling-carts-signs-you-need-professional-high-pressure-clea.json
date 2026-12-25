@@ -1,0 +1,106 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Sticky Residue in Recycling Carts: Signs You Need Professional High-Pressure Cleaning",
+  "publisher": {
+    "url": "https://yourcleanbins.com",
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Recycling carts frequently develop a thick, tacky film on the bottom and sides from leaked juice boxes, soda cans, melted plastic labels, and condiment jars. When regular rinsing stops working, hiring a professional team is your best move.\n\nSigns It Is Time to Call a Professional:\n- Cardboard and paper stick to the container floor: Clean recyclables end up tearing or getting ruined because old syrup and liquid residue act like glue at the bottom of the cart.\n- Strong sweet or rotting stench that attracts wildlife: Sugar buildup ferments rapidly in humid air, drawing bees, flies, raccoons, and rodents toward your storage area or garage.\n- Hardened sludge layers: Layers of dried liquids have hardened into a dark grime crust that cold water from a standard garden hose nozzle cannot penetrate.\n- Discolored interior walls: Oily residues and beverage stains have discolored the plastic, creating an ongoing breeding ground for mold and bacteria.\n\nWhen Professional Guidance Helps:\nStandard garden hoses lack the temperature and pressure required to dissolve hardened syrups and greasy residues. A professional service uses 200-degree high-pressure hot water to melt away sticky buildups on contact. Plus, the runoff is contained safely inside a dedicated tank rather than washing onto your property. If your recycling cart has developed stubborn liquid buildup, contact Your Clean Bins at (910) 390-1505 or schedule service through our website to restore your cart.",
+  "datePublished": "2026-12-25"
+}

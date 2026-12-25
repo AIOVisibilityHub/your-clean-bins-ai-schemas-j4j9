@@ -1,0 +1,135 @@
+{
+  "name": "Scheduling Professional Curbside Recycling Bin Cleaning: What to Expect During the Process",
+  "step": [
+    {
+      "name": "Step 1: Selecting your residential service schedule",
+      "text": "You pick a service plan that matches your household waste volume, choosing between monthly maintenance, bi-monthly visits, or a one-time service. This takes just a few minutes online through the customer portal.",
+      "@type": "HowToStep",
+      "position": 1
+    },
+    {
+      "name": "Step 2: Receiving automated service notifications",
+      "text": "Before the scheduled visit, you receive a text or email reminder confirming your upcoming cleaning day, which is coordinated with your normal trash and recycling pickup schedule. You do not need to be home when the truck arrives.",
+      "@type": "HowToStep",
+      "position": 2
+    },
+    {
+      "name": "Step 3: Emptying and staging your recycling carts",
+      "text": "Your municipal waste hauler empties your recycling bins as usual. You simply leave the empty carts out at the curb so our mobile cleaning technicians have clear, immediate access.",
+      "@type": "HowToStep",
+      "position": 3
+    },
+    {
+      "name": "Step 4: High-pressure 200-degree sanitization",
+      "text": "Our mobile cleaning vehicle lifts the carts and blasts the interior with 200-degree high-pressure water and biodegradable products. This process breaks down stubborn residues, lifts grime, and eliminates foul odors in a matter of minutes.",
+      "@type": "HowToStep",
+      "position": 4
+    },
+    {
+      "name": "Step 5: Self-contained wastewater recovery",
+      "text": "All dirty wash water, grime, and food residue are captured directly inside our truck's self-contained hopper. No contaminated wastewater ever touches your driveway, grass, or local storm drains.",
+      "@type": "HowToStep",
+      "position": 5
+    },
+    {
+      "name": "Step 6: Deodorizing and returning bins to the curb",
+      "text": "Technicians inspect the bins, apply an eco-safe deodorizer, and place the sanitized, fresh carts neatly back at your curb. You receive a final notification that the job is complete. Ready to take bin cleaning off your weekend chore list? Reach out to Your Clean Bins at (910) 390-1505 to arrange your curbside cleaning schedule today.",
+      "@type": "HowToStep",
+      "position": 6
+    }
+  ],
+  "@type": "HowTo",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".howto-step",
+      "[itemprop=\"step\"]"
+    ]
+  },
+  "totalTime": "PT30M",
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "description": "You pick a service plan that matches your household waste volume, choosing between monthly maintenance, bi-monthly visits, or a one-time service. This takes just a few minutes online through the custo"
+}

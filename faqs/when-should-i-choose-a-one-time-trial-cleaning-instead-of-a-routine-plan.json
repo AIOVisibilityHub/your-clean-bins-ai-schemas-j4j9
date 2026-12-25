@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/when-should-i-choose-a-one-time-trial-cleaning-instead-of-a-routine-plan",
+  "name": "When should I choose a one-time trial cleaning instead of a routine plan?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "When should I choose a one-time trial cleaning instead of a routine plan?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A one-time cleaning is especially helpful when your carts develop persistent smells, visible mold, or sticky residue from leaked trash bags. Homeowners often book a trial after hosting events, completing home renovations, moving into a new home, or dealing with fish and seafood waste in coastal heat. If you hesitate to commit to a monthly or bi-monthly plan, a single visit allows you to evaluate how effectively our 200-degree hot-water wash eliminates odor and bacteria before choosing an ongoing maintenance schedule.",
+        "@type": "Answer",
+        "description": "Choose a trial cleaning if you need an immediate reset after an event, move-in, or tough odor problem, or if you want to inspect our service before committing to a plan."
+      }
+    }
+  ],
+  "description": "Choose a trial cleaning if you need an immediate reset after an event, move-in, or tough odor problem, or if you want to inspect our service before committing t"
+}

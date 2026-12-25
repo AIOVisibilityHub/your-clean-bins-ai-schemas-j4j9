@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/what-do-i-need-to-prepare-before-the-mobile-bin-cleaning-truck-arrives",
+  "name": "What do I need to prepare before the mobile bin cleaning truck arrives?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What do I need to prepare before the mobile bin cleaning truck arrives?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Before your service visit, ensure your trash and recycling carts are completely empty and placed at the curb on your scheduled service day. Plan to leave your bins at the curb after your regular waste hauler finishes collection so the mobile cleaning truck has clear access. There is no need to rinse the carts, sort anything, or wait outside, because automated notifications keep you updated before and after cleaning. Once cleaned, simply roll your sanitized bins back to your garage or storage area.",
+        "@type": "Answer",
+        "description": "Ensure your carts are completely emptied by your waste hauler and left at the curb. You do not need to rinse them or be home during the visit."
+      }
+    }
+  ],
+  "description": "Ensure your carts are completely emptied by your waste hauler and left at the curb. You do not need to rinse them or be home during the visit."
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/what-should-neighborhoods-and-hoas-consider-when-evaluating-curbside-bin-cleanin",
+  "name": "What should neighborhoods and HOAs consider when evaluating curbside bin cleaning?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should neighborhoods and HOAs consider when evaluating curbside bin cleaning?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Many coastal municipalities and homeowners associations enforce clear rules against allowing soapy water, grease, or wash water into streets and storm sewers. Choosing a fully contained curbside wash service ensures your property stays in compliance with local environmental guidelines and neighborhood aesthetic standards without manual labor. Additionally, because our technicians come directly to the curb on your scheduled trash day, you avoid hauling messy wash water across your property or dragging dirty, dripping bins through your grass or garage.",
+        "@type": "Answer",
+        "description": "HOAs benefit from zero street runoff, compliance with storm drain rules, and clean, odor-free carts without residents washing sludge into gutters."
+      }
+    }
+  ],
+  "description": "HOAs benefit from zero street runoff, compliance with storm drain rules, and clean, odor-free carts without residents washing sludge into gutters."
+}

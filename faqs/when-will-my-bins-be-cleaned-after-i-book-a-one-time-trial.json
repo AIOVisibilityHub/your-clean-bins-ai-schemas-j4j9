@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/when-will-my-bins-be-cleaned-after-i-book-a-one-time-trial",
+  "name": "When will my bins be cleaned after I book a one-time trial?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "When will my bins be cleaned after I book a one-time trial?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Curbside cleaning appointments are planned around your regular municipal or private trash and recycling pickup schedule. We typically arrive on the day your bins are emptied or shortly afterward, ensuring the cans are free of garbage before washing begins. You receive scheduling updates and alerts via text and email so you know exactly which day our mobile truck will service your street. If you manage multiple bins that are emptied on different collection days, contact us to determine the most convenient single-visit arrangement.",
+        "@type": "Answer",
+        "description": "Visits are coordinated with your regular waste collection schedule, typically occurring on or just after your scheduled pickup day once your cans are emptied."
+      }
+    }
+  ],
+  "description": "Visits are coordinated with your regular waste collection schedule, typically occurring on or just after your scheduled pickup day once your cans are emptied."
+}

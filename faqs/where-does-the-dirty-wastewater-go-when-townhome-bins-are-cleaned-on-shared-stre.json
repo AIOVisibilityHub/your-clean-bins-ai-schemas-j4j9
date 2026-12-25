@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/where-does-the-dirty-wastewater-go-when-townhome-bins-are-cleaned-on-shared-stre",
+  "name": "Where does the dirty wastewater go when townhome bins are cleaned on shared streets?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Where does the dirty wastewater go when townhome bins are cleaned on shared streets?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Our self-contained mobile wash system prevents all runoff, protecting community driveways, shared parking bays, and storm drainage networks. We clean carts right at the curb using 200-degree high-pressure hot water and biodegradable deodorizers. Instead of washing dirty grime into the gutter, every drop of wash water is suctioned into our vehicle's onboard holding hopper and disposed of safely according to environmental guidelines. This eliminates standing puddles, oily residue, and foul odors in tightly packed townhome developments.",
+        "@type": "Answer",
+        "description": "All wastewater is captured directly into our self-contained truck hopper and hauled away, keeping driveways and neighborhood storm drains clean."
+      }
+    }
+  ],
+  "description": "All wastewater is captured directly into our self-contained truck hopper and hauled away, keeping driveways and neighborhood storm drains clean."
+}

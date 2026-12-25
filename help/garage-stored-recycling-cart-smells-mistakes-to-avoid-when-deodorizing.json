@@ -1,0 +1,106 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Garage-Stored Recycling Cart Smells: Mistakes to Avoid When Deodorizing",
+  "publisher": {
+    "url": "https://yourcleanbins.com",
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Stashing your recycling cart inside the garage keeps your driveway tidy, but sour milk residues, sticky soda drippings, and beer remnants can make your whole garage smell awful. Avoid these common mistakes when trying to eliminate odors.\n\nCommon Mistakes to Avoid\n- Masking odors with air fresheners: Spraying room deodorizers or dropping scented disks into a dirty cart only covers the stench temporarily. Odors come from bacteria feeding on sticky residues, which must be washed away completely.\n- Using garden hoses with cold water: Cold hose water lacks the heat to break down dried sugars and oils clinging to interior corners.\n- Letting dirty water run into your garage or yard: Rinsing a cart in the garage or driveway creates puddles of bacteria-laden runoff that flow toward coastal storm drains.\n- Leaving the lid closed while damp: Trapping moisture inside a freshly rinsed bin encourages mold and musty odors in an enclosed garage.\n- Skipping routine upkeep: Waiting until summer heat intensifies odors makes buildup significantly harder to remove.\n\nProfessional sanitization uses 200°F high-pressure water and biodegradable deodorizers, capturing all runoff inside a mobile hopper. For a clean, odor-free garage in the Wilmington area, contact Your Clean Bins at (910) 390-1505.",
+  "datePublished": "2026-12-25"
+}

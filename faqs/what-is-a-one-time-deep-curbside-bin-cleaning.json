@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/what-is-a-one-time-deep-curbside-bin-cleaning",
+  "name": "What is a one-time deep curbside bin cleaning?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What is a one-time deep curbside bin cleaning?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A one-time deep curbside bin cleaning is a single, intensive service visit that cleans, sanitizes, and deodorizes trash or recycling cans without requiring an ongoing subscription. Your Clean Bins washes bins right at the curb using specialized mobile equipment. High-pressure water heated to 200 degrees blasts away built-up grime, residue, and bacteria, followed by biodegradable deodorizing products. Because the mobile unit utilizes a self-contained hopper, all wastewater is collected inside the vehicle rather than spilling onto your property. It is designed for homeowners dealing with severe buildup, seasonal odors, or pests who want a fresh start without committing to recurring maintenance.",
+        "@type": "Answer",
+        "description": "A one-time deep cleaning is a single curbside visit using 200-degree high-pressure hot water and biodegradable deodorizers to sanitize bins without requiring a subscription."
+      }
+    }
+  ],
+  "description": "A one-time deep cleaning is a single curbside visit using 200-degree high-pressure hot water and biodegradable deodorizers to sanitize bins without requiring a"
+}

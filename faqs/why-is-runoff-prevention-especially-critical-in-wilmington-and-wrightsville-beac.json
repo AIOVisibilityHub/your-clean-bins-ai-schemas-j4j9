@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/why-is-runoff-prevention-especially-critical-in-wilmington-and-wrightsville-beac",
+  "name": "Why is runoff prevention especially critical in Wilmington and Wrightsville Beach?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why is runoff prevention especially critical in Wilmington and Wrightsville Beach?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "In coastal communities like Wrightsville Beach and Wilmington, street storm drains empty directly into sensitive sounds, salt marshes, and tidal creeks without passing through a water treatment plant. Organic waste, oils, and bacteria rinsed from home garbage bins deplete oxygen levels and introduce dangerous pathogens into fragile marine nurseries. Using self-contained mobile sanitizing stops this non-point source pollution at the curb, helping coastal residents protect local fishing waters, tidal marshes, and public swimming areas.",
+        "@type": "Answer",
+        "description": "Storm drains in coastal Wilmington and Wrightsville Beach empty directly into marshes and sounds, so capturing runoff prevents raw bacteria and waste from polluting marine habitats."
+      }
+    }
+  ],
+  "description": "Storm drains in coastal Wilmington and Wrightsville Beach empty directly into marshes and sounds, so capturing runoff prevents raw bacteria and waste from pollu"
+}

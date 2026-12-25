@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-are-neighborhood-route-bin-cleaning-services-priced",
+  "name": "How are neighborhood route bin cleaning services priced?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How are neighborhood route bin cleaning services priced?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Pricing is structured by the frequency of your plan and how many carts you want washed per stop. Customers can choose between ongoing monthly maintenance, bi-monthly visits, or one-time deep cleanings. Ongoing subscriptions provide the lowest per-visit rate because regular maintenance prevents severe grime buildup, cutting down on time and cleaning resources. One-time deep cleanings cost slightly more per visit, making them ideal for move-outs, end-of-summer rental refreshes, or clearing out seasonal coastal mildew before committing to a routine schedule.",
+        "@type": "Answer",
+        "description": "Service is priced by cleaning frequency and bin count, with recurring monthly or bi-monthly plans offering lower rates than one-time deep cleans."
+      }
+    }
+  ],
+  "description": "Service is priced by cleaning frequency and bin count, with recurring monthly or bi-monthly plans offering lower rates than one-time deep cleans."
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-soon-after-an-event-or-holiday-party-can-you-clean-my-bins",
+  "name": "How soon after an event or holiday party can you clean my bins?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How soon after an event or holiday party can you clean my bins?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "We schedule post-event and seasonal bin visits on or immediately following your designated municipal trash collection day. This ensures your carts are fully empty so our high-pressure wash heads can thoroughly clean the interior base and walls. When booking after a party or seasonal cleanup, check your standard trash pickup calendar and select an available service slot right after your garbage is hauled away. Our operating hours run Monday through Friday from 8:00 AM to 4:00 PM, and Saturday from 8:00 AM to 12:00 PM.",
+        "@type": "Answer",
+        "description": "We schedule visits on or right after your standard trash collection day so bins are empty. Our trucks run Monday through Friday 8 AM to 4 PM and Saturday 8 AM to 12 PM."
+      }
+    }
+  ],
+  "description": "We schedule visits on or right after your standard trash collection day so bins are empty. Our trucks run Monday through Friday 8 AM to 4 PM and Saturday 8 AM t"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/when-is-the-best-time-to-schedule-bin-sanitizing-around-rental-turnover-and-pick",
+  "name": "When is the best time to schedule bin sanitizing around rental turnover and pickup days?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "When is the best time to schedule bin sanitizing around rental turnover and pickup days?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Service should be scheduled on the same day your municipal trash or recycling is collected, immediately after the waste hauler empties the carts. The cleaning equipment requires bins to be empty of loose bags and debris so the 200-degree high-pressure spray heads can thoroughly sanitize the entire interior. If local collection occurs early in the morning, bins remain curbside until our mobile unit arrives during normal operating hours: Monday through Friday, 8:00 AM to 4:00 PM, or Saturday, 8:00 AM to 12:00 PM.",
+        "@type": "Answer",
+        "description": "Schedule service on your regular trash collection day right after waste haulers empty the cans. Bins must be empty so the high-pressure system can sanitize the interior."
+      }
+    }
+  ],
+  "description": "Schedule service on your regular trash collection day right after waste haulers empty the cans. Bins must be empty so the high-pressure system can sanitize the"
+}

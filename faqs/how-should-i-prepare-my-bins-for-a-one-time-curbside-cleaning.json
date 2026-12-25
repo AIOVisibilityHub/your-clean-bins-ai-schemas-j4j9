@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-should-i-prepare-my-bins-for-a-one-time-curbside-cleaning",
+  "name": "How should I prepare my bins for a one-time curbside cleaning?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How should I prepare my bins for a one-time curbside cleaning?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Before our mobile unit arrives, confirm that your trash or recycling collectors have already emptied your carts. Our equipment cannot wash bins containing household garbage or loose debris. Place the empty carts at the curb or along the street edge so our mobile cleaning truck can access them easily. If your pickup schedule changes due to a holiday, inform us in advance so we can align our visit with your actual collection day. You do not need to provide water hoses or power cords; our mobile unit is completely self-contained.",
+        "@type": "Answer",
+        "description": "Ensure your bins are fully emptied by your waste hauler and placed at the curb. Our self-contained truck handles everything else without needing your water or power."
+      }
+    }
+  ],
+  "description": "Ensure your bins are fully emptied by your waste hauler and placed at the curb. Our self-contained truck handles everything else without needing your water or p"
+}

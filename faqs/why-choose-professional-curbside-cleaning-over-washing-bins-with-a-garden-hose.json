@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/why-choose-professional-curbside-cleaning-over-washing-bins-with-a-garden-hose",
+  "name": "Why choose professional curbside cleaning over washing bins with a garden hose?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why choose professional curbside cleaning over washing bins with a garden hose?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Professional curbside cleaning uses self-contained mobile equipment that heats water to 200 degrees at high pressure, breaking down grease, bacteria, and debris that standard cold-water garden hoses cannot remove. Cleaning cans yourself with a hose also washes dirty, contaminated runoff across your driveway and into municipal storm sewers. Our mobile cleaning truck captures every gallon of wastewater directly into an onboard recovery tank for safe disposal, preventing street pollution and saving you the time, equipment, and mess of manual scrubbing.",
+        "@type": "Answer",
+        "description": "We use 200-degree water to sanitize bins and capture all dirty runoff inside our truck, keeping bacteria and wastewater off your driveway and out of storm drains."
+      }
+    }
+  ],
+  "description": "We use 200-degree water to sanitize bins and capture all dirty runoff inside our truck, keeping bacteria and wastewater off your driveway and out of storm drain"
+}

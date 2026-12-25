@@ -1,0 +1,106 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "How to Compare Monthly and Bi-Monthly Curbside Bin Sanitizing Plans",
+  "publisher": {
+    "url": "https://yourcleanbins.com",
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Choosing a curbside bin cleaning plan usually comes down to household size, cooking habits, and how you store your trash carts between collection days. Both monthly and bi-monthly sanitizing plans keep bacteria under control, but deciding between them depends on how fast grime builds up at your home.\n\nHow to Compare Your Options:\n- Storage location: If you store garbage cans inside an attached garage, monthly cleaning is usually best to stop sour smells and bacteria from seeping into your home. Outdoor storage in shaded areas can often be managed with bi-monthly care.\n- Household waste volume: Busy homes with young children in diapers, pet waste, or regular coastal seafood meals generate high levels of bacteria that break down fast in humid weather, making 12 cleanings a year ideal.\n- Budget and schedule: A bi-monthly plan delivers 6 visits per year, offering a budget-friendly maintenance schedule that prevents heavy build-up without monthly service.\n- One-time reset versus routine care: If you are preparing for a move, hosting a large event, or testing out the service, a one-time cleaning lets you experience the results before enrolling in a regular route.\n\nWhat to Do Next:\nYour Clean Bins uses 200-degree high-pressure water and biodegradable deodorizers to sanitize your bins right at the curb. Contact Stephan Kraemer and the team at (910) 390-1505 or sign up online at yourcleanbins.com to choose the right schedule for your home.",
+  "datePublished": "2026-12-25"
+}

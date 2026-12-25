@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-do-i-choose-between-a-one-time-cleaning-and-a-recurring-curbside-plan",
+  "name": "How do I choose between a one-time cleaning and a recurring curbside plan?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I choose between a one-time cleaning and a recurring curbside plan?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A one-time deep cleaning works well for moving into a new home or clearing out an extreme seasonal mess, but recurring monthly or bi-monthly plans deliver better long-term odor and hygiene control. In warm coastal climates, bacteria, mold, and fly larvae reproduce quickly in organic residues, often returning within weeks of a single wash. Choosing a recurring plan prevents sludge from re-accumulating on cart walls and ensures consistent runoff-free sanitization throughout the year, whereas one-time cleanings require booking each appointment as problems resurface.",
+        "@type": "Answer",
+        "description": "One-time service fixes immediate seasonal messes, while monthly or bi-monthly plans stop bacteria and grime from building back up in warm weather."
+      }
+    }
+  ],
+  "description": "One-time service fixes immediate seasonal messes, while monthly or bi-monthly plans stop bacteria and grime from building back up in warm weather."
+}

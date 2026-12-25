@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/are-the-cleaning-products-used-during-curbside-bin-sanitizing-environmentally-sa",
+  "name": "Are the cleaning products used during curbside bin sanitizing environmentally safe?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Are the cleaning products used during curbside bin sanitizing environmentally safe?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, all deodorizing and cleaning products used alongside our 200-degree high-pressure water system are fully biodegradable. The high water temperature does the heavy lifting by melting coagulated oils and neutralizing odor-causing bacteria on contact, reducing the need for harsh chemicals. Even though our deodorizers are environmentally gentle, the wash water is still entirely contained within our mobile recovery tank. We never allow detergent mixtures or loosened trash residue to soak into your yard or flow toward the street gutter.",
+        "@type": "Answer",
+        "description": "Yes. The service uses biodegradable deodorizers paired with 200-degree water, and all dirty water is fully captured inside the truck hopper."
+      }
+    }
+  ],
+  "description": "Yes. The service uses biodegradable deodorizers paired with 200-degree water, and all dirty water is fully captured inside the truck hopper."
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/why-is-bin-sanitizing-especially-important-for-homes-selling-in-coastal-north-ca",
+  "name": "Why is bin sanitizing especially important for homes selling in coastal North Carolina?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why is bin sanitizing especially important for homes selling in coastal North Carolina?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Warm, humid coastal conditions accelerate the breakdown of organic waste, rapidly creating severe odors, fly infestations, and mold inside outdoor carts. In beach communities like Wrightsville Beach and Wilmington, prospective buyers touring outdoor decks, ground-level carports, or garages will immediately notice stagnant bin stench. Professional 200-degree sanitization strips away marine moisture grime and bacteria that standard rinsing cannot touch, ensuring your home smells fresh during warm-weather showings.",
+        "@type": "Answer",
+        "description": "Coastal heat and humidity cause bacteria and foul smells to multiply fast. Hot-water sanitization strips away odors before buyers inspect garages or carports."
+      }
+    }
+  ],
+  "description": "Coastal heat and humidity cause bacteria and foul smells to multiply fast. Hot-water sanitization strips away odors before buyers inspect garages or carports."
+}

@@ -1,0 +1,106 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Choosing a Bin Cleaning Schedule for Your Garage-Stored Recycling Cart",
+  "publisher": {
+    "url": "https://yourcleanbins.com",
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "When your HOA requires waste bins to stay out of sight, your recycling cart often ends up inside the garage. Without regular attention, enclosed heat turns leftover liquids into an unpleasant household nuisance. Deciding between routine maintenance and seasonal cleans depends on several clear factors.\n\nWhat Can Change the Right Choice\n- Storage temperature: Warm garages amplify bacterial growth quickly. If your garage faces the afternoon sun, regular cleanings are essential to prevent heavy smells.\n- Household volume: Homes with active families sorting drink containers, food jars, and juice bottles build up sticky bottom grime much faster than low-volume households.\n- Plan options: If you produce steady recyclables year-round, a monthly plan (12 visits per year) ensures the garage stays fresh constantly. If your volume is moderate, a bi-monthly plan provides 6 scheduled cleanings a year at great value. For moving or post-event resets, a one-time clean gets you back to baseline.\n- Environmental protection: A structured plan ensures all wastewater is captured in a mobile hopper rather than draining into local coastal waterways.\n\nChoosing the right schedule keeps your garage usable and smelling fresh year-round. Call Your Clean Bins at (910) 390-1505 or visit yourcleanbins.com to choose the right residential plan for your home.",
+  "datePublished": "2026-12-25"
+}

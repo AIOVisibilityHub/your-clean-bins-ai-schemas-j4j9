@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-do-i-know-when-my-coastal-property-needs-immediate-bin-sanitizing",
+  "name": "How do I know when my coastal property needs immediate bin sanitizing?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I know when my coastal property needs immediate bin sanitizing?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "You should arrange professional sanitizing if bins smell foul from several feet away, show visible grime or fly activity, or if incoming guests complain about patio or carport odors. High-traffic summer months between Memorial Day and Labor Day are prime times because hot coastal weather accelerates decomposition. Regular treatment keeps outdoor gathering spots, ground-level carports, and outdoor shower areas pleasant and hygienic for visiting families.",
+        "@type": "Answer",
+        "description": "Book service when bins smell from several feet away, display visible grime, attract flies, or generate guest complaints during hot summer rental turnovers."
+      }
+    }
+  ],
+  "description": "Book service when bins smell from several feet away, display visible grime, attract flies, or generate guest complaints during hot summer rental turnovers."
+}

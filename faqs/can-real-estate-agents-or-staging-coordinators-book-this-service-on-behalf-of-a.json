@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/can-real-estate-agents-or-staging-coordinators-book-this-service-on-behalf-of-a",
+  "name": "Can real estate agents or staging coordinators book this service on behalf of a seller?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can real estate agents or staging coordinators book this service on behalf of a seller?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, real estate agents and listing coordinators frequently arrange bin cleaning on behalf of seller clients across Wilmington, Leland, Belville, and nearby towns. Because clients do not need to be home and scheduling is handled through automated notifications, agents can order one-time flushes as part of their standard listing preparation checklist. In neighborhoods with active HOAs, coordinating group service or ensuring carts comply with cleanliness standards helps prevent neighborhood fines during the listing window.",
+        "@type": "Answer",
+        "description": "Yes, agents and home stagers can book curbside service directly. No one needs to be on-site, and text notifications confirm when carts are clean."
+      }
+    }
+  ],
+  "description": "Yes, agents and home stagers can book curbside service directly. No one needs to be on-site, and text notifications confirm when carts are clean."
+}

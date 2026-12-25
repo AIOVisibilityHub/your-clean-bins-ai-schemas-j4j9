@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-long-does-curbside-cart-sanitizing-take-and-when-is-it-performed",
+  "name": "How long does curbside cart sanitizing take, and when is it performed?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How long does curbside cart sanitizing take, and when is it performed?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Cleaning typically takes place on your designated trash collection day or the following morning, right after your waste hauler empties the carts. Our mobile unit cleans both the inside and outside of each cart in a matter of minutes using automated 360-degree spray heads and 200-degree water. Because the system is self-contained and operates curbside, there is no downtime or waiting period; carts are deodorized, dry quickly, and are ready for immediate use.",
+        "@type": "Answer",
+        "description": "Curbside cleaning takes just a few minutes per cart on or right after your regular trash pickup day, leaving your bins clean, deodorized, and immediately ready for use."
+      }
+    }
+  ],
+  "description": "Curbside cleaning takes just a few minutes per cart on or right after your regular trash pickup day, leaving your bins clean, deodorized, and immediately ready"
+}

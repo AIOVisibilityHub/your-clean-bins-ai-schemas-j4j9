@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/do-residents-need-to-be-home-when-their-townhome-bins-are-sanitized",
+  "name": "Do residents need to be home when their townhome bins are sanitized?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do residents need to be home when their townhome bins are sanitized?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "No, residents do not need to be home or present for curbside service. As long as your garbage and recycling carts are empty and placed at the curb or designated neighborhood collection pad, our mobile crew can complete the job. Because townhome driveways and alleyways are often compact, having bins placed consistently along the curb ensures our equipment can access them smoothly. Once finished, you will receive a completion notification so you can return your bins inside your property line.",
+        "@type": "Answer",
+        "description": "No, residents do not need to be home. Simply leave empty bins at the curb on your scheduled service day, and we handle the rest."
+      }
+    }
+  ],
+  "description": "No, residents do not need to be home. Simply leave empty bins at the curb on your scheduled service day, and we handle the rest."
+}

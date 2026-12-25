@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-is-neighborhood-group-or-hoa-bin-cleaning-priced",
+  "name": "How is neighborhood group or HOA bin cleaning priced?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How is neighborhood group or HOA bin cleaning priced?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Group bin cleaning pricing depends on the total number of participating homes, the count of bins per household, and the frequency of service selected. HOAs and neighborhood groups often qualify for discounted group rates compared to individual residential plans because our mobile units can service homes consecutively along the same street. Communities can choose between one-time deep cleanings, bi-monthly maintenance, or recurring monthly plans. To get an accurate proposal, community organizers simply provide an estimated household count, service frequency preference, and neighborhood location.",
+        "@type": "Answer",
+        "description": "Pricing is based on community size, bin count, and frequency. Groups receive discounted rates compared to single-home plans when homes are serviced along the same route."
+      }
+    }
+  ],
+  "description": "Pricing is based on community size, bin count, and frequency. Groups receive discounted rates compared to single-home plans when homes are serviced along the sa"
+}

@@ -1,0 +1,106 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Complete Guide to Bi-Monthly Curbside Trash Bin Cleaning for Coastal Homes",
+  "publisher": {
+    "url": "https://yourcleanbins.com",
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Overview:\nBi-monthly curbside trash bin cleaning offers a balanced, practical schedule for homeowners who want clean, odor-free cans without the expense of twelve visits a year. With six scheduled visits spaced evenly through the year, your containers receive thorough deep cleanings that stop grime buildup before it attracts pests or creates offensive odors.\n\nKey Benefits:\nSix annual cleanings at just $179.70 deliver substantial cost savings compared to calling for sporadic single visits. Using 200-degree high-pressure water, professional mobile units sanitize surfaces and kill odor-causing bacteria without harsh synthetic chemicals. Furthermore, all wastewater is captured directly in an onboard collection hopper, safeguarding local coastal storm drains from contaminated runoff.\n\nProcess Breakdown:\nYour service runs on your normal trash pickup day. After your local waste hauler empties your containers, our mobile wash unit pulls up to your curb. High-temperature water heads blast interior walls and exterior handles, followed by eco-friendly deodorizers that leave containers clean and fresh. Automated text and email alerts notify you when the work is complete.\n\nReal Examples:\nBusy families in Wilmington and Wrightsville Beach often find that standard monthly plans offer more visits than necessary during mild winter months, while a one-time cleaning wears off too fast. A bi-monthly schedule gives them consistent protection through hot summers and damp springs.\n\nGet Started:\nSet up hassle-free bi-monthly service today by visiting yourcleanbins.com or calling (910) 390-1505 to secure your spot on the neighborhood route.",
+  "datePublished": "2026-12-25"
+}

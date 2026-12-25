@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/can-i-book-a-one-time-bin-sanitizing-service-just-for-moving-in-or-out",
+  "name": "Can I book a one-time bin sanitizing service just for moving in or out?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I book a one-time bin sanitizing service just for moving in or out?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, you can schedule a single visit specifically for moving. Your Clean Bins offers one-time deep cleanings for trash and recycling carts, making it simple to sanitize bins without committing to a recurring plan. If you are vacating a rental or preparing a home for sale, a one-off service ensures carts are clean for the next occupant. If you just moved into a new property, you can start with a one-time cleaning to eliminate prior odors and grime, then switch to a monthly or bi-monthly plan later if desired.",
+        "@type": "Answer",
+        "description": "Yes. Your Clean Bins provides one-time deep cleanings for move-ins and move-outs, as well as recurring monthly or bi-monthly plans if you want ongoing care."
+      }
+    }
+  ],
+  "description": "Yes. Your Clean Bins provides one-time deep cleanings for move-ins and move-outs, as well as recurring monthly or bi-monthly plans if you want ongoing care."
+}

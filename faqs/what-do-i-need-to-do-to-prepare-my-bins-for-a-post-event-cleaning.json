@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/what-do-i-need-to-do-to-prepare-my-bins-for-a-post-event-cleaning",
+  "name": "What do I need to do to prepare my bins for a post-event cleaning?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What do I need to do to prepare my bins for a post-event cleaning?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "You only need to leave your trash and recycling carts empty at the curb on your scheduled service day. Please ensure all event trash bags, cardboard, and loose debris have been emptied by your local waste collector before our truck arrives. You do not need to be home or wait outside during the cleaning. We send automated text and email alerts before our arrival and once the work is finished, letting you move clean, deodorized bins back to your garage at your convenience.",
+        "@type": "Answer",
+        "description": "Simply leave your bins empty at the curb after your trash has been collected. You do not need to be home; we will send text and email alerts before and after we finish."
+      }
+    }
+  ],
+  "description": "Simply leave your bins empty at the curb after your trash has been collected. You do not need to be home; we will send text and email alerts before and after we"
+}

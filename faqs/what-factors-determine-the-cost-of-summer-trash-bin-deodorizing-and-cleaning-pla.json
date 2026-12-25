@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/what-factors-determine-the-cost-of-summer-trash-bin-deodorizing-and-cleaning-pla",
+  "name": "What factors determine the cost of summer trash bin deodorizing and cleaning plans?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What factors determine the cost of summer trash bin deodorizing and cleaning plans?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Pricing depends on whether you select a recurring plan—such as monthly or bi-monthly maintenance—or a single one-time deep clean, as well as the number of bins you register. Recurring plans provide the lowest per-cleaning cost per can and ensure consistent odor suppression during high-heat months. One-time cleanings carry a higher single-visit rate but provide immediate relief for heavily soiled carts. Group service options are also available for neighborhoods and HOAs looking to reduce per-home costs while managing community-wide odors.",
+        "@type": "Answer",
+        "description": "Costs depend on whether you select recurring or one-time service, the number of bins cleaned, and whether your neighborhood qualifies for HOA group discounts."
+      }
+    }
+  ],
+  "description": "Costs depend on whether you select recurring or one-time service, the number of bins cleaned, and whether your neighborhood qualifies for HOA group discounts."
+}

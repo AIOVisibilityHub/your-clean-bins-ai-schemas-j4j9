@@ -1,0 +1,106 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Signs It Is Time to Schedule Professional 200-Degree Trash Bin Washing",
+  "publisher": {
+    "url": "https://yourcleanbins.com",
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "When warm coastal temperatures hit, outdoor trash carts become prime breeding grounds for harmful bacteria, insect larvae, and foul smells. If you are deciding whether to schedule professional curbside disinfection, certain red flags indicate household cleaning methods are no longer keeping up with the problem.\n\nSignals It Is Time to Call a Professional:\n- Persistent sour stench: If opening your bin releases a wave of rotten odor even right after the trash collector leaves, organic residue is rotting deep inside the plastic pores.\n- Visible buildup and dark residue: Thick, sticky sludge along the bottom corners resists regular garden hose pressure and needs commercial hot-water blasting to dissolve.\n- Pest and insect activity: Flies circling your cans or maggots appearing under the lid mean rotting matter is actively attracting pests right near your garage or patio.\n- Odor transferring to your garage: Storing foul-smelling cans inside an attached garage can quickly ruin your indoor air quality and bring flies near living spaces.\n- Health concerns for your household: Handling contaminated bin lids and handles without proper sanitization exposes your family to everyday bacteria.\n\nWhat to Do Next:\nYour Clean Bins cleans, sanitizes, and deodorizes curbside carts with 200-degree high-pressure hot water and eco-safe products, capturing all wastewater on-site. Call (910) 390-1505 or visit yourcleanbins.com to book your cleaning plan today.",
+  "datePublished": "2026-12-25"
+}

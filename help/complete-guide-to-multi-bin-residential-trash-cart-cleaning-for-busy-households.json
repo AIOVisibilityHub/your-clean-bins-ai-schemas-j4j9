@@ -1,0 +1,106 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Complete Guide to Multi-Bin Residential Trash Cart Cleaning for Busy Households",
+  "publisher": {
+    "url": "https://yourcleanbins.com",
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Overview:\nMulti-bin residential trash cart cleaning is tailored for active households, rental properties, and large families that manage two or more garbage and recycling containers. Rather than leaving one container clean while another harbors bacteria and grime, multi-bin cleaning sanitizes all your carts in a single curbside visit.\n\nKey Benefits:\nCleaning all residential carts together eliminates cross-contamination between garbage and recycling containers. Professional sanitization utilizes 200-degree high-pressure water that cuts through grease, sticky syrups, and stuck-on waste without relying on harsh environmental toxins. Because our self-contained mobile units collect every ounce of wash water, your driveway stays pristine and local coastal waterways remain protected.\n\nProcess Breakdown:\nOn your regular trash pickup day, leave all your empty household containers at the street. Our mobile cleaning vehicle lifts each cart into an enclosed hopper, spraying interior and exterior walls with heated, high-pressure water and eco-friendly deodorizers. You receive text or email updates before and after service, so you never have to be home or wait around outside.\n\nReal Examples:\nA family in Leland with two teenagers generates high volumes of sports drink bottles and kitchen waste, filling two trash bins and a recycling cart each week. Coordinating multi-bin curbside cleaning ensures all three containers are cleaned simultaneously, keeping their attached garage completely odor-free.\n\nGet Started:\nTo set up multi-bin curbside trash and recycling cleaning for your home, head over to yourcleanbins.com or call Your Clean Bins at (910) 390-1505 today.",
+  "datePublished": "2026-12-25"
+}

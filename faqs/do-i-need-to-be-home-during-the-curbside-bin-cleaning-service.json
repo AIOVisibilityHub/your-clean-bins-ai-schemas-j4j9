@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/do-i-need-to-be-home-during-the-curbside-bin-cleaning-service",
+  "name": "Do I need to be home during the curbside bin cleaning service?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need to be home during the curbside bin cleaning service?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "No, you do not need to be home when your bins are serviced. Our curbside wash system operates completely independently from your house utilities, carrying its own water supply and power. We send text and email alerts before our arrival and after the job is done, confirming your bins have been cleaned, sanitized, and deodorized. You can go about your day while we handle the entire process at your curb.",
+        "@type": "Answer",
+        "description": "No, you do not need to be home. We send text and email alerts before and after service, cleaning empty bins right at the curb."
+      }
+    }
+  ],
+  "description": "No, you do not need to be home. We send text and email alerts before and after service, cleaning empty bins right at the curb."
+}

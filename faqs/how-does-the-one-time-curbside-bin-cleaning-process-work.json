@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-does-the-one-time-curbside-bin-cleaning-process-work",
+  "name": "How does the one-time curbside bin cleaning process work?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How does the one-time curbside bin cleaning process work?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Our cleaning process happens directly at your curb using a specialized mobile wash truck. After your trash or recycling is emptied, the mobile unit lifts your cans over custom wash heads that blast the interior and exterior with 200-degree high-pressure water. This hot-water wash breaks down grease, sticky residues, and biological matter before an application of biodegradable deodorizers. A crucial part of this process is environmental containment: all contaminated runoff drains directly into an onboard recovery hopper. Once finished, we set your clean bins back by your curb, and you receive an email or text notification that the service is complete.",
+        "@type": "Answer",
+        "description": "We lift empty bins over mobile wash heads at your curb, blast them with 200-degree water and biodegradable deodorizer, and collect all dirty runoff inside our truck."
+      }
+    }
+  ],
+  "description": "We lift empty bins over mobile wash heads at your curb, blast them with 200-degree water and biodegradable deodorizer, and collect all dirty runoff inside our t"
+}

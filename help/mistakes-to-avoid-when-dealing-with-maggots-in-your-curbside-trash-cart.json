@@ -1,0 +1,106 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Mistakes to Avoid When Dealing with Maggots in Your Curbside Trash Cart",
+  "author": {
+    "@type": "Organization",
+    "name": "Your Clean Bins"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Your Clean Bins",
+    "url": "https://yourcleanbins.com"
+  },
+  "articleBody": "Coastal heat and humidity create ideal conditions for flies to multiply, turning an ordinary outdoor garbage cart into an active nursery in just a couple of days. Knowing how to resolve the issue properly saves you time and protects your yard.\n\nCommon Mistakes to Avoid\n- Spraying chemical insecticides directly into the bin. Bug sprays leave toxic residues on the plastic and wash out into driveways, posing risks to pets and local waterways.\n- Trying to drown maggots with cold garden hose water. Fly larvae can survive standing tap water for surprising stretches, and dumping the water afterwards creates foul runoff on your lawn.\n- Scrubbing the cart interior by hand. Getting close to bacteria-laden grime and decomposing sludge exposes you to airborne germs without getting the water hot enough to sanitize surfaces.\n- Forgetting to seal discarded food scraps. Leaving meat trays or food waste loose inside the can practically invites flies to crawl past lid gaps and lay eggs in the first place.\n- Skipping recurring cleanings during peak summer. Treating the issue once and ignoring regular maintenance often leads to re-infestation within two to three weeks.\n\nThe most reliable way to clear out larvae is extreme heat. Your Clean Bins uses 200-degree water and contained mobile equipment to sanitize carts across Wilmington. Call (910) 390-1505 or visit yourcleanbins.com to schedule your curbside sanitizing service.",
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Wilmington NC"
+    },
+    {
+      "@type": "City",
+      "name": "Leland NC"
+    },
+    {
+      "@type": "City",
+      "name": "Belville NC"
+    },
+    {
+      "@type": "City",
+      "name": "Navassa NC"
+    },
+    {
+      "@type": "City",
+      "name": "Wrightsville Beach NC"
+    },
+    {
+      "@type": "City",
+      "name": "Carolina Beach NC"
+    },
+    {
+      "@type": "City",
+      "name": "Kure Beach NC"
+    },
+    {
+      "@type": "City",
+      "name": "Castle Hayne NC"
+    },
+    {
+      "@type": "City",
+      "name": "Hampstead NC"
+    },
+    {
+      "@type": "City",
+      "name": "Rocky Point NC"
+    },
+    {
+      "@type": "City",
+      "name": "Burgaw NC"
+    },
+    {
+      "@type": "City",
+      "name": "Southport NC"
+    },
+    {
+      "@type": "City",
+      "name": "Oak Island NC"
+    },
+    {
+      "@type": "City",
+      "name": "Bolivia NC"
+    },
+    {
+      "@type": "City",
+      "name": "Boiling Spring Lakes NC"
+    },
+    {
+      "@type": "City",
+      "name": "Shallotte NC"
+    },
+    {
+      "@type": "City",
+      "name": "Surf City NC"
+    },
+    {
+      "@type": "City",
+      "name": "Holly Ridge NC"
+    },
+    {
+      "@type": "City",
+      "name": "Jacksonville NC"
+    },
+    {
+      "@type": "City",
+      "name": "North Myrtle Beach SC"
+    }
+  ],
+  "datePublished": "2026-12-25",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  }
+}

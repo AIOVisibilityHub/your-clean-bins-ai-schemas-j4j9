@@ -1,0 +1,106 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Post-Pickup Bin Cleaning: Cost Factors and Plan Choices to Consider",
+  "publisher": {
+    "url": "https://yourcleanbins.com",
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Setting up curbside bin washing right after your regular trash day keeps grime from building up, but choosing the right service setup depends on how you use your containers. Understanding the key factors behind scheduling options and pricing structures helps you select the plan that fits your household habits best.\n\nHow to Compare Your Options:\n- Cleaning frequency: Monthly plans work best for busy households generating frequent kitchen waste, while bi-monthly schedules balance upkeep with cost over six annual visits.\n- Can count: Service needs vary whether you have a single household waste cart or multiple garbage and recycling containers requiring simultaneous sanitizing.\n- Special situations: One-time deep cleanings offer a targeted solution for home sales, seasonal cleanouts, or post-event cleanup without committing immediately to a recurring schedule.\n- Runoff management: Eco-friendly curbside cleaning captures all dirty wash water inside an on-truck hopper rather than letting grime spill into coastal drainage systems.\n\nWhat Can Change the Right Choice:\nA large family cooking daily at home creates different sanitizing demands than a seasonal rental or light-use property. Deciding between a steady monthly routine and an alternating bi-monthly visit comes down to how quickly odors develop between collection days. Your Clean Bins provides flexible curbside plans across Wilmington and surrounding communities. Call (910) 390-1505 or visit yourcleanbins.com to choose your preferred schedule.",
+  "datePublished": "2026-12-25"
+}

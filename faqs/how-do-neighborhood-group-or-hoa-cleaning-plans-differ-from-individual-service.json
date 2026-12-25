@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-do-neighborhood-group-or-hoa-cleaning-plans-differ-from-individual-service",
+  "name": "How do neighborhood group or HOA cleaning plans differ from individual service?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do neighborhood group or HOA cleaning plans differ from individual service?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Neighborhood group and HOA plans allow communities to consolidate service onto regular route days for greater efficiency and value. Deciding between individual and neighborhood group booking often comes down to participation and billing preferences. Individual homeowners can independently select monthly, bi-monthly, or one-time visits tailored to their personal bin usage. In contrast, an HOA or neighborhood group plan arranges community-wide route visits, ensuring every home on the block maintains sanitized, odor-free carts while minimizing weekly heavy truck traffic across local residential streets.",
+        "@type": "Answer",
+        "description": "Group plans schedule community-wide service on collection days to lower traffic and keep entire streets clean, while individual plans offer flexible, house-by-house scheduling."
+      }
+    }
+  ],
+  "description": "Group plans schedule community-wide service on collection days to lower traffic and keep entire streets clean, while individual plans offer flexible, house-by-h"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/when-should-i-schedule-bin-cleaning-if-hurricane-waste-collection-is-running-beh",
+  "name": "When should I schedule bin cleaning if hurricane waste collection is running behind?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "When should I schedule bin cleaning if hurricane waste collection is running behind?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "You should book service immediately after your municipal or private waste hauler completes their delayed post-storm run. Bins must be completely empty before our truck can lift and clean them. While regular trash schedules may take days to normalize across coastal North Carolina, municipal crews prioritize emptying waste first. Once your bins are emptied, our mobile unit visits your curb during operating hours. You receive automated text and email notifications before our arrival and after the job is completed, so you do not have to wait home.",
+        "@type": "Answer",
+        "description": "Schedule your bin rescue immediately after your municipal waste hauler empties your carts, as bins must be completely empty before our mobile cleaning system can wash them."
+      }
+    }
+  ],
+  "description": "Schedule your bin rescue immediately after your municipal waste hauler empties your carts, as bins must be completely empty before our mobile cleaning system ca"
+}

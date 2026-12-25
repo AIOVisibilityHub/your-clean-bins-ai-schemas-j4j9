@@ -1,0 +1,106 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Questions to Ask Before Hiring a Curbside Trash Bin Cleaner",
+  "publisher": {
+    "url": "https://yourcleanbins.com",
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Booking a contactless mobile bin cleaning service is a convenient way to keep your carts sanitary, but not every provider operates with the same equipment or environmental standards. Asking a few practical questions ensures your property and neighborhood stay protected.\n\nQuestions to Ask Before You Decide\n- How do you handle wastewater containment? Proper mobile operations collect all dirty wash water inside an onboard holding tank rather than washing grime down the street into local storm drains.\n- What water temperature do you clean with? Cold water only moves grease around. Inquiring whether the rig uses 200-degree hot water ensures stubborn bacteria and stuck food waste are genuinely broken down.\n- Do I need to be present during service? A truly contactless system operates entirely while you are away, coordinating automatically with your regular trash collection schedule.\n- Are your deodorizing products safe for families and pets? Verifying the use of biodegradable, eco-safe cleaning formulas keeps your yard and driveway free from harsh chemicals.\n- What recurring plans are available? Flexible services offer monthly, bi-monthly, and one-off options so you can match seasonal needs.\n\nWhat to Do Next\nAsking the right questions upfront saves you from messy surprises on your driveway. Stephan Kraemer and the team at Your Clean Bins provide self-contained, eco-friendly mobile cleanings across the Cape Fear area. Call (910) 390-1505 or visit yourcleanbins.com to choose your service plan today.",
+  "datePublished": "2026-12-25"
+}

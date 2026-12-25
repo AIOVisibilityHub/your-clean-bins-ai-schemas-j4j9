@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/what-is-the-difference-between-diy-bin-washing-and-professional-curbside-service",
+  "name": "What is the difference between DIY bin washing and professional curbside service for an HOA?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What is the difference between DIY bin washing and professional curbside service for an HOA?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Hosing out carts by hand uses cold tap water that spreads grease, fails to kill lingering bacteria, and drains dirty runoff into community streets, lawns, and storm basins. In contrast, our purpose-built mobile cleaning trucks lift containers and blast interiors with 200-degree water at high pressure, effectively removing baked-on grime and odor-causing microbes. Furthermore, DIY washing consumes substantial water and resident labor, whereas our commercial process uses self-contained hot water, biodegradable deodorizers, and complete wastewater containment to uphold community sanitation standards without resident effort.",
+        "@type": "Answer",
+        "description": "DIY washing uses cold water and washes grease into storm drains. Our mobile units use 200-degree hot water and capture all dirty runoff safely on board the truck."
+      }
+    }
+  ],
+  "description": "DIY washing uses cold water and washes grease into storm drains. Our mobile units use 200-degree hot water and capture all dirty runoff safely on board the truc"
+}

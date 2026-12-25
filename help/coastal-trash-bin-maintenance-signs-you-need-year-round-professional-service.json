@@ -1,0 +1,106 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Coastal Trash Bin Maintenance: Signs You Need Year-Round Professional Service",
+  "publisher": {
+    "url": "https://yourcleanbins.com",
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Living near the coast brings salt air, high humidity, and long summer heat waves that turn outdoor trash cans into breeding grounds for bacteria and foul smells. Many homeowners assume bin cleaning is strictly a warm-weather task, but coastal winters and shoulder seasons also bring moisture and pest activity that keep grime active year-round.\n\nWhen Professional Guidance Helps:\n- Heavy humidity traps damp residue at the bottom of plastic cans, creating persistent mold, mildew, and sour odors even in cooler months.\n- Coastal pests like raccoons, rodents, and insects continue inspecting outdoor cans stored along garage walls or side yards.\n- Seafood scraps, wet beach trash, or marsh dampness accelerate bacterial decomposition inside enclosed containers.\n- HOA guidelines or neighborhood standards require clean exterior property appearances and odor-free storage throughout every season.\n- Rinsing bins yourself in winter or summer wastes water and leaves dirty, contaminated runoff sitting in your driveway.\n\nWhat to Do Next:\nProfessional year-round maintenance eliminates seasonal guesswork. With hot-water sanitization and complete wastewater containment, your bins remain fresh through summer humidity and coastal winter dampness alike. When home cleaning methods cannot keep up with regional weather, partner with a dependable local provider. Call Your Clean Bins at (910) 390-1505 or visit yourcleanbins.com to establish a year-round curbside cleaning routine.",
+  "datePublished": "2026-12-25"
+}

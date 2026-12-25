@@ -1,0 +1,106 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Selecting a Curbside Bin Disinfection Plan: Mistakes to Avoid",
+  "publisher": {
+    "url": "https://yourcleanbins.com",
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Keeping your outdoor trash and recycling carts free of germs sounds straightforward, but many homeowners make choices that leave bacteria behind or cause environmental headaches. When you are ready to set up professional curbside disinfection, avoiding these common errors will save you time and money.\n\nCommon Mistakes to Avoid:\n- Relying on cold garden hose rinses: Cold tap water cannot break down bacteria-laden grease. It just creates puddle-filled cans that smell worse when the lid is closed.\n- Washing cans over driveways and street gutters: Allowing contaminated dirty water to run into coastal storm drains harms local waterways and spreads germs across your property.\n- Spraying harsh chemical bleach: Household bleach can damage plastic carts over time and create toxic runoff without lifting heavy, caked-on organic residue.\n- Skipping the recycling cart: Sticky soda cans, milk jugs, and food packaging make recycling bins just as prone to bacteria and fruit flies as regular trash carts.\n- Waiting until summer odors become unbearable: Delaying service lets layers of grime harden, making routine hygiene much harder to restore than with regular upkeep.\n\nWhat Can Change the Right Choice:\nA family with diapers, pets, or frequent seafood scraps benefits most from monthly cleaning, while smaller households might choose bi-monthly service. Your Clean Bins offers flexible plans across Wilmington and surrounding coastal towns. Call (910) 390-1505 or visit yourcleanbins.com to set up curbside sanitizing.",
+  "datePublished": "2026-12-25"
+}

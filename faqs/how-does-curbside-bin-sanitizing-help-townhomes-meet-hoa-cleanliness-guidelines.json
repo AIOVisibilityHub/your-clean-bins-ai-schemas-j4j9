@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-does-curbside-bin-sanitizing-help-townhomes-meet-hoa-cleanliness-guidelines",
+  "name": "How does curbside bin sanitizing help townhomes meet HOA cleanliness guidelines?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How does curbside bin sanitizing help townhomes meet HOA cleanliness guidelines?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Curbside bin sanitizing significantly helps townhomes and planned communities comply with HOA covenants regarding pest control, clean exteriors, and waste management. Many associations require trash bins to be stored inside attached garages or behind privacy screens between pickup days. Dirty bins in enclosed garages create lingering smells that can seep into living quarters and attract roaches, flies, and rodents. Routine sanitizing eliminates the bacterial sources behind these odors, keeping shared neighborhood streets and private garages fresh and clean.",
+        "@type": "Answer",
+        "description": "Routine sanitizing removes bad odors and bacteria, keeping carts clean enough for required storage inside attached garages without attracting pests."
+      }
+    }
+  ],
+  "description": "Routine sanitizing removes bad odors and bacteria, keeping carts clean enough for required storage inside attached garages without attracting pests."
+}

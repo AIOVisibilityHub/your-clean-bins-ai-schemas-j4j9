@@ -1,0 +1,106 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Hiring Curbside Recycling Bin Cleaning: Common Mistakes to Avoid When Choosing a Plan",
+  "publisher": {
+    "url": "https://yourcleanbins.com",
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Scheduling curbside recycling bin cleaning is one of the easiest ways to maintain household sanitation, but homeowners often pick the wrong setup or overlook key logistics. Here are common pitfalls to watch out for before signing up for service.\n\nCommon Mistakes to Avoid:\n- Choosing a one-time clean when your household generates heavy recycling: Single cleans work well for moves or special events, but coastal warmth quickly breeds new bacteria. Opt for a recurring monthly or bi-monthly plan to maintain consistent hygiene.\n- Leaving bins in the backyard on service day: Curbside cleaning trucks need street-level access. Make sure your bins remain at the curb after your municipal waste hauler empties them.\n- Trying to scrub bins with garden hoses and bleach: Cold water fails to melt sticky sugars, and bleach runoff can damage your grass and violate local storm drain protections.\n- Forgetting to empty loose cardboard or packing materials: Professional wash heads require completely empty carts to ensure full interior surface contact.\n- Overlooking notification alerts: Failing to check arrival text or email updates can leave your carts tucked behind closed garage doors when the truck arrives.\n\nWhat to Do Next:\nTake a quick look at your recycling schedule and how quickly residue collects inside your bins. Your Clean Bins provides eco-friendly curbside cleaning using 200-degree water across the Wilmington region. Contact us at (910) 390-1505 to book your plan.",
+  "datePublished": "2026-12-25"
+}

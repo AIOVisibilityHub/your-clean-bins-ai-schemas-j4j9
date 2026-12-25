@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/do-property-managers-or-guests-need-to-be-present-when-rental-bins-are-sanitized",
+  "name": "Do property managers or guests need to be present when rental bins are sanitized?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do property managers or guests need to be present when rental bins are sanitized?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "You do not need to be on the property or coordinate with guests during cleaning visits. Your Clean Bins operates completely curbside during scheduled service routes. You receive automated text and email notifications both before and after the technician completes the service, providing clear confirmation that the job is finished. As a preparation step, property managers simply need to schedule the service day to align with regular municipal waste pickup and ensure empty bins remain accessible at the curb or designated outdoor pickup spot.",
+        "@type": "Answer",
+        "description": "No, nobody needs to be present. Service is done at the curb, and managers receive automated text and email alerts before and after cleaning to confirm completion."
+      }
+    }
+  ],
+  "description": "No, nobody needs to be present. Service is done at the curb, and managers receive automated text and email alerts before and after cleaning to confirm completio"
+}

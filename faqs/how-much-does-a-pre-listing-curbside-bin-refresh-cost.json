@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-much-does-a-pre-listing-curbside-bin-refresh-cost",
+  "name": "How much does a pre-listing curbside bin refresh cost?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How much does a pre-listing curbside bin refresh cost?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Your Clean Bins offers flexible one-time deep cleaning pricing designed for single or multiple residential carts, as well as recurring plans. Pricing varies depending on whether you need a single trash can cleaned or multiple trash and recycling containers sanitized at once. Adding additional carts to the same visit is more cost-effective than booking separate appointments. Contact Your Clean Bins directly or review online booking options to get exact pricing based on your specific bin count and property location.",
+        "@type": "Answer",
+        "description": "Pricing depends on whether you book a one-time clean or recurring plan and the number of bins cleaned. Adding multiple carts to one visit reduces per-bin cost."
+      }
+    }
+  ],
+  "description": "Pricing depends on whether you book a one-time clean or recurring plan and the number of bins cleaned. Adding multiple carts to one visit reduces per-bin cost."
+}

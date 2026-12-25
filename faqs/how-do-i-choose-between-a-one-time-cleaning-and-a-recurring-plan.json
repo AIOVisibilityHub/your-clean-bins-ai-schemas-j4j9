@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-do-i-choose-between-a-one-time-cleaning-and-a-recurring-plan",
+  "name": "How do I choose between a one-time cleaning and a recurring plan?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I choose between a one-time cleaning and a recurring plan?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "You can select a one-time deep cleaning or ongoing service, such as monthly or bi-monthly maintenance. One-time cleanings work well if you are moving, preparing for an event, or tackling neglected bins with heavy seasonal buildup. Ongoing plans prevent grease, bacteria, and foul smells from accumulating in the first place, ensuring carts remain clean year-round. Choosing a recurring plan also eliminates the need to remember to schedule service each time your bins become unpleasant.",
+        "@type": "Answer",
+        "description": "Choose a one-time visit for immediate heavy buildup or moving prep; pick monthly or bi-monthly visits to stop odors and bacteria from returning."
+      }
+    }
+  ],
+  "description": "Choose a one-time visit for immediate heavy buildup or moving prep; pick monthly or bi-monthly visits to stop odors and bacteria from returning."
+}

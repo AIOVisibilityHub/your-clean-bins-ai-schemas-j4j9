@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/can-you-sanitize-both-trash-and-recycling-bins-during-a-move-in-or-move-out",
+  "name": "Can you sanitize both trash and recycling bins during a move-in or move-out?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can you sanitize both trash and recycling bins during a move-in or move-out?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, our curbside equipment is fully equipped to clean both residential garbage and recycling carts during the same visit. Packing paper, leftover food containers, and cardboard often leave sticky spills, dust, and mildew inside recycling bins during a move. When scheduling your appointment, you can specify the exact count of trash and recycling bins you need washed. Both types receive the same 200-degree high-pressure wash, biodegradable treatment, and automated wastewater capture.",
+        "@type": "Answer",
+        "description": "Yes. We clean and sanitize both household trash and recycling carts during the same visit using our 200-degree hot-water wash and deodorizing treatment."
+      }
+    }
+  ],
+  "description": "Yes. We clean and sanitize both household trash and recycling carts during the same visit using our 200-degree hot-water wash and deodorizing treatment."
+}

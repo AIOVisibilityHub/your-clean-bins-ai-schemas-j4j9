@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/should-home-sellers-book-a-one-time-bin-cleaning-or-a-recurring-plan-while-on-th",
+  "name": "Should home sellers book a one-time bin cleaning or a recurring plan while on the market?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Should home sellers book a one-time bin cleaning or a recurring plan while on the market?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A one-time deep cleaning is usually the right choice if your home is hitting the market immediately and you expect a quick closing. However, if your property will be listed for several weeks or you host open houses across a month or two, signing up for monthly or bi-monthly service keeps bins continuously sanitary while showings occur. Selecting a one-time clean gives you immediate curb appeal without ongoing commitments, whereas a recurring plan prevents household trash from recreating bad smells while potential buyers tour the property.",
+        "@type": "Answer",
+        "description": "A one-time deep clean works well for quick listings, while a recurring monthly plan keeps carts odor-free throughout extended showings and open houses."
+      }
+    }
+  ],
+  "description": "A one-time deep clean works well for quick listings, while a recurring monthly plan keeps carts odor-free throughout extended showings and open houses."
+}

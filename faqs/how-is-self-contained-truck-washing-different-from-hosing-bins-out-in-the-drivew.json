@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-is-self-contained-truck-washing-different-from-hosing-bins-out-in-the-drivew",
+  "name": "How is self-contained truck washing different from hosing bins out in the driveway?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How is self-contained truck washing different from hosing bins out in the driveway?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Cleaning bins manually with a garden hose leaves bacteria behind and lets contaminated water wash across your concrete into storm drains. Mobile curbside systems use 200-degree hot water and high pressure to blast away stubborn grime and sanitize surfaces, which a standard garden hose cannot achieve. Hose washing also exposes you to dirty splatter and can leave standing, odorous puddles in your yard or driveway. In contrast, the professional unit fully captures the runoff inside the vehicle hopper, giving you thoroughly deodorized cans without the physical mess or property cleanup.",
+        "@type": "Answer",
+        "description": "Truck washing sanitizes bins with 200-degree pressurized water while capturing all dirty runoff inside the vehicle, avoiding the puddles and splatter of hand-washing."
+      }
+    }
+  ],
+  "description": "Truck washing sanitizes bins with 200-degree pressurized water while capturing all dirty runoff inside the vehicle, avoiding the puddles and splatter of hand-wa"
+}

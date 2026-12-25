@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-much-does-post-hurricane-curbside-bin-cleaning-cost",
+  "name": "How much does post-hurricane curbside bin cleaning cost?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How much does post-hurricane curbside bin cleaning cost?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Pricing depends on whether you book a one-time emergency deep clean or add your bins to a recurring monthly or bi-monthly maintenance route. Costs also reflect the number of trash and recycling carts serviced at your property during the stop. Single one-time visits cost more per service than scheduled recurring visits because post-storm carts require intensive cleaning cycles to eliminate baked-in odors and larvae. HOAs and clustered coastal neighborhoods can also arrange group service options to clean multiple homes efficiently after major weather events.",
+        "@type": "Answer",
+        "description": "Pricing varies based on whether you choose a single deep clean or a recurring plan, as well as how many bins you need washed. Group neighborhood options are also available."
+      }
+    }
+  ],
+  "description": "Pricing varies based on whether you choose a single deep clean or a recurring plan, as well as how many bins you need washed. Group neighborhood options are als"
+}

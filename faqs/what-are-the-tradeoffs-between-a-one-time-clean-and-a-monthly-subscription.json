@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/what-are-the-tradeoffs-between-a-one-time-clean-and-a-monthly-subscription",
+  "name": "What are the tradeoffs between a one-time clean and a monthly subscription?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What are the tradeoffs between a one-time clean and a monthly subscription?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The primary tradeoff involves upfront flexibility versus cost per clean and ongoing odor prevention. A one-time visit requires no ongoing commitment or recurring billing, making it simple to test the service or resolve an urgent issue like spilled seafood or meat packaging. However, recurring plans offer a lower price per cleaning and prevent grime from accumulating into hardened layers again. While a one-time visit removes existing buildup completely, coastal heat and humidity will cause new trash smells to return over time unless bins are cleaned periodically.",
+        "@type": "Answer",
+        "description": "A one-time clean gives total commitment-free flexibility, while a recurring subscription lowers the per-wash cost and stops odors from returning in warm weather."
+      }
+    }
+  ],
+  "description": "A one-time clean gives total commitment-free flexibility, while a recurring subscription lowers the per-wash cost and stops odors from returning in warm weather"
+}

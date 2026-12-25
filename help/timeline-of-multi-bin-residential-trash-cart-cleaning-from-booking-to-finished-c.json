@@ -1,0 +1,129 @@
+{
+  "name": "Timeline of Multi-Bin Residential Trash Cart Cleaning: From Booking to Finished Cans",
+  "step": [
+    {
+      "name": "Step 1: Choose your service plan and count your residential carts",
+      "text": "Before booking, take inventory of how many carts your household uses each week, including standard garbage bins, recycling containers, and additional waste carts. You will select whether you need recurring service or a focused one-time deep clean. This initial setup takes only a few minutes online through your computer or phone.",
+      "@type": "HowToStep",
+      "position": 1
+    },
+    {
+      "name": "Step 2: Receive your schedule confirmation and route notification",
+      "text": "Once registered, your service is matched to your neighborhood's regular municipal trash collection calendar. You receive clear automated notifications confirming the upcoming service date. This ensures our mobile wash truck arrives promptly after your trash collection company has finished emptying your bins.",
+      "@type": "HowToStep",
+      "position": 2
+    },
+    {
+      "name": "Step 3: Place all scheduled carts curbside on collection morning",
+      "text": "On your designated service day, wheel all of your empty trash and recycling carts to the curb as usual for your waste hauler. Leave every cart at the curb even after the municipal truck empties them. This step takes homeowners about two minutes before leaving for work or starting their day.",
+      "@type": "HowToStep",
+      "position": 3
+    },
+    {
+      "name": "Step 4: Mobile technician arrives for high-pressure sanitization",
+      "text": "Our dedicated mobile cleaning unit pulls up alongside your curb. The technician mounts your carts onto the lifting mechanism, where specialized spray heads blast interior and exterior surfaces with 200-degree high-pressure water and biodegradable deodorizers. This phase takes roughly five to ten minutes per bin, with all dirty water contained inside the truck's hopper.",
+      "@type": "HowToStep",
+      "position": 4
+    },
+    {
+      "name": "Step 5: Completion alert and return of sanitized bins",
+      "text": "Once every cart is fully cleaned, sanitized, and deodorized, you receive a text or email notification letting you know the job is done. You can then wheel your clean, dry containers back up to your garage or side gate at your convenience. To schedule multi-bin curbside cleaning for your home, visit yourcleanbins.com or contact Your Clean Bins at (910) 390-1505.",
+      "@type": "HowToStep",
+      "position": 5
+    }
+  ],
+  "@type": "HowTo",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".howto-step",
+      "[itemprop=\"step\"]"
+    ]
+  },
+  "totalTime": "PT30M",
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "description": "Before booking, take inventory of how many carts your household uses each week, including standard garbage bins, recycling containers, and additional waste carts. You will select whether you need recu"
+}

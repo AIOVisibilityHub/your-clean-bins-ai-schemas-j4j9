@@ -1,0 +1,106 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Hiring a Trash and Recycling Bin Cleaner: Questions to Ask Before You Sign Up",
+  "publisher": {
+    "url": "https://yourcleanbins.com",
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Setting up professional curbside wash service for both your garbage and recycling carts keeps your home sanitary without spending your Saturday scrubbing plastic bins. Before scheduling service with a local company, make sure you know exactly how the process works and how your property is protected.\n\nQuestions to Ask Before You Decide\n- Do you clean both bins on the same day? Recycling and trash collection often happen on the same schedule, so confirm whether the provider washes both carts immediately after pickup.\n- What water temperature do you use? Cold water only moves grease around. Professional cleaning requires 200°F high-pressure hot water to break down bacteria and grime.\n- Where does the runoff go? Never hire a company that lets dirty water drain onto your driveway, street, or into neighborhood storm drains. A reliable company uses a self-contained hopper to capture all wash water.\n- Do I need to be home? The right curbside setup should be completely contactless, using text and email alerts before and after arrival.\n\nChoosing a two-bin plan saves time and stops pests from taking over your bins. To keep both carts sanitized in Wilmington or surrounding coastal communities, reach out to Your Clean Bins at (910) 390-1505 or visit yourcleanbins.com.",
+  "datePublished": "2026-12-25"
+}

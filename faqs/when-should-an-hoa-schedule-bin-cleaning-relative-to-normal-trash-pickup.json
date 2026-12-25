@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/when-should-an-hoa-schedule-bin-cleaning-relative-to-normal-trash-pickup",
+  "name": "When should an HOA schedule bin cleaning relative to normal trash pickup?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "When should an HOA schedule bin cleaning relative to normal trash pickup?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Neighborhood bin cleaning is timed to take place on or immediately following your community's regular trash and recycling collection day. Once waste trucks empty the containers, our mobile units arrive to perform the wash cycle. If your neighborhood has split collection schedules—for example, trash collected on one day and recycling on another—the HOA board can decide whether to service all bins on the primary trash day or schedule separate visits for recycling carts to ensure every container is completely empty before washing.",
+        "@type": "Answer",
+        "description": "Cleaning is scheduled on your regular collection day right after waste haulers empty the carts, ensuring all containers are completely clear of refuse before washing."
+      }
+    }
+  ],
+  "description": "Cleaning is scheduled on your regular collection day right after waste haulers empty the carts, ensuring all containers are completely clear of refuse before wa"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/do-i-need-to-be-home-when-my-bins-are-sanitized-during-a-move",
+  "name": "Do I need to be home when my bins are sanitized during a move?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need to be home when my bins are sanitized during a move?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "No, you do not need to be on the property while the carts are sanitized. Our entire sanitizing process happens right at the curb with our self-contained mobile truck. To keep you updated during a busy move, Your Clean Bins sends automated text and email notifications before the technician arrives and right after the cleaning is finished. As long as your bins are emptied and placed at the curb during operational hours, our team handles everything without disrupting your moving schedule.",
+        "@type": "Answer",
+        "description": "No, you do not need to be present. As long as your bins are empty at the curb, we sanitize them and send text and email alerts before and after the visit."
+      }
+    }
+  ],
+  "description": "No, you do not need to be present. As long as your bins are empty at the curb, we sanitize them and send text and email alerts before and after the visit."
+}

@@ -1,0 +1,106 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Mistakes to Avoid When Setting Up Bi-Monthly Curbside Trash Can Cleaning",
+  "publisher": {
+    "url": "https://yourcleanbins.com",
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Signing up for recurring trash can sanitizing keeps your property fresh, but a few common missteps can disrupt your service or leave you with cans that never stay fresh. Steer clear of these frequent blunders when booking bi-monthly service:\n\n- Delaying service until deep summer heat: Many homeowners wait until unbearable smells take over. Start your six-visit schedule early in the spring so bacteria and grime never establish a foothold.\n- Hosing bins onto your driveway between visits: Using a garden hose simply pushes dirty water, bacteria, and grime into street gutters and storm drains. Let self-contained mobile equipment handle the dirty wash water safely.\n- Forgetting to leave empty bins out at the curb: Mobile crews clean your carts directly curbside following your municipal trash collection. Make sure all trash bags are gone and leave the empty cans near the street until the cleaning alert arrives.\n- Overlooking the recycling cart: While general garbage smells worse initially, sticky soda residue, milk cartons, and food packaging attract ants and mold in recycling bins. Include both carts on your schedule.\n- Trying chemical bleach sprays yourself: Harsh household chemicals damage plastic and create hazardous runoff for coastal waterways. Opt for professional 200-degree high-pressure water and biodegradable deodorizers instead.\n\nWhat to Do Next:\nYour Clean Bins delivers dependable bi-monthly cleanings across Wilmington and nearby coastal communities, keeping your carts sanitized all year. Call (910) 390-1505 or visit yourcleanbins.com to claim your spot.",
+  "datePublished": "2026-12-25"
+}

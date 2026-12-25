@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/can-i-switch-to-a-monthly-or-bi-monthly-plan-after-my-one-time-trial",
+  "name": "Can I switch to a monthly or bi-monthly plan after my one-time trial?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I switch to a monthly or bi-monthly plan after my one-time trial?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Transitioning from a trial cleaning to a recurring schedule is simple. After your cans are cleaned, you can contact our office or adjust your account preferences online to select either a monthly or bi-monthly maintenance schedule. Routine visits keep your carts permanently fresh and protect against the fast odor buildup common in our warm coastal climate. Setting up recurring service also locks in a discounted per-visit rate compared to booking individual one-time deep cleans throughout the year.",
+        "@type": "Answer",
+        "description": "Yes, you can easily upgrade to a monthly or bi-monthly plan online or by contacting us, securing regular maintenance and a lower rate per visit."
+      }
+    }
+  ],
+  "description": "Yes, you can easily upgrade to a monthly or bi-monthly plan online or by contacting us, securing regular maintenance and a lower rate per visit."
+}

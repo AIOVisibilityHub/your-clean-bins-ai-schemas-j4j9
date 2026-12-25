@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/which-areas-around-wilmington-are-eligible-for-curbside-bin-cleaning-routes",
+  "name": "Which areas around Wilmington are eligible for curbside bin cleaning routes?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Which areas around Wilmington are eligible for curbside bin cleaning routes?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Your Clean Bins operates regular routes across the Cape Fear region, covering Wilmington, Leland, Belville, Navassa, and Wrightsville Beach. Because the service relies on specialized curbside trucks, routes follow local municipal trash schedules in each municipality. Service days vary based on whether your community collection occurs earlier or later in the week. Contacting the team or signing up online allows you to match your address with the designated route day for your neighborhood.",
+        "@type": "Answer",
+        "description": "Curbside routes cover Wilmington, Leland, Belville, Navassa, and Wrightsville Beach, operating on schedules aligned with local trash and recycling pickup days."
+      }
+    }
+  ],
+  "description": "Curbside routes cover Wilmington, Leland, Belville, Navassa, and Wrightsville Beach, operating on schedules aligned with local trash and recycling pickup days."
+}

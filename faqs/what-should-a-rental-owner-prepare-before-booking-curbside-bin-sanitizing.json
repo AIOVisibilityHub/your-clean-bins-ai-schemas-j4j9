@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/what-should-a-rental-owner-prepare-before-booking-curbside-bin-sanitizing",
+  "name": "What should a rental owner prepare before booking curbside bin sanitizing?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should a rental owner prepare before booking curbside bin sanitizing?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Before booking, confirm that your rental falls within the company's service boundaries, check your municipal trash collection schedule, and verify the total number of garbage and recycling carts on site. Because bins must be empty for cleaning, coordinate with your cleaning crew or check-out instructions so outgoing guests take trash out prior to pickup. You will also want to choose between a one-time clean, bi-monthly, or monthly plan based on your seasonal booking calendar.",
+        "@type": "Answer",
+        "description": "Confirm your service area, count your trash and recycling bins, verify your weekly trash collection day, and ensure cans will be empty and at the curb when scheduled."
+      }
+    }
+  ],
+  "description": "Confirm your service area, count your trash and recycling bins, verify your weekly trash collection day, and ensure cans will be empty and at the curb when sche"
+}

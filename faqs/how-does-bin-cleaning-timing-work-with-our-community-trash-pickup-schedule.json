@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-does-bin-cleaning-timing-work-with-our-community-trash-pickup-schedule",
+  "name": "How does bin cleaning timing work with our community trash pickup schedule?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How does bin cleaning timing work with our community trash pickup schedule?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "We coordinate our cleaning schedule around your neighborhood's designated municipal or private trash and recycling pickup days. Residents leave their empty carts at the curb following normal collection. Our mobile cleaning unit follows behind on your service day to sanitize the bins directly at the street. Customers receive automated text and email notifications before we arrive and after the work is completed, so you know exactly when your clean, sanitized carts are ready to be rolled back to your garage or patio.",
+        "@type": "Answer",
+        "description": "We schedule visits on your regular waste collection days, sanitizing empty bins at the curb after trash trucks run. You receive text and email alerts."
+      }
+    }
+  ],
+  "description": "We schedule visits on your regular waste collection days, sanitizing empty bins at the curb after trash trucks run. You receive text and email alerts."
+}

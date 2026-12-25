@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/what-preparation-is-required-before-the-mobile-cleaning-truck-arrives",
+  "name": "What preparation is required before the mobile cleaning truck arrives?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What preparation is required before the mobile cleaning truck arrives?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "You only need to ensure your garbage and recycling carts are completely empty and placed curbside or in an accessible spot. The mechanical lifting system needs an empty container to lift and invert it over the truck's wash bay. Double-check that no loose bags or bulky items were missed during collection. You do not need to supply water or power, as the cleaning truck carries its own heated water supply, pressure system, and holding tank for all wash runoff.",
+        "@type": "Answer",
+        "description": "Ensure your carts are completely empty and placed at the curb. The mobile truck carries its own water, power, and collection equipment, so no hookups are required."
+      }
+    }
+  ],
+  "description": "Ensure your carts are completely empty and placed at the curb. The mobile truck carries its own water, power, and collection equipment, so no hookups are requir"
+}

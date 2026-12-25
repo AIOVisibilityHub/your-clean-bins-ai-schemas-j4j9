@@ -1,0 +1,106 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Hiring a Service for Recycling Cart Buildup: Mistakes to Avoid Before You Book",
+  "publisher": {
+    "url": "https://yourcleanbins.com",
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Getting rid of sticky residue and dried sludge inside recycling carts requires the right equipment, but homeowners often make assumptions that complicate the process. Here are common mistakes people make when seeking a solution for heavy bin buildup.\n\nCommon Mistakes to Avoid:\n- Delaying service until buildup hardens into multiple layers: Allowing spills to bake in the coastal sun month after month makes residue much harder to remove; treat buildup early.\n- Pouring harsh chemical solvents into the cart: Using abrasive cleaners can degrade the plastic surface and creates hazardous runoff that threatens storm water systems.\n- Attempting to scrub the deep interior manually: Reaching down into a tall recycling bin exposes you to bacteria, sharp edges, and stinging insects; let specialized automated wash heads do the heavy work.\n- Failing to verify wastewater capture practices: Some homeowners hire generic pressure washers who let dirty, sugary sludge run across the driveway and straight into the street gutter.\n- Forgetting to rinse recyclables before tossing them: Even with regular service, leaving half-full soda cans and unrinsed sauce bottles accelerates buildup between visits.\n\nQuestions to Ask Before You Decide:\nAsk prospective service providers what water temperature they use and how they handle dirty runoff. High-heat washing is essential for dissolving sticky sugars cleanly. When you are ready to eliminate tough cart buildup the eco-friendly way, contact Your Clean Bins at (910) 390-1505 to schedule your cleaning.",
+  "datePublished": "2026-12-25"
+}

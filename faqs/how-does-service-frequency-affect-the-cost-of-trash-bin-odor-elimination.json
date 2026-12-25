@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-does-service-frequency-affect-the-cost-of-trash-bin-odor-elimination",
+  "name": "How does service frequency affect the cost of trash bin odor elimination?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How does service frequency affect the cost of trash bin odor elimination?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Pricing for pest-attractant bin cleaning depends primarily on your service frequency and the number of cans you need cleaned. Recurring options, such as monthly or bi-monthly service plans, offer the lowest per-visit rates because regular maintenance prevents heavy grease buildup from forming. In comparison, a one-time deep cleaning carries a higher single-visit price due to the heavier volume of hot water and time needed to strip away stubborn, caked-on grime. Homes can choose to service single bins or bundle garbage and recycling carts together for added overall value.",
+        "@type": "Answer",
+        "description": "Recurring monthly or bi-monthly plans provide the lowest cost per visit, while one-time deep cleanings cost more per service due to the heavy grease buildup being treated."
+      }
+    }
+  ],
+  "description": "Recurring monthly or bi-monthly plans provide the lowest cost per visit, while one-time deep cleanings cost more per service due to the heavy grease buildup bei"
+}

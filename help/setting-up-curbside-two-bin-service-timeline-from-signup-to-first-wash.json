@@ -1,0 +1,129 @@
+{
+  "name": "Setting Up Curbside Two-Bin Service: Timeline from Signup to First Wash",
+  "step": [
+    {
+      "name": "Step 1: Service Selection and Route Scheduling",
+      "text": "You choose your preferred service frequency—such as a monthly plan, a bi-monthly setup, or a one-time deep cleaning—and provide your service address. The office team routes your stop based on your municipality's waste and recycling collection schedule so the wash occurs right after carts are emptied. This initial booking step takes only a few minutes online.",
+      "@type": "HowToStep",
+      "position": 1
+    },
+    {
+      "name": "Step 2: Arrival Notifications and Cart Placement",
+      "text": "The evening before or morning of your scheduled service, you receive a text or email reminder. You place both your trash and recycling carts at the curb for normal trash pickup, leaving them out after the collection trucks pass. You do not need to wait outside or disrupt your workday for our arrival.",
+      "@type": "HowToStep",
+      "position": 2
+    },
+    {
+      "name": "Step 3: High-Pressure Hot Water Wash and Sanitize",
+      "text": "Our mobile wash unit arrives curbside. The technician loads both carts onto specialized lifting equipment over an onboard hopper. Using 200°F water blasted at high pressure, the system strips away built-up grease, dirt, and bacteria from every interior surface while capturing 100% of the wastewater inside the truck. This cleaning step typically takes 5 to 10 minutes per bin.",
+      "@type": "HowToStep",
+      "position": 3
+    },
+    {
+      "name": "Step 4: Eco-Friendly Deodorizing and Final Inspection",
+      "text": "After sanitizing with hot water, the technician applies biodegradable deodorizer inside both containers. The technician inspects the lids, grab handles, and interior to confirm no grime remains, ensuring the bins smell fresh before leaving.",
+      "@type": "HowToStep",
+      "position": 4
+    },
+    {
+      "name": "Step 5: Completion Alert and Cart Return",
+      "text": "You receive a final text or email confirmation showing the job is done. The clean, sanitized bins are placed back near your curb or designated staging area, ready to be rolled into storage without dirty odors. To put your home on the schedule, contact Your Clean Bins at (910) 390-1505 or get started online at yourcleanbins.com.",
+      "@type": "HowToStep",
+      "position": 5
+    }
+  ],
+  "@type": "HowTo",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".howto-step",
+      "[itemprop=\"step\"]"
+    ]
+  },
+  "totalTime": "PT30M",
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "description": "You choose your preferred service frequency—such as a monthly plan, a bi-monthly setup, or a one-time deep cleaning—and provide your service address. The office team routes your stop based on your mun"
+}

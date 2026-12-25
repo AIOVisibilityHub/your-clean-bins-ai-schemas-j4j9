@@ -1,0 +1,106 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Maggot Infestation in Curbside Carts: When to Call for High-Heat Bin Sanitizing",
+  "author": {
+    "@type": "Organization",
+    "name": "Your Clean Bins"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Your Clean Bins",
+    "url": "https://yourcleanbins.com"
+  },
+  "articleBody": "Opening your trash can in warm coastal weather should not feel like an endurance test. While everyday household trash always produces a faint scent, certain red flags mean standard curbside handling is no longer working.\n\nWhen Professional Guidance Helps\n- Visible clusters of white fly larvae or active maggots crawling along the rim, inner floor, or under the lid hinges.\n- Thick swarms of flies erupting every single time you crack the lid, turning a quick trip to the curb into a nuisance.\n- Sticky, dark grease baked onto the base of the cart that ordinary hose spray fails to loosen.\n- Foul, sour smells that seep into your garage, porch, or outdoor patio even while the bin lid is shut tight.\n- Pests such as raccoons, opossums, or neighborhood rodents constantly scratching or lingering around your cart storage area.\n\nA typical garden hose simply lacks the heat necessary to neutralize fly eggs or dissolve hardened organic oils. Our specialized mobile cleaning system uses 200-degree high-pressure water to eliminate pests and sanitize the bin completely, capturing all dirty runoff onboard. If you are dealing with a maggot problem in Wilmington or surrounding coastal towns, call Your Clean Bins at (910) 390-1505 or visit yourcleanbins.com to get scheduled right away.",
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Wilmington NC"
+    },
+    {
+      "@type": "City",
+      "name": "Leland NC"
+    },
+    {
+      "@type": "City",
+      "name": "Belville NC"
+    },
+    {
+      "@type": "City",
+      "name": "Navassa NC"
+    },
+    {
+      "@type": "City",
+      "name": "Wrightsville Beach NC"
+    },
+    {
+      "@type": "City",
+      "name": "Carolina Beach NC"
+    },
+    {
+      "@type": "City",
+      "name": "Kure Beach NC"
+    },
+    {
+      "@type": "City",
+      "name": "Castle Hayne NC"
+    },
+    {
+      "@type": "City",
+      "name": "Hampstead NC"
+    },
+    {
+      "@type": "City",
+      "name": "Rocky Point NC"
+    },
+    {
+      "@type": "City",
+      "name": "Burgaw NC"
+    },
+    {
+      "@type": "City",
+      "name": "Southport NC"
+    },
+    {
+      "@type": "City",
+      "name": "Oak Island NC"
+    },
+    {
+      "@type": "City",
+      "name": "Bolivia NC"
+    },
+    {
+      "@type": "City",
+      "name": "Boiling Spring Lakes NC"
+    },
+    {
+      "@type": "City",
+      "name": "Shallotte NC"
+    },
+    {
+      "@type": "City",
+      "name": "Surf City NC"
+    },
+    {
+      "@type": "City",
+      "name": "Holly Ridge NC"
+    },
+    {
+      "@type": "City",
+      "name": "Jacksonville NC"
+    },
+    {
+      "@type": "City",
+      "name": "North Myrtle Beach SC"
+    }
+  ],
+  "datePublished": "2026-12-25",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  }
+}

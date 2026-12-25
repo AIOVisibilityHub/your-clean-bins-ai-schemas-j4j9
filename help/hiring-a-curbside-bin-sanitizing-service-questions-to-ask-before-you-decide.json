@@ -1,0 +1,106 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Hiring a Curbside Bin Sanitizing Service: Questions to Ask Before You Decide",
+  "publisher": {
+    "url": "https://yourcleanbins.com",
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "If you are shopping for curbside trash can cleaning around Wilmington, you probably want to solve stubborn grease, stuck-on grime, and rotten smells without dragging a garden hose through your yard. Choosing the right provider comes down to how the work gets done and where that dirty rinse water goes. A standard cold-water wash simply cannot melt hardened waste or sanitize surfaces the way commercial equipment does.\n\nQuestions to Ask Before You Decide:\n- What water temperature do you use? True sanitization requires high heat; cold water merely smears grease around.\n- How do you handle wastewater? Reputable services capture all runoff in a self-contained hopper so wash water never spills onto your driveway or into municipal storm drains.\n- Are your cleaning agents biodegradable? Eco-friendly products protect coastal soil and local waterways while neutralizing sour odors.\n- Do I need to be home for service? Curbside visits should fit smoothly around your regular trash pickup schedule with automated text or email updates.\n\nWhat to Do Next:\nYour Clean Bins uses 200-degree high-pressure hot water and self-contained mobile units to wash, sanitize, and deodorize trash and recycling carts right at the curb. Contact Your Clean Bins at (910) 390-1505 or visit yourcleanbins.com to choose a plan that fits your home.",
+  "datePublished": "2026-12-25"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-does-the-service-schedule-align-with-our-neighborhood-trash-pickup-days",
+  "name": "How does the service schedule align with our neighborhood trash pickup days?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How does the service schedule align with our neighborhood trash pickup days?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Service is typically scheduled on or immediately following your municipal or private waste collection day. This timing ensures your carts are empty before our mobile cleaning unit arrives curbside. We operate Monday through Friday from 8:00 AM to 4:00 PM and Saturday from 8:00 AM to 12:00 PM. Automated text and email alerts notify you when our truck is en route and when cleaning is complete.",
+        "@type": "Answer",
+        "description": "Cleaning is scheduled on or right after your regular trash collection day while bins are empty. We send text and email alerts when en route and when service is complete."
+      }
+    }
+  ],
+  "description": "Cleaning is scheduled on or right after your regular trash collection day while bins are empty. We send text and email alerts when en route and when service is"
+}

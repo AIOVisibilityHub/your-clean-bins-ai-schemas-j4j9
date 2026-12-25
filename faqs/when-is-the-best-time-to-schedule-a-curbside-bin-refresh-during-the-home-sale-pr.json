@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/when-is-the-best-time-to-schedule-a-curbside-bin-refresh-during-the-home-sale-pr",
+  "name": "When is the best time to schedule a curbside bin refresh during the home-sale process?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "When is the best time to schedule a curbside bin refresh during the home-sale process?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Schedule your one-time bin refresh immediately after your weekly trash pickup and before listing photography or open houses take place. Because bins must be completely empty before service, lining it up right after your regular waste collection guarantees the carts are ready for cleaning. Your Clean Bins sends automated text and email alerts before arrival and after service is finished, making it simple to coordinate around real estate photographers and staging crews. If your open house is over a weekend, an early-to-mid-week clean ensures carts look and smell fresh.",
+        "@type": "Answer",
+        "description": "Book service right after your scheduled trash pickup day and shortly before listing photos or open houses, ensuring bins are empty and ready for cleaning."
+      }
+    }
+  ],
+  "description": "Book service right after your scheduled trash pickup day and shortly before listing photos or open houses, ensuring bins are empty and ready for cleaning."
+}

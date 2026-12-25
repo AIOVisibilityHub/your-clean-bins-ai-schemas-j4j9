@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/when-is-the-best-time-to-schedule-bin-sanitizing-during-a-move",
+  "name": "When is the best time to schedule bin sanitizing during a move?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "When is the best time to schedule bin sanitizing during a move?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The best time is immediately after the final trash pickup before you hand over keys or directly following your first collection at the new house. Aligning the appointment with an empty bin ensures our team can treat the carts without uncollected waste in the way. If you have extra moving boxes or delayed disposal schedules, book the service for the day after your municipal or private waste hauler completes their route so the carts sit empty and ready at the curb.",
+        "@type": "Answer",
+        "description": "Schedule service for right after your final trash collection at your old home, or right after the first empty pickup at your new address so bins are clear of debris."
+      }
+    }
+  ],
+  "description": "Schedule service for right after your final trash collection at your old home, or right after the first empty pickup at your new address so bins are clear of de"
+}

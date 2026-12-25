@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/can-our-hoa-or-neighborhood-group-book-community-wide-bin-cleaning-after-an-even",
+  "name": "Can our HOA or neighborhood group book community-wide bin cleaning after an event?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can our HOA or neighborhood group book community-wide bin cleaning after an event?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, we frequently partner with neighborhood associations and local HOAs across Wilmington, Leland, and surrounding areas to coordinate multi-home service days. Scheduling group bin cleaning after community block parties, seasonal yard cleanups, or holiday weekends streamlines the process and keeps streetscapes smelling fresh. When booking for a group or HOA, we arrange service around local collection routes so multiple homeowners can have their carts sanitized on the same day with coordinated text and email notifications.",
+        "@type": "Answer",
+        "description": "Yes, we offer group service options for neighborhoods and HOAs to clean carts together following block parties, major holidays, or seasonal community cleanups."
+      }
+    }
+  ],
+  "description": "Yes, we offer group service options for neighborhoods and HOAs to clean carts together following block parties, major holidays, or seasonal community cleanups."
+}

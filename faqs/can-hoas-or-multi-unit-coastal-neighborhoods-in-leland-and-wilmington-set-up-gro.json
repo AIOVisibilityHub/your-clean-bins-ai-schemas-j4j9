@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/can-hoas-or-multi-unit-coastal-neighborhoods-in-leland-and-wilmington-set-up-gro",
+  "name": "Can HOAs or multi-unit coastal neighborhoods in Leland and Wilmington set up group bin cleaning?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can HOAs or multi-unit coastal neighborhoods in Leland and Wilmington set up group bin cleaning?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Neighborhoods, condo complexes, and property associations in communities like Leland and Wilmington can coordinate group service options for residential and rental streets. A major practical factor with shared bin areas or dense rental rows is access: all participating carts must be clearly labeled and positioned curbside after waste haulers finish their pickup. Group scheduling allows multiple properties to receive simultaneous sanitizing, keeping neighborhood waste corrals clean while cutting down on street-wide odors and pest issues.",
+        "@type": "Answer",
+        "description": "Yes, group and HOA service options are available. Carts must be identified and accessible curbside after normal trash collection to allow efficient neighborhood-wide cleaning."
+      }
+    }
+  ],
+  "description": "Yes, group and HOA service options are available. Carts must be identified and accessible curbside after normal trash collection to allow efficient neighborhood"
+}

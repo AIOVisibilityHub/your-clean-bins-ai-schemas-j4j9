@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/when-do-household-bins-need-a-professional-high-temperature-sanitizing-wash",
+  "name": "When do household bins need a professional high-temperature sanitizing wash?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "When do household bins need a professional high-temperature sanitizing wash?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "If you notice persistent foul odors, visible grime sticking to the bottom, swarming flies, maggots, or sticky residue after trash pickup, your bin requires sanitization. Cold-water garden hoses simply spread these contaminants around your driveway and into the street drain. Using a professional service with 200-degree high-pressure water breaks down biological hazards and grease deposits, completely pulling the slurry into a mobile hopper so your driveway stays spotless and free of smelly, contaminated runoff.",
+        "@type": "Answer",
+        "description": "Bins need sanitizing when you notice foul odors, stuck-on grime, or pests that cannot be resolved without spreading dirty wash water into the street."
+      }
+    }
+  ],
+  "description": "Bins need sanitizing when you notice foul odors, stuck-on grime, or pests that cannot be resolved without spreading dirty wash water into the street."
+}

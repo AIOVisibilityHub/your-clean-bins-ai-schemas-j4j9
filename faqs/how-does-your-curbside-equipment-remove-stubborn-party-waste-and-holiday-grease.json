@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-does-your-curbside-equipment-remove-stubborn-party-waste-and-holiday-grease",
+  "name": "How does your curbside equipment remove stubborn party waste and holiday grease?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How does your curbside equipment remove stubborn party waste and holiday grease?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Our specialized mobile unit washes your garbage and recycling carts directly at your curb using 200-degree high-pressure hot water. The extreme heat lifts hardened grease, food remnants, and bacteria without relying on harsh chemicals, followed by biodegradable deodorizers. All dirty runoff is vacuumed directly into a self-contained hopper inside the truck rather than draining into your yard. This ensures stubborn event residue is completely sanitized while protecting local storm drains and coastal waterways from contaminated runoff.",
+        "@type": "Answer",
+        "description": "Our mobile truck uses 200-degree high-pressure water and biodegradable deodorizers to lift grime at the curb, collecting all wastewater into an onboard tank to protect storm drains."
+      }
+    }
+  ],
+  "description": "Our mobile truck uses 200-degree high-pressure water and biodegradable deodorizers to lift grime at the curb, collecting all wastewater into an onboard tank to"
+}

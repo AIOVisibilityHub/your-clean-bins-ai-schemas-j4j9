@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/how-does-a-one-time-bin-cleaning-differ-from-a-recurring-subscription",
+  "name": "How does a one-time bin cleaning differ from a recurring subscription?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How does a one-time bin cleaning differ from a recurring subscription?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A one-time trial deep cleaning provides an immediate, intensive reset for heavily soiled bins, while recurring plans maintain cleanliness over time. Single cleanings are ideal for addressing sudden messes, move-ins, move-outs, or seasonal odors. However, recurring monthly or bi-monthly plans prevent grime, bacteria, and pests from rebuilding in warm coastal weather. Choosing a trial service gives you a chance to see the results before deciding if a routine schedule makes sense for your household. Recurring plans also offer a lower cost per visit compared to booking individual one-time visits.",
+        "@type": "Answer",
+        "description": "A one-time cleaning is a single deep reset for heavily soiled bins, while recurring monthly or bi-monthly plans maintain sanitary bins and offer a lower cost per visit."
+      }
+    }
+  ],
+  "description": "A one-time cleaning is a single deep reset for heavily soiled bins, while recurring monthly or bi-monthly plans maintain sanitary bins and offer a lower cost pe"
+}

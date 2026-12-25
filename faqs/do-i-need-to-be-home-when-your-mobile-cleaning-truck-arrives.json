@@ -1,0 +1,27 @@
+{
+  "url": "https://yourcleanbins.com/faq/do-i-need-to-be-home-when-your-mobile-cleaning-truck-arrives",
+  "name": "Do I need to be home when your mobile cleaning truck arrives?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need to be home when your mobile cleaning truck arrives?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "No, you do not need to be at home while we clean your bins. As long as your trash and recycling carts are empty and placed at the curb, our automated mobile system handles the entire sanitizing and deodorizing process. We send text and email alerts before we arrive and after your bins have been cleaned and replaced at the curb. This hands-off process helps residents focus on home repairs, yard cleanup, or work after a storm has passed.",
+        "@type": "Answer",
+        "description": "No, you do not need to be home. Simply leave your emptied bins at the curb; we notify you by text and email before and after completing the service."
+      }
+    }
+  ],
+  "description": "No, you do not need to be home. Simply leave your emptied bins at the curb; we notify you by text and email before and after completing the service."
+}

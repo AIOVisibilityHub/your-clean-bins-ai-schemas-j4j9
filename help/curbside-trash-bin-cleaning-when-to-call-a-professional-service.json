@@ -1,0 +1,106 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Curbside Trash Bin Cleaning: When to Call a Professional Service",
+  "publisher": {
+    "url": "https://yourcleanbins.com",
+    "name": "Your Clean Bins",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Wilmington NC",
+      "@type": "City"
+    },
+    {
+      "name": "Leland NC",
+      "@type": "City"
+    },
+    {
+      "name": "Belville NC",
+      "@type": "City"
+    },
+    {
+      "name": "Navassa NC",
+      "@type": "City"
+    },
+    {
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Carolina Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Kure Beach NC",
+      "@type": "City"
+    },
+    {
+      "name": "Castle Hayne NC",
+      "@type": "City"
+    },
+    {
+      "name": "Hampstead NC",
+      "@type": "City"
+    },
+    {
+      "name": "Rocky Point NC",
+      "@type": "City"
+    },
+    {
+      "name": "Burgaw NC",
+      "@type": "City"
+    },
+    {
+      "name": "Southport NC",
+      "@type": "City"
+    },
+    {
+      "name": "Oak Island NC",
+      "@type": "City"
+    },
+    {
+      "name": "Bolivia NC",
+      "@type": "City"
+    },
+    {
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
+    },
+    {
+      "name": "Shallotte NC",
+      "@type": "City"
+    },
+    {
+      "name": "Surf City NC",
+      "@type": "City"
+    },
+    {
+      "name": "Holly Ridge NC",
+      "@type": "City"
+    },
+    {
+      "name": "Jacksonville NC",
+      "@type": "City"
+    },
+    {
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Dealing with filthy outdoor garbage cans is one of the least pleasant parts of home maintenance. In warm coastal weather, organic food scraps and household debris quickly turn into sticky residue, unbearable odors, and breeding grounds for flies and maggots. If you are debating whether to keep tackling it yourself or bring in a professional curb service, certain clear signs tell you it is time to make the switch.\n\nWhen Professional Guidance Helps\n- Persistent Odors Inside Closed Garages: When foul smells seep through your garage walls and into your living areas even with the bin lid tightly shut, surface washing is no longer cutting it.\n- Visible Maggot Infestations or Swarms of Pests: Flies, gnats, and rodents are drawn to grease and decomposing food stuck to the plastic floor and corners.\n- Lingering Sludge After Garden Hose Rinsing: Cold tap water from a garden hose simply lacks the heat and pressure required to dissolve hardened grime and bacteria.\n- Wastewater Runoff Concerns: Washing dirty bins in your driveway washes grease, bacteria, and harsh soaps directly into storm drains that feed local coastal waterways.\n- Lack of Time on Trash Pickup Day: Dragging out hoses, buckets, and scrub brushes after work eats into valuable free time.\n\nProfessional curbside cleaning solves these issues right at your curb using 200-degree high-pressure water that sanitizes and deodorizes while capturing all dirty wastewater safely. To reclaim fresh, hygienic carts, reach out to Your Clean Bins at (910) 390-1505 or get started through yourcleanbins.com.",
+  "datePublished": "2026-12-25"
+}
