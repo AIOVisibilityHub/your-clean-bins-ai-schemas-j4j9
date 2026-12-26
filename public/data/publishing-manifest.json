@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-26T20:10:40.876Z",
+  "generatedAt": "2026-12-26T20:10:52.566Z",
   "client": {
     "name": "Your Clean Bins",
     "canonicalUrl": "https://yourcleanbins.com",
@@ -80,7 +80,7 @@
   },
   "package": {
     "totalFiles": 505,
-    "totalBytes": 2388087,
+    "totalBytes": 2310820,
     "stats": {
       "faqs": 327,
       "helpArticles": 114,
@@ -2510,72 +2510,72 @@
     "public": [
       {
         "path": "index.html",
-        "bytes": 17994,
+        "bytes": 12345,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "about.html",
-        "bytes": 33162,
+        "bytes": 27659,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "services.html",
-        "bytes": 49049,
+        "bytes": 43085,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "contact.html",
-        "bytes": 16711,
+        "bytes": 11335,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "faqs.html",
-        "bytes": 419549,
+        "bytes": 414050,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "articles.html",
-        "bytes": 19662,
+        "bytes": 14261,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "team-members.html",
-        "bytes": 18965,
+        "bytes": 13611,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "articles/getting-started.html",
-        "bytes": 107291,
+        "bytes": 101814,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "articles/services-and-process.html",
-        "bytes": 132621,
+        "bytes": 127074,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "articles/planning-and-preparation.html",
-        "bytes": 70637,
+        "bytes": 65119,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "articles/pricing-and-estimates.html",
-        "bytes": 18651,
+        "bytes": 13097,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "articles/local-service-guidance.html",
-        "bytes": 42371,
+        "bytes": 36923,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "articles/care-and-maintenance.html",
-        "bytes": 39349,
+        "bytes": 33793,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "articles/unassigned.html",
-        "bytes": 18623,
+        "bytes": 13202,
         "purpose": "LLM-optimized public page"
       }
     ],
