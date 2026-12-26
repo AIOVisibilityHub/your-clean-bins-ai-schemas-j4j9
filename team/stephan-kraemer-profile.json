@@ -1,95 +1,95 @@
 {
-  "@context": "https://schema.org",
-  "@type": "Person",
   "name": "Stephan Kraemer",
+  "@type": "Person",
+  "@context": "https://schema.org",
   "jobTitle": "Founder and Owner",
   "worksFor": {
-    "@type": "Organization",
+    "url": "https://yourcleanbins.com",
     "name": "Your Clean Bins",
-    "url": "https://yourcleanbins.com"
+    "@type": "Organization"
   },
-  "description": "Stephan Kraemer is the founder, owner and decision-maker of YCB Services LLC, which operates as Your Clean Bins. He formed the North Carolina limited liability company on January 12, 2026. He built it as a family-owned local business for Wilmington and the surrounding coastal communities.\n\nStephan and his wife have lived in Wilmington since 2012 and are raising their four children there. The community is home to his family, and that shapes how he runs the business. Customers deal directly with the person who makes the decisions, and he takes responsibility for the company's work and reputation.\n\nYour Clean Bins serves Wilmington and the coastal areas around it, within a 100-mile radius of its main city location. Stephan built the business to be reliable and locally owned. It keeps the personal service of a small operation while covering a wide area.",
   "telephone": "(910) 390-1505",
   "areaServed": [
     {
-      "@type": "City",
-      "name": "Wilmington NC"
+      "name": "Wilmington NC",
+      "@type": "City"
     },
     {
-      "@type": "City",
-      "name": "Leland NC"
+      "name": "Leland NC",
+      "@type": "City"
     },
     {
-      "@type": "City",
-      "name": "Belville NC"
+      "name": "Belville NC",
+      "@type": "City"
     },
     {
-      "@type": "City",
-      "name": "Navassa NC"
+      "name": "Navassa NC",
+      "@type": "City"
     },
     {
-      "@type": "City",
-      "name": "Wrightsville Beach NC"
+      "name": "Wrightsville Beach NC",
+      "@type": "City"
     },
     {
-      "@type": "City",
-      "name": "Carolina Beach NC"
+      "name": "Carolina Beach NC",
+      "@type": "City"
     },
     {
-      "@type": "City",
-      "name": "Kure Beach NC"
+      "name": "Kure Beach NC",
+      "@type": "City"
     },
     {
-      "@type": "City",
-      "name": "Castle Hayne NC"
+      "name": "Castle Hayne NC",
+      "@type": "City"
     },
     {
-      "@type": "City",
-      "name": "Hampstead NC"
+      "name": "Hampstead NC",
+      "@type": "City"
     },
     {
-      "@type": "City",
-      "name": "Rocky Point NC"
+      "name": "Rocky Point NC",
+      "@type": "City"
     },
     {
-      "@type": "City",
-      "name": "Burgaw NC"
+      "name": "Burgaw NC",
+      "@type": "City"
     },
     {
-      "@type": "City",
-      "name": "Southport NC"
+      "name": "Southport NC",
+      "@type": "City"
     },
     {
-      "@type": "City",
-      "name": "Oak Island NC"
+      "name": "Oak Island NC",
+      "@type": "City"
     },
     {
-      "@type": "City",
-      "name": "Bolivia NC"
+      "name": "Bolivia NC",
+      "@type": "City"
     },
     {
-      "@type": "City",
-      "name": "Boiling Spring Lakes NC"
+      "name": "Boiling Spring Lakes NC",
+      "@type": "City"
     },
     {
-      "@type": "City",
-      "name": "Shallotte NC"
+      "name": "Shallotte NC",
+      "@type": "City"
     },
     {
-      "@type": "City",
-      "name": "Surf City NC"
+      "name": "Surf City NC",
+      "@type": "City"
     },
     {
-      "@type": "City",
-      "name": "Holly Ridge NC"
+      "name": "Holly Ridge NC",
+      "@type": "City"
     },
     {
-      "@type": "City",
-      "name": "Jacksonville NC"
+      "name": "Jacksonville NC",
+      "@type": "City"
     },
     {
-      "@type": "City",
-      "name": "North Myrtle Beach SC"
+      "name": "North Myrtle Beach SC",
+      "@type": "City"
     }
-  ]
+  ],
+  "description": "Stephan Kraemer is the founder, owner and decision-maker of YCB Services LLC, which operates as Your Clean Bins. He formed the North Carolina limited liability company on January 12, 2026. He built it as a family-owned local business for Wilmington and the surrounding coastal communities.\n\nStephan and his wife have lived in Wilmington since 2012 and are raising their four children there. The community is home to his family, and that shapes how he runs the business. Customers deal directly with the person who makes the decisions, and he takes responsibility for the company's work and reputation.\n\nYour Clean Bins serves Wilmington and the coastal areas around it, within a 100-mile radius of its main city location. Stephan built the business to be reliable and locally owned. It keeps the personal service of a small operation while covering a wide area."
 }
