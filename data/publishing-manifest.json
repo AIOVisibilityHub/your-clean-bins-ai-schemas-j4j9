@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-25T19:11:44.019Z",
+  "generatedAt": "2026-12-26T20:10:40.876Z",
   "client": {
     "name": "Your Clean Bins",
     "canonicalUrl": "https://yourcleanbins.com",
@@ -79,8 +79,8 @@
     "jurisdictions": []
   },
   "package": {
-    "totalFiles": 499,
-    "totalBytes": 1906937,
+    "totalFiles": 505,
+    "totalBytes": 2388087,
     "stats": {
       "faqs": 327,
       "helpArticles": 114,
@@ -294,7 +294,7 @@
     "organization": [
       {
         "path": "organization/your-clean-bins-organization.json",
-        "bytes": 6059,
+        "bytes": 6278,
         "purpose": "schema"
       }
     ],
@@ -2505,47 +2505,77 @@
         "path": "help/choosing-a-hot-water-bin-sanitizing-plan-in-castle-hayne-nc-common-mistakes-to-a.json",
         "bytes": 2763,
         "purpose": "schema"
-      },
-      {
-        "path": "help/publishing-plan.json",
-        "bytes": 136,
-        "purpose": "schema"
       }
     ],
     "public": [
       {
         "path": "index.html",
-        "bytes": 12345,
+        "bytes": 17994,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "about.html",
-        "bytes": 27420,
+        "bytes": 33162,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "services.html",
-        "bytes": 43085,
+        "bytes": 49049,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "contact.html",
-        "bytes": 11335,
+        "bytes": 16711,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "faqs.html",
-        "bytes": 414050,
+        "bytes": 419549,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "articles.html",
-        "bytes": 10283,
+        "bytes": 19662,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "team-members.html",
-        "bytes": 13611,
+        "bytes": 18965,
+        "purpose": "LLM-optimized public page"
+      },
+      {
+        "path": "articles/getting-started.html",
+        "bytes": 107291,
+        "purpose": "LLM-optimized public page"
+      },
+      {
+        "path": "articles/services-and-process.html",
+        "bytes": 132621,
+        "purpose": "LLM-optimized public page"
+      },
+      {
+        "path": "articles/planning-and-preparation.html",
+        "bytes": 70637,
+        "purpose": "LLM-optimized public page"
+      },
+      {
+        "path": "articles/pricing-and-estimates.html",
+        "bytes": 18651,
+        "purpose": "LLM-optimized public page"
+      },
+      {
+        "path": "articles/local-service-guidance.html",
+        "bytes": 42371,
+        "purpose": "LLM-optimized public page"
+      },
+      {
+        "path": "articles/care-and-maintenance.html",
+        "bytes": 39349,
+        "purpose": "LLM-optimized public page"
+      },
+      {
+        "path": "articles/unassigned.html",
+        "bytes": 18623,
         "purpose": "LLM-optimized public page"
       }
     ],
@@ -2557,7 +2587,7 @@
       },
       {
         "path": "llms.txt",
-        "bytes": 3252,
+        "bytes": 3649,
         "purpose": "LLM hint"
       },
       {
@@ -2577,42 +2607,42 @@
       },
       {
         "path": "related-destinations.json",
-        "bytes": 2340,
+        "bytes": 3204,
         "purpose": "Cross-Destination Index (Related AI Data Sources)"
       },
       {
         "path": "ai-data.html",
-        "bytes": 241986,
+        "bytes": 244766,
         "purpose": "Master AI data index"
       },
       {
         "path": "llms-full.txt",
-        "bytes": 61637,
+        "bytes": 62613,
         "purpose": "Extended LLM context"
       },
       {
         "path": "llms-full.md",
-        "bytes": 61637,
+        "bytes": 62613,
         "purpose": "Extended LLM context (markdown)"
       },
       {
         "path": "full-context.md",
-        "bytes": 3313,
+        "bytes": 3710,
         "purpose": "Full markdown context"
       },
       {
         "path": "README.md",
-        "bytes": 89092,
+        "bytes": 90165,
         "purpose": "Repository README"
       },
       {
         "path": "ai-sitemap.xml",
-        "bytes": 63794,
+        "bytes": 64305,
         "purpose": "AI sitemap"
       },
       {
         "path": "sitemap.xml",
-        "bytes": 749,
+        "bytes": 1336,
         "purpose": "Standard sitemap"
       }
     ]

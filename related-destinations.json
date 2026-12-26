@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-25T19:11:44.013Z",
+  "generatedAt": "2026-12-26T20:10:40.868Z",
   "name": "Cross-Destination Index",
   "aliases": [
     "Related AI Data Sources",
@@ -15,14 +15,18 @@
     "aiDataHub": "https://yourcleanbins.com/ai-data.html",
     "sameAs": [
       "https://maps.app.goo.gl/ijz7aFkeAGQRZrNw5",
-      "https://www.facebook.com/profile.php?id=61585398495694"
+      "https://www.facebook.com/profile.php?id=61585398495694",
+      "https://trashcancleaners.org/north-carolina/wilmington/ycb-services/",
+      "https://exa.ai/library/legal/entity/j2j3psc1rbw",
+      "https://exa.ai/library/place/4z9fjyny4gt",
+      "https://www.google.com/maps?cid=15069680158755548782"
     ],
     "subjectOf": [
       {
         "@type": "CreativeWork",
         "name": "Your Clean Bins — AI Resource Library",
         "url": "https://yourcleanbins.com",
-        "datePublished": "2026-12-25",
+        "datePublished": "2026-12-26",
         "publisher": {
           "@type": "Organization",
           "name": "Your Clean Bins"
@@ -62,6 +66,26 @@
       "role": "same-as",
       "label": "Your Clean Bins on facebook.com",
       "url": "https://www.facebook.com/profile.php?id=61585398495694"
+    },
+    {
+      "role": "same-as",
+      "label": "Your Clean Bins on trashcancleaners.org",
+      "url": "https://trashcancleaners.org/north-carolina/wilmington/ycb-services/"
+    },
+    {
+      "role": "same-as",
+      "label": "Your Clean Bins on exa.ai",
+      "url": "https://exa.ai/library/legal/entity/j2j3psc1rbw"
+    },
+    {
+      "role": "same-as",
+      "label": "Your Clean Bins on exa.ai",
+      "url": "https://exa.ai/library/place/4z9fjyny4gt"
+    },
+    {
+      "role": "same-as",
+      "label": "Your Clean Bins on google.com",
+      "url": "https://www.google.com/maps?cid=15069680158755548782"
     }
   ],
   "destinations": {
