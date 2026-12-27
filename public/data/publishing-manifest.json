@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-26T20:10:52.566Z",
+  "generatedAt": "2026-12-27T01:09:44.107Z",
   "client": {
     "name": "Your Clean Bins",
     "canonicalUrl": "https://yourcleanbins.com",
@@ -80,7 +80,7 @@
   },
   "package": {
     "totalFiles": 505,
-    "totalBytes": 2310820,
+    "totalBytes": 2399409,
     "stats": {
       "faqs": 327,
       "helpArticles": 114,
@@ -294,7 +294,7 @@
     "organization": [
       {
         "path": "organization/your-clean-bins-organization.json",
-        "bytes": 6278,
+        "bytes": 6995,
         "purpose": "schema"
       }
     ],
@@ -2510,72 +2510,72 @@
     "public": [
       {
         "path": "index.html",
-        "bytes": 12345,
+        "bytes": 17994,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "about.html",
-        "bytes": 27659,
+        "bytes": 33934,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "services.html",
-        "bytes": 43085,
+        "bytes": 49049,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "contact.html",
-        "bytes": 11335,
+        "bytes": 16711,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "faqs.html",
-        "bytes": 414050,
+        "bytes": 419549,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "articles.html",
-        "bytes": 14261,
+        "bytes": 19662,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "team-members.html",
-        "bytes": 13611,
+        "bytes": 18965,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "articles/getting-started.html",
-        "bytes": 101814,
+        "bytes": 107291,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "articles/services-and-process.html",
-        "bytes": 127074,
+        "bytes": 132621,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "articles/planning-and-preparation.html",
-        "bytes": 65119,
+        "bytes": 70637,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "articles/pricing-and-estimates.html",
-        "bytes": 13097,
+        "bytes": 18651,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "articles/local-service-guidance.html",
-        "bytes": 36923,
+        "bytes": 42371,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "articles/care-and-maintenance.html",
-        "bytes": 33793,
+        "bytes": 39349,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "articles/unassigned.html",
-        "bytes": 13202,
+        "bytes": 18623,
         "purpose": "LLM-optimized public page"
       }
     ],
@@ -2587,7 +2587,7 @@
       },
       {
         "path": "llms.txt",
-        "bytes": 3649,
+        "bytes": 4701,
         "purpose": "LLM hint"
       },
       {
@@ -2607,32 +2607,32 @@
       },
       {
         "path": "related-destinations.json",
-        "bytes": 3204,
+        "bytes": 5545,
         "purpose": "Cross-Destination Index (Related AI Data Sources)"
       },
       {
         "path": "ai-data.html",
-        "bytes": 244766,
+        "bytes": 246998,
         "purpose": "Master AI data index"
       },
       {
         "path": "llms-full.txt",
-        "bytes": 62613,
+        "bytes": 63665,
         "purpose": "Extended LLM context"
       },
       {
         "path": "llms-full.md",
-        "bytes": 62613,
+        "bytes": 63665,
         "purpose": "Extended LLM context (markdown)"
       },
       {
         "path": "full-context.md",
-        "bytes": 3710,
+        "bytes": 4762,
         "purpose": "Full markdown context"
       },
       {
         "path": "README.md",
-        "bytes": 90165,
+        "bytes": 91217,
         "purpose": "Repository README"
       },
       {
